@@ -10,7 +10,7 @@
 		"id": "minecraft:silverfish_spawn_egg",
 		"count": 9,
 		"components": {
-			"minecraft:item_name": "Silversteel Shekel",
+			"minecraft:item_name": {"translate": "Silversteel Shekel"},
 			"minecraft:enchantments": {
 				"bracken:boon/silver": 1
 				},

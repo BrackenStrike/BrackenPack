@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Verdant Cutlass"
+				"name": {"translate": "Verdant Cutlass"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

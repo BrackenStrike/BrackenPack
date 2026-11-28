@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:iron_sword",
 		"components": {
-			"minecraft:item_name": "Iron Sickle",
+			"minecraft:item_name": {"translate": "Iron Sickle"},
 			"minecraft:item_model": "bracken:average_weapons/iron/sickle",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

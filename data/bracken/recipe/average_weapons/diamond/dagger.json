@@ -12,7 +12,7 @@
 	"result": {
 		"id": "minecraft:diamond_sword",
 		"components": {
-			"minecraft:item_name": "Diamond Dagger",
+			"minecraft:item_name": {"translate": "Diamond Dagger"},
 			"minecraft:item_model": "bracken:average_weapons/diamond/dagger",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

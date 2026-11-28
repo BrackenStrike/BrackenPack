@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Cryolith Helmet"
+				"name": {"translate": "Cryolith Helmet"}
 			},{
 				"type": "minecraft:set_components",
 				"components": {

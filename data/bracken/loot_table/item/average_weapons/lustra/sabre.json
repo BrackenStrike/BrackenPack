@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Lustra Sabre"
+				"name": {"translate": "Lustra Sabre"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

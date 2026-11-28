@@ -12,7 +12,7 @@
 				"slot": "chest",
 				"asset_id": "bracken:silversteel"
 			},
-			"minecraft:item_name": "Silversteel Chestplate",
+			"minecraft:item_name": {"translate": "Silversteel Chestplate"},
 			"minecraft:enchantments": {
 				"bracken:boon/silver": 1
 				},

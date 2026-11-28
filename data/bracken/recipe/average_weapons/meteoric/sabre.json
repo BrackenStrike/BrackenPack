@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Meteoric Sabre",
+			"minecraft:item_name": {"translate": "Meteoric Sabre"},
 			"minecraft:max_damage": 1000,
 			"minecraft:enchantment_glint_override": false,
 			"minecraft:enchantments": {

@@ -7,7 +7,7 @@
 		"id": "minecraft:iron_sword",
 		"components": {
 			"minecraft:max_damage": 200,
-			"minecraft:item_name": "Cryolith Rapier",
+			"minecraft:item_name": {"translate": "Cryolith Rapier"},
 			"minecraft:item_model": "bracken:average_weapons/cryolith/rapier",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0,

@@ -11,7 +11,7 @@
 				"slot": "chest",
 				"asset_id": "bracken:old_world_bronze"
 			},
-			"minecraft:item_name": "Old World Bronze Chestplate",
+			"minecraft:item_name": {"translate": "Old World Bronze Chestplate"},
 			"minecraft:item_model": "bracken:average_weapons/old_world_bronze/chestplate",
 			"minecraft:attribute_modifiers":[{
 					"type": "minecraft:armor",

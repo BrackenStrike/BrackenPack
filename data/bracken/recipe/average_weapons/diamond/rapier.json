@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:diamond_sword",
 		"components": {
-			"minecraft:item_name": "Diamond Rapier",
+			"minecraft:item_name": {"translate": "Diamond Rapier"},
 			"minecraft:item_model": "bracken:average_weapons/diamond/rapier",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0,

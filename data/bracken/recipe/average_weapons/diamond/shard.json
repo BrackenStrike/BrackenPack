@@ -10,7 +10,7 @@
 		"id": "minecraft:cod_spawn_egg",
 		"count": 9,
 		"components": {
-			"minecraft:item_name": "Diamond Shard",
+			"minecraft:item_name": {"translate": "Diamond Shard"},
 			"minecraft:entity_data": {
 				"id": "minecraft:player"
 			},

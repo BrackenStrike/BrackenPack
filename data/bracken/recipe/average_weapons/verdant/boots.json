@@ -15,7 +15,7 @@
         "count": 1,
 		"components": {
 			"minecraft:max_damage": 390,
-			"minecraft:item_name": "Verdant Boots",
+			"minecraft:item_name": {"translate": "Verdant Boots"},
 			"minecraft:equippable": {
 				"slot": "feet",
 				"asset_id": "bracken:verdant",

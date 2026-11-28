@@ -19,7 +19,7 @@
 			},{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Scepter"
+				"name": {"translate": "Scepter"}
 			},{
 				"type": "minecraft:set_attributes",
 				"modifiers": [{

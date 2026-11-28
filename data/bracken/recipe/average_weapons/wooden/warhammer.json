@@ -12,7 +12,7 @@
 	},"result": {
 		"id": "minecraft:wooden_sword",
 		"components": {
-			"minecraft:item_name": "Wooden Warhammer",
+			"minecraft:item_name": {"translate": "Wooden Warhammer"},
 			"minecraft:item_model": "bracken:average_weapons/wooden/warhammer",
 			"minecraft:weapon": {
 				"disable_blocking_for_seconds": 3

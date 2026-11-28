@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:iron_sword",
 		"components": {
-			"minecraft:item_name": "Iron Rapier",
+			"minecraft:item_name": {"translate": "Iron Rapier"},
 			"minecraft:item_model": "bracken:average_weapons/iron/rapier",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0,

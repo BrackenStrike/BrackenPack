@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Wooden Bludgeon"
+				"name": {"translate": "Wooden Bludgeon"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

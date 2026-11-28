@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Netherite Sabre"
+				"name": {"translate": "Netherite Sabre"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

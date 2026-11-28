@@ -12,7 +12,7 @@
 				"asset_id": "bracken:cryolith",
 				"equip_sound": "minecraft:block.snow.fall"
 			},
-			"minecraft:item_name": "Cryolith Boots",
+			"minecraft:item_name": {"translate": "Cryolith Boots"},
 			"minecraft:enchantments": {
 				"minecraft:vanishing_curse": 1,
 				"bracken:boon/quenching": 1,

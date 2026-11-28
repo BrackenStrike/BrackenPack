@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:diamond_sword",
 		"components": {
-			"minecraft:item_name": "Diamond Bludgeon",
+			"minecraft:item_name": {"translate": "Diamond Bludgeon"},
 			"minecraft:item_model": "bracken:average_weapons/diamond/bludgeon",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

@@ -6,7 +6,7 @@
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Netherite Buckler",
+			"minecraft:item_name": {"translate": "Netherite Buckler"},
 			"minecraft:item_model": "bracken:average_weapons/netherite/buckler",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0.25,

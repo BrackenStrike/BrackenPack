@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Meteoric Leggings"
+				"name": {"translate": "Meteoric Leggings"}
 			},
 			{
 				"type": "set_enchantments",

@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:iron_sword",
 		"components": {
-			"minecraft:item_name": "Iron Greatsword",
+			"minecraft:item_name": {"translate": "Iron Greatsword"},
 			"minecraft:item_model": "bracken:average_weapons/iron/greatsword",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

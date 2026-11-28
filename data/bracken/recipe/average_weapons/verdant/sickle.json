@@ -7,7 +7,7 @@
 		"id": "minecraft:wooden_sword",
 		"components": {
 			"minecraft:max_damage": 500,
-			"minecraft:item_name": "Verdant Sickle",
+			"minecraft:item_name": {"translate": "Verdant Sickle"},
 			"minecraft:enchantments": {
 				"bracken:enhanced/mending": 1,
 				"bracken:boon/poisoning": 1

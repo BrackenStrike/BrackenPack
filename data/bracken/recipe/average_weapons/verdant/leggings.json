@@ -15,7 +15,7 @@
         "count": 1,
 		"components": {
 			"minecraft:max_damage": 450,
-			"minecraft:item_name": "Verdant Leggings",
+			"minecraft:item_name": {"translate": "Verdant Leggings"},
 			"minecraft:equippable": {
 				"slot": "legs",
 				"asset_id": "bracken:verdant",

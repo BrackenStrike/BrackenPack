@@ -6,7 +6,7 @@
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Silversteel Sickle",
+			"minecraft:item_name": {"translate": "Silversteel Sickle"},
 			"minecraft:enchantments": {
 				"bracken:boon/silver": 1
 				},

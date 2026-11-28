@@ -15,7 +15,7 @@
         "count": 1,
 		"components": {
 			"minecraft:max_damage": 480,
-			"minecraft:item_name": "Verdant Chestplate",
+			"minecraft:item_name": {"translate": "Verdant Chestplate"},
 			"minecraft:equippable": {
 				"slot": "chest",
 				"asset_id": "bracken:verdant",

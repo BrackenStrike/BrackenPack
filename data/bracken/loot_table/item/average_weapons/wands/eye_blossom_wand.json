@@ -19,7 +19,7 @@
 			},{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Eye Blossom Wand"
+				"name": {"translate": "Eye Blossom Wand"}
 			},{
 				"type": "minecraft:set_attributes",
 				"modifiers": [{

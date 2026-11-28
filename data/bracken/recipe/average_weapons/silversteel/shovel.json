@@ -8,7 +8,7 @@
 		"components": {
 			"minecraft:max_damage": 2150,
 			"minecraft:enchantment_glint_override": false,
-			"minecraft:item_name": "Silversteel Shovel",
+			"minecraft:item_name": {"translate": "Silversteel Shovel"},
 			"minecraft:enchantments": {
 				"bracken:boon/silver": 1
 				},

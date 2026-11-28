@@ -19,7 +19,7 @@
 			},{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Wither Rose Wand"
+				"name": {"translate": "Wither Rose Wand"}
 			},{
 				"type": "minecraft:set_attributes",
 				"modifiers": [{

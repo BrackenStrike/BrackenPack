@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Old World Bronze Bludgeon"
+				"name": {"translate": "Old World Bronze Bludgeon"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

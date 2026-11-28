@@ -12,7 +12,7 @@
 	"result": {
 		"id": "minecraft:golden_sword",
 		"components": {
-			"minecraft:item_name": "Golden Dagger",
+			"minecraft:item_name": {"translate": "Golden Dagger"},
 			"minecraft:item_model": "bracken:average_weapons/golden/dagger",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

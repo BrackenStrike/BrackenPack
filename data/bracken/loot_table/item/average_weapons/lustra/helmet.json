@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Lustra Helmet"
+				"name": {"translate": "Lustra Helmet"}
 			},{
 				"type": "set_enchantments",
 				"enchantments": {

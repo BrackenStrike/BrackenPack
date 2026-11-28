@@ -6,7 +6,7 @@
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Netherite Sickle",
+			"minecraft:item_name": {"translate": "Netherite Sickle"},
 			"minecraft:item_model": "bracken:average_weapons/netherite/sickle",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},
