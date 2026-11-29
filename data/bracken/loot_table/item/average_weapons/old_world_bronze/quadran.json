@@ -8,7 +8,7 @@
 		"modifier": [{
 			"type": "minecraft:set_name",
 			"target": "item_name",
-			"name": "Bronze Quadran"
+			"name": {"translate":"Bronze Quadran"}
 		},{
 			"type": "minecraft:set_components",
 			"components": {"minecraft:entity_data": {

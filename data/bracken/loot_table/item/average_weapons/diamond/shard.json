@@ -8,7 +8,7 @@
 		"modifier": [{
 			"type": "minecraft:set_name",
 			"target": "item_name",
-			"name": "Diamond Shard"
+			"name": {"translate":"Diamond Shard"}
 		},{
 			"type": "minecraft:set_components",
 			"components": {

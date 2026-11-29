@@ -8,7 +8,7 @@
 		"modifier": [{
 			"type": "minecraft:set_name",
 			"target": "item_name",
-			"name": "Silversteel Shekel"
+			"name": {"translate":"Silversteel Shekel"}
 		},
 		{
 				"type": "set_enchantments",
