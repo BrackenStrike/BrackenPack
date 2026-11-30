@@ -1,13 +1,13 @@
 {
     "type": "minecraft:multi_action",
-    "title": "Teleportation",
+    "title": {"translate": "Teleportation"},
     "inputs": [],
     "can_close_with_escape": true,
     "after_action": "close",
     "pause": true,
     "columns": 1,
     "exit_action": {
-        "label": "Go back",
+        "label": {"translate": "Go back"},
         "width": 100,
         "action": {
             "type": "minecraft:show_dialog",
@@ -16,7 +16,7 @@
     },
     "actions": [
         {
-            "label": "Teleport to nearest player",
+            "label": {"translate": "Teleport to nearest player"},
             "tooltip": "ID = 27",
             "action": {
                 "type": "minecraft:run_command",

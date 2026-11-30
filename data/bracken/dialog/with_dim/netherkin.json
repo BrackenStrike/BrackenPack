@@ -1,6 +1,6 @@
 {
   "type": "minecraft:confirmation",
-  "title": "Netherkin Details",
+  "title": [{"translate": "Netherkin Details"}],
   "can_close_with_escape": true,
   "body": [
     {
@@ -15,31 +15,31 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "1.8 blocks tall"
+      "contents": {"translate": "1.8 blocks tall"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "9 hearts"
+      "contents": {"translate": "9 hearts"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+20% bonus attack speed"
+      "contents": {"translate": "+20% bonus attack speed"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Permanent fire resistance and night vision"
+      "contents": {"translate": "+Permanent fire resistance and night vision"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Increased attack damage when on fire or in warm biomes or dimensions"
+      "contents": {"translate": "+Increased attack damage when on fire or in warm biomes or dimensions"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "-Damaged by rain and water sources"
+      "contents": {"translate": "-Damaged by rain and water sources"}
     }
   ],
   "yes": {
-    "label": "Yes",
+    "label": {"translate": "Yes"},
  
       "action": {
         "type": "show_dialog",
@@ -47,7 +47,7 @@
     }
   },
   "no": {
-    "label": "No, take me back",
+    "label": {"translate": "No, take me back"},
  
       "action": {
         "type": "show_dialog",

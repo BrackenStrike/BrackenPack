@@ -1,8 +1,8 @@
 {
   "type": "minecraft:notice",
-  "title": "Dweller Details",
-  "can_close_with_escape": true,
-  "body": [
+    "title": [{"translate": "Dweller Details"}],
+    "can_close_with_escape": true,
+    "body": [
     {
       "type": "minecraft:item",
       "item":{
@@ -16,31 +16,31 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "1.75 blocks tall"
+      "contents": {"translate": "1.75 blocks tall"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "12 hearts"
+      "contents": {"translate": "12 hearts"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "Normal movement speed"
+      "contents": {"translate": "Normal movement speed"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Bonus block breaking speed"
+      "contents": {"translate": "+Bonus block breaking speed"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Permanent night vision"
+      "contents": {"translate": "+Permanent night vision"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "-Blinded by daylight if not wearing a helmet"
+      "contents": {"translate": "-Blinded by daylight if not wearing a helmet"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "-Granted hunger effect when hunger bar is full"
+      "contents": {"translate": "-Granted hunger effect when hunger bar is full"}
     }
   ]
 }

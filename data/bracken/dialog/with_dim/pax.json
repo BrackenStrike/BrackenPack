@@ -1,6 +1,6 @@
 {
   "type": "minecraft:multi_action",
-  "title": "Where do you want to go?",
+  "title": {"translate": "Where do you want to go?"},
   "can_close_with_escape": true,
   "body": [
     {
@@ -16,32 +16,32 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "Do you wish to stay in the Overworld dimension or try out the Pax dimension?"
+      "contents": {"translate": "Do you wish to stay in the Overworld dimension or try out the Pax dimension?"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "Heads up. Pax has no hostile mobs or ores."
+      "contents": {"translate": "Heads up. Pax has no hostile mobs or ores."}
     }
   ],
   "actions": [
     {
-      "label": "Overworld (Challenge Lvl 1)",
-      "tooltip":"The usual Minecraft beginning",
+      "label": {"translate": "Overworld (Challenge Lvl 1)"},
+      "tooltip": {"translate":"The usual Minecraft beginning"},
         "action": {
           "type": "run_command",
           "command": "trigger bp.species_selected set 111"
       }
     },
     {
-      "label": "Pax (Challenge Lvl 0)",
-      "tooltip":"A more \"peaceful\" beginning",
+      "label": {"translate": "Pax (Challenge Lvl 0)"},
+      "tooltip": {"translate":"A more \"peaceful\" beginning"},
         "action": {
           "type": "run_command",
           "command": "trigger bp.dimension_selected set 10"
       }
     },
     {
-      "label": "No, take me back",
+      "label": {"translate": "No, take me back"},
       "action": {
         "type": "show_dialog",
         "dialog": "bracken:with_dim/species"

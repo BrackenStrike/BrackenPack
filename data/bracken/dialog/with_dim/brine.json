@@ -1,6 +1,6 @@
 {
   "type": "minecraft:multi_action",
-  "title": "Where do you want to go?",
+  "title": {"translate": "Where do you want to go?"},
   "can_close_with_escape": true,
   "body": [
     {
@@ -16,32 +16,32 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "Do you wish to stay in the Overworld dimension or try out the Brine dimension?"
+      "contents": {"translate": "Do you wish to stay in the Overworld dimension or try out the Brine dimension?"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "Heads up! Ore types are limited in the Brine."
+      "contents": {"translate": "Heads up! Ore types are limited in the Brine."}
     }
   ],
   "actions": [
     {
-      "label": "Overworld (Challenge Lvl 1)",
-      "tooltip":"The usual Minecraft beginning",
+      "label": {"translate": "Overworld (Challenge Lvl 1)"},
+      "tooltip": {"translate":"The usual Minecraft beginning"},
         "action": {
           "type": "run_command",
           "command": "trigger bp.species_selected set 108"
       }
     },
     {
-      "label": "Brine (Challenge Lvl 2)",
-      "tooltip":"A more \"fathomless\" beginning",
+      "label": {"translate": "Brine (Challenge Lvl 2)"},
+      "tooltip": {"translate":"A more \"fathomless\" beginning"},
         "action": {
           "type": "run_command",
           "command": "trigger bp.dimension_selected set 7"
       }
     },
     {
-      "label": "No, take me back",
+      "label": {"translate": "No, take me back"},
       "action": {
         "type": "show_dialog",
         "dialog": "bracken:with_dim/species"

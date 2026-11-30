@@ -1,6 +1,6 @@
 {
   "type": "minecraft:multi_action",
-  "title": "Where do you want to go?",
+  "title": {"translate": "Where do you want to go?"},
   "can_close_with_escape": true,
   "body": [
     {
@@ -16,32 +16,32 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "Do you wish to stay in the Overworld dimension or try out the Sanctum dimension?"
+      "contents": {"translate": "Do you wish to stay in the Overworld dimension or try out the Sanctum dimension?"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "Be warned: Sanctum is a difficult dimension to survive in with no starting items!"
+      "contents": {"translate": "Be warned: Sanctum is a difficult dimension to survive in with no starting items!"}
     }
   ],
   "actions": [
     {
-      "label": "Overworld (Challenge Lvl 1)",
-      "tooltip":"The usual Minecraft beginning",
+      "label": {"translate": "Overworld (Challenge Lvl 1)"},
+      "tooltip": {"translate":"The usual Minecraft beginning"},
         "action": {
           "type": "run_command",
           "command": "trigger bp.species_selected set 110"
       }
     },
     {
-      "label": "Sanctum (Challenge Lvl 3)",
-      "tooltip":"A more \"disquieting\" beginning",
+      "label": {"translate": "Sanctum (Challenge Lvl 3)"},
+      "tooltip": {"translate":"A more \"disquieting\" beginning"},
         "action": {
           "type": "run_command",
           "command": "trigger bp.dimension_selected set 9"
       }
     },
     {
-      "label": "No, take me back",
+      "label": {"translate": "No, take me back"},
       "action": {
         "type": "show_dialog",
         "dialog": "bracken:with_dim/species"

@@ -1,6 +1,6 @@
 {
   "type": "minecraft:dialog_list",
-  "title": "Omnipowers",
+  "title": {"translate": "Omnipowers"},
   "body": [
     {
       "type": "minecraft:plain_message",

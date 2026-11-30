@@ -1,6 +1,6 @@
 {
   "type": "minecraft:notice",
-  "title": "Outlander Details",
+  "title": [{"translate": "Outlander Details"}],
   "can_close_with_escape": true,
   "body": [
     {
@@ -16,27 +16,27 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "1.3 blocks tall"
+      "contents": {"translate": "1.3 blocks tall"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "8 hearts"
+      "contents": {"translate": "8 hearts"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Bonus block interaction range"
+      "contents": {"translate": "+Bonus block interaction range"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Bonus sneak speed"
+      "contents": {"translate": "+Bonus sneak speed"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Granted invisiblity effect when sneaking"
+      "contents": {"translate": "+Granted invisiblity effect when sneaking"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "-Weakened and unable to turn invisible in Sanctum dimension"
+      "contents": {"translate": "-Weakened and unable to turn invisible in Sanctum dimension"}
     }
   ]
 }
