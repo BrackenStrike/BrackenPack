@@ -70,7 +70,7 @@
       }
     },
     {
-      "label": {"translate": "Teleport to the Faewilds"},
+      "label": {"translate": "Teleport to the Faewild"},
       "action": {
         "type": "minecraft:run_command",
         "command": "execute in bracken:the_faewild run tp @s ~ ~ ~"
