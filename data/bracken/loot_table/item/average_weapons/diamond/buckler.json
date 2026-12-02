@@ -28,10 +28,6 @@
 					"color": "dark_green",
 					"italic": false
 				},{
-					"translate": "4 Armor",
-					"color": "dark_green",
-					"italic": false
-				},{
 					"translate": "Shield Blocking",
 					"color": "aqua",
 					"italic": false
@@ -62,12 +58,6 @@
 					"amount": -2.4,
 					"operation": "add_value",
 					"slot": "mainhand"
-				},{
-					"attribute": "minecraft:armor",
-					"id": "bracken:diamond_buckler",
-					"amount": 4,
-					"operation": "add_value",
-					"slot": "hand"
 				},{
 					"attribute": "minecraft:attack_damage",
 					"id": "bracken:diamond_buckler",
