@@ -8,10 +8,7 @@
 				"item": {
 					"items": [
 						"minecraft:dried_kelp"
-					],
-					"components": {
-						"custom_data": {}
-					}
+					]				
 				}
 			}
 		}

@@ -8,10 +8,7 @@
 				"item": {
 					"items": [
 						"minecraft:apple"
-					],
-					"components": {
-						"custom_data": {}
-					}
+					]				
 				}
 			}
 		}

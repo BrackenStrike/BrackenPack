@@ -8,10 +8,7 @@
 				"item": {
 					"items": [
 						"minecraft:potato"
-					],
-					"components": {
-						"custom_data": {}
-					}
+					]				
 				}
 			}
 		}

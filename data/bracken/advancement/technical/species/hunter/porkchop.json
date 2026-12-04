@@ -8,10 +8,7 @@
 				"item": {
 					"items": [
 						"minecraft:porkchop"
-					],
-					"components": {
-						"custom_data": {}
-					}
+					]				
 				}
 			}
 		}
