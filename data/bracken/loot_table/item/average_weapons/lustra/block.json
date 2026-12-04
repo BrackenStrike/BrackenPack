@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Block of Lustra"
+				"name": {"translate": "Block of Lustra"}
 			},{
 				"type": "minecraft:set_components",
 				"components": {

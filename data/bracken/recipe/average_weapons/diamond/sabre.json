@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:diamond_sword",
 		"components": {
-			"minecraft:item_name": "Diamond Sabre",
+			"minecraft:item_name": {"translate": "Diamond Sabre"},
 			"minecraft:item_model": "bracken:average_weapons/diamond/sabre",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

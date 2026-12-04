@@ -6,7 +6,7 @@
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Netherite Warhammer",
+			"minecraft:item_name": {"translate": "Netherite Warhammer"},
 			"minecraft:item_model": "bracken:average_weapons/netherite/warhammer",
 			"minecraft:weapon": {
 				"disable_blocking_for_seconds": 3

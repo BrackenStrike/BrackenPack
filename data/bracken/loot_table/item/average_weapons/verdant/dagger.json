@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Verdant Dagger"
+				"name": {"translate": "Verdant Dagger"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

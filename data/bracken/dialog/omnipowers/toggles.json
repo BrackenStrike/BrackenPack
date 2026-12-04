@@ -1,13 +1,13 @@
 {
   "type": "minecraft:multi_action",
-  "title": "Toggles ",
+  "title": {"translate": "Toggles "},
   "inputs": [],
   "can_close_with_escape": true,
   "after_action": "close",
   "pause": true,
   "columns": 1,
   "exit_action": {
-    "label": "Go back",
+    "label": {"translate": "Go back"},
     "width": 100,
     "action": {
       "type": "minecraft:show_dialog",
@@ -16,7 +16,7 @@
   },
   "actions": [
     {
-      "label": "Toggle flight",
+      "label": {"translate": "Toggle flight"},
       "tooltip": "ID = 27",
       "action": {
         "type": "minecraft:run_command",
@@ -24,7 +24,7 @@
       }
     },
     {
-      "label": "Toggle sprinting",
+      "label": {"translate": "Toggle sprinting"},
       "tooltip": "ID = 28",
       "action": {
         "type": "minecraft:run_command",

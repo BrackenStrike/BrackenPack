@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Cryolith Pickaxe"
+				"name": {"translate": "Cryolith Pickaxe"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

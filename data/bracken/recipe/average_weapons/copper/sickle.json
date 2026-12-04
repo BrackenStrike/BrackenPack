@@ -14,7 +14,7 @@
 		"id": "minecraft:stone_sword",
 		"components": {
 			"minecraft:max_damage": 175,
-			"minecraft:item_name": "Copper Sickle",
+			"minecraft:item_name": {"translate":"Copper Sickle"},
 			"minecraft:item_model": "bracken:average_weapons/copper/sickle",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

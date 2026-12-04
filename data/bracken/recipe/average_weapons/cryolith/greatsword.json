@@ -7,7 +7,7 @@
 		"id": "minecraft:iron_sword",
 		"components": {
 			"minecraft:max_damage": 200,
-			"minecraft:item_name": "Cryolith Greatsword",
+			"minecraft:item_name": {"translate": "Cryolith Greatsword"},
 			"minecraft:item_model": "bracken:average_weapons/cryolith/greatsword",
 			"minecraft:enchantments": {
 				"minecraft:vanishing_curse": 1,

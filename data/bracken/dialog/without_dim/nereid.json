@@ -1,6 +1,6 @@
 {
   "type": "minecraft:confirmation",
-  "title": "Nereid Details",
+  "title": [{"translate": "Nereid Details"}],
   "can_close_with_escape": true,
   "body": [
     {
@@ -16,43 +16,43 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "2 blocks tall, bonus step height"
+      "contents": {"translate": "2 blocks tall, bonus step height"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "13 hearts"
+      "contents": {"translate": "13 hearts"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Can hold breath underwater for 25 minutes, increased block breaking speed in water"
+      "contents": {"translate": "+Can hold breath underwater for 25 minutes, increased block breaking speed in water"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Permanent night vision and dolphin's grace effects"
+      "contents": {"translate": "+Permanent night vision and dolphin's grace effects"}
     },
        
     {
       "type": "minecraft:plain_message",
-      "contents": "Granted regeneration effect from activated conduits"
+      "contents": {"translate": "Granted regeneration effect from activated conduits"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "-Reduced movement speed and increased gravity on land"
+      "contents": {"translate": "-Reduced movement speed and increased gravity on land"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "-Granted weakness effect in hot biomes or dimensions"
+      "contents": {"translate": "-Granted weakness effect in hot biomes or dimensions"}
     }
   ],
   "yes": {
-    "label": "Yes",
+    "label": {"translate": "Yes"},
     "action": {
         "type": "run_command",
         "command": "trigger bp.species_selected set 108"
     }
   },
   "no": {
-    "label": "No, take me back",
+    "label": {"translate": "No, take me back"},
  
       "action": {
         "type": "show_dialog",

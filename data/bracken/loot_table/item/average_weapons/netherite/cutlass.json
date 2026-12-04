@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Netherite Cutlass"
+				"name": {"translate": "Netherite Cutlass"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

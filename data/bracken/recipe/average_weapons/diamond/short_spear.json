@@ -13,7 +13,7 @@
 		"id": "minecraft:diamond_shovel",
 		"components": {
 			"minecraft:max_damage": 59,
-			"minecraft:item_name": "Diamond Short Spear",
+			"minecraft:item_name": {"translate": "Diamond Short Spear"},
 			"minecraft:item_model": "bracken:average_weapons/diamond/short_spear",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

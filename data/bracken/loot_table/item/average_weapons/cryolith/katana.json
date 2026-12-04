@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Cryolith Katana"
+				"name": {"translate": "Cryolith Katana"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

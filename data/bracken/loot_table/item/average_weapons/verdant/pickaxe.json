@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Verdant Pickaxe"
+				"name": {"translate": "Verdant Pickaxe"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

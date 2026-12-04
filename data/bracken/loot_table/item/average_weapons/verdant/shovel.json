@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Verdant Shovel"
+				"name": {"translate": "Verdant Shovel"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

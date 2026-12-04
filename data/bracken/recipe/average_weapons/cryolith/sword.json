@@ -7,7 +7,7 @@
 		"id": "minecraft:iron_sword",
 		"components": {
 			"minecraft:max_damage": 200,
-			"minecraft:item_name": "Cryolith Sword",
+			"minecraft:item_name": {"translate": "Cryolith Sword"},
 			"minecraft:enchantments": {
 				"minecraft:vanishing_curse": 1,
 				"bracken:boon/freezing": 1,

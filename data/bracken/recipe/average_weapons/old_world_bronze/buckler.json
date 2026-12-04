@@ -6,7 +6,7 @@
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Old World Bronze Buckler",
+			"minecraft:item_name": {"translate": "Old World Bronze Buckler"},
 			"minecraft:item_model": "bracken:average_weapons/old_world_bronze/buckler",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0.25,

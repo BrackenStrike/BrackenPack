@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:golden_sword",
 		"components": {
-			"minecraft:item_name": "Golden Sickle",
+			"minecraft:item_name": {"translate": "Golden Sickle"},
 			"minecraft:item_model": "bracken:average_weapons/golden/sickle",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:iron_sword",
 		"components": {
-			"minecraft:item_name": "Iron Katana",
+			"minecraft:item_name": {"translate": "Iron Katana"},
 			"minecraft:item_model": "bracken:average_weapons/iron/katana",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0.25,

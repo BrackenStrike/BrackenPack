@@ -7,7 +7,7 @@
 		"id": "minecraft:wooden_sword",
 		"components": {
 			"minecraft:max_damage": 500,
-			"minecraft:item_name": "Verdant Buckler",
+			"minecraft:item_name": {"translate": "Verdant Buckler"},
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0.25,
   "disable_cooldown_scale": 0.1,

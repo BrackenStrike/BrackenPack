@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:wooden_sword",
 		"components": {
-			"minecraft:item_name": "Wooden Rapier",
+			"minecraft:item_name": {"translate": "Wooden Rapier"},
 			"minecraft:item_model": "bracken:average_weapons/wooden/rapier",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0,

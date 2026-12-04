@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:wooden_sword",
 		"components": {
-			"minecraft:item_name": "Wooden Bludgeon",
+			"minecraft:item_name": {"translate": "Wooden Bludgeon"},
 			"minecraft:item_model": "bracken:average_weapons/wooden/bludgeon",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

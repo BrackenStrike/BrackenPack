@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Old World Bronze Boots"
+				"name": {"translate": "Old World Bronze Boots"}
 			},{
 				"type": "minecraft:set_components",
 				"components": {

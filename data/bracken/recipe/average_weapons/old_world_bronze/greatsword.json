@@ -6,7 +6,7 @@
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Old World Bronze Greatsword",
+			"minecraft:item_name": {"translate": "Old World Bronze Greatsword"},
 			"minecraft:item_model": "bracken:average_weapons/old_world_bronze/greatsword",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

@@ -14,7 +14,7 @@
 		"id": "minecraft:stone_sword",
 		"components": {
 			"minecraft:max_damage": 175,
-			"minecraft:item_name": "Copper Rapier",
+			"minecraft:item_name": {"translate":"Copper Rapier"},
 			"minecraft:item_model": "bracken:average_weapons/copper/rapier",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0,

@@ -6,7 +6,7 @@
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Netherite Bludgeon",
+			"minecraft:item_name": {"translate": "Netherite Bludgeon"},
 			"minecraft:item_model": "bracken:average_weapons/netherite/bludgeon",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

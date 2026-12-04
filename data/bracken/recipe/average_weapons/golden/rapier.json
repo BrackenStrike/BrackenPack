@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:golden_sword",
 		"components": {
-			"minecraft:item_name": "Golden Rapier",
+			"minecraft:item_name": {"translate": "Golden Rapier"},
 			"minecraft:item_model": "bracken:average_weapons/golden/rapier",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0,

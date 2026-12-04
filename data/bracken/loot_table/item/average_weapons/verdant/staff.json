@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Verdant Staff"
+				"name": {"translate": "Verdant Staff"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

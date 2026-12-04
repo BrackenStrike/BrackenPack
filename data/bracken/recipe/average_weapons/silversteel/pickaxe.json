@@ -8,7 +8,7 @@
 		"components": {
 			"minecraft:max_damage": 2150,
 			"minecraft:enchantment_glint_override": false,
-			"minecraft:item_name": "Silversteel Pickaxe",
+			"minecraft:item_name": {"translate": "Silversteel Pickaxe"},
 			"minecraft:enchantments": {
 				"bracken:boon/silver": 1,"bracken:dentine_touch": 1
 			},

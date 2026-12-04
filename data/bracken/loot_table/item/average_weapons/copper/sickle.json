@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Copper Sickle"
+				"name": {"translate": "Copper Sickle"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

@@ -8,7 +8,7 @@
 		"components": {
 			"minecraft:max_damage": 2150,
 			"minecraft:enchantment_glint_override": false,
-			"minecraft:item_name": "Silversteel Axe",
+			"minecraft:item_name": {"translate": "Silversteel Axe"},
 			"minecraft:enchantments": {
 				"bracken:boon/silver": 1
 				},

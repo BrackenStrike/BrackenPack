@@ -1,6 +1,6 @@
 {
   "type": "minecraft:notice",
-  "title": "Enderling Details",
+  "title": [{"translate": "Enderling Details"}],
   "can_close_with_escape": true,
   "body": [
     {
@@ -15,31 +15,31 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "2.5 blocks tall"
+      "contents": {"translate": "2.5 blocks tall"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "10 hearts"
+      "contents": {"translate": "10 hearts"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "Normal movement speed"
+      "contents": {"translate": "Normal movement speed"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Bonus melee attack range"
+      "contents": {"translate": "+Bonus melee attack range"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Can teleport by holding sneak and right-clicking with nothing in the offhand"
+      "contents": {"translate": "+Can teleport by holding sneak and right-clicking with nothing in the offhand"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Eating chorus fruit grants massive saturation"
+      "contents": {"translate": "+Eating chorus fruit grants massive saturation"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "-Damaged by rain and water sources"
+      "contents": {"translate": "-Damaged by rain and water sources"}
     }
   ]
 }

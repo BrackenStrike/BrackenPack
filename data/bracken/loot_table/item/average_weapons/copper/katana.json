@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Copper Katana"
+				"name": {"translate": "Copper Katana"}
 			},{
 				"type": "minecraft:set_lore",
 				"entity": "this",

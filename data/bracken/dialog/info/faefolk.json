@@ -1,6 +1,6 @@
 {
   "type": "minecraft:notice",
-  "title": "Faefolk Details",
+  "title": [{"translate": "Faefolk Details"}],
   "can_close_with_escape": true,
   "body": [
     {
@@ -16,27 +16,27 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "2 blocks tall"
+      "contents": {"translate": "2 blocks tall"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "9 hearts"
+      "contents": {"translate": "9 hearts"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "Increased movement speed"
+      "contents": {"translate": "Increased movement speed"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Bonus jump height and safe fall distance"
+      "contents": {"translate": "+Bonus jump height and safe fall distance"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Passively gains experience points"
+      "contents": {"translate": "+Passively gains experience points"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "-15% melee attack damage"
+      "contents": {"translate": "-15% melee attack damage"}
     }
   ]
 }

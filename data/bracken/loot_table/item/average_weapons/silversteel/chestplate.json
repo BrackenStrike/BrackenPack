@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Silversteel Chestplate"
+				"name": {"translate": "Silversteel Chestplate"}
 			},{
 				"type": "minecraft:set_components",
 				"components": {

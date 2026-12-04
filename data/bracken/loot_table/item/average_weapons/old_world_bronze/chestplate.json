@@ -7,7 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Old World Bronze Chestplate"
+				"name": {"translate": "Old World Bronze Chestplate"}
 			},{
 				"type": "minecraft:set_components",
 				"components": {
