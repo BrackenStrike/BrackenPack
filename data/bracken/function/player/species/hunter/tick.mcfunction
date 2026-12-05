@@ -4,7 +4,6 @@
 ##########################################################
 
 execute unless function bracken:player/species/revoke_tick/hunter run return fail
-say hunter
 
 execute if predicate bracken:periodic/10t \
     if predicate bracken:input/shift \
