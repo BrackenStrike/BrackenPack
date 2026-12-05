@@ -1,5 +1,4 @@
 {
-	"parent": "bracken:root",
 	"criteria": {
 		"requirement": {
 			"trigger": "minecraft:consume_item",
@@ -8,7 +7,7 @@
 					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
-						"nbt": "{Tags:[\"bp.realmkeeper\"]}"
+						"entity_tags": { "all_of": [ "bp.realmkeeper" ] }
 					}
 				},
 				"item": {

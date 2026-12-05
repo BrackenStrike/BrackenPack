@@ -17,6 +17,14 @@
   "actions": [
     {
       "label": {"translate": "Adamantine Will"},
+      "tooltip": "ID = 29",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger OMNI.COMMAND set 29"
+      }
+    },
+    {
+      "label": {"translate": "Crimson Spark"},
       "tooltip": "ID = 30",
       "action": {
         "type": "minecraft:run_command",
@@ -24,7 +32,7 @@
       }
     },
     {
-      "label": {"translate": "Crimson Spark"},
+      "label": {"translate": "Fang Attack"},
       "tooltip": "ID = 31",
       "action": {
         "type": "minecraft:run_command",
@@ -32,7 +40,7 @@
       }
     },
     {
-      "label": {"translate": "Fang Attack"},
+      "label": {"translate": "Fireball"},
       "tooltip": "ID = 32",
       "action": {
         "type": "minecraft:run_command",
@@ -40,7 +48,7 @@
       }
     },
     {
-      "label": {"translate": "Fireball"},
+      "label": {"translate": "Frostlock"},
       "tooltip": "ID = 33",
       "action": {
         "type": "minecraft:run_command",
@@ -48,7 +56,7 @@
       }
     },
     {
-      "label": {"translate": "Frostlock"},
+      "label": {"translate": "Great Nullifier"},
       "tooltip": "ID = 34",
       "action": {
         "type": "minecraft:run_command",
@@ -56,7 +64,7 @@
       }
     },
     {
-      "label": {"translate": "Great Nullifier"},
+      "label": {"translate": "Flying Boat"},
       "tooltip": "ID = 35",
       "action": {
         "type": "minecraft:run_command",
@@ -64,7 +72,7 @@
       }
     },
     {
-      "label": {"translate": "Flying Boat"},
+      "label": {"translate": "Iron Golem"},
       "tooltip": "ID = 36",
       "action": {
         "type": "minecraft:run_command",
@@ -72,7 +80,7 @@
       }
     },
     {
-      "label": {"translate": "Iron Golem"},
+      "label": {"translate": "Kill"},
       "tooltip": "ID = 37",
       "action": {
         "type": "minecraft:run_command",
@@ -80,7 +88,7 @@
       }
     },
     {
-      "label": {"translate": "Kill"},
+      "label": {"translate": "Travel Call"},
       "tooltip": "ID = 38",
       "action": {
         "type": "minecraft:run_command",
@@ -88,7 +96,7 @@
       }
     },
     {
-      "label": {"translate": "Travel Call"},
+      "label": {"translate": "Magnificent Mansion"},
       "tooltip": "ID = 39",
       "action": {
         "type": "minecraft:run_command",
@@ -96,7 +104,7 @@
       }
     },
     {
-      "label": {"translate": "Magnificent Mansion"},
+      "label": {"translate": "Mass Heal"},
       "tooltip": "ID = 40",
       "action": {
         "type": "minecraft:run_command",
@@ -104,7 +112,7 @@
       }
     },
     {
-      "label": {"translate": "Mass Heal"},
+      "label": {"translate": "Recall"},
       "tooltip": "ID = 41",
       "action": {
         "type": "minecraft:run_command",
@@ -112,7 +120,7 @@
       }
     },
     {
-      "label": {"translate": "Returning Tides"},
+      "label": {"translate": "Scatterstorm"},
       "tooltip": "ID = 42",
       "action": {
         "type": "minecraft:run_command",
@@ -120,7 +128,7 @@
       }
     },
     {
-      "label": {"translate": "Scatterstorm"},
+      "label": {"translate": "Swordfall"},
       "tooltip": "ID = 43",
       "action": {
         "type": "minecraft:run_command",
@@ -128,7 +136,7 @@
       }
     },
     {
-      "label": {"translate": "Swordfall"},
+      "label": {"translate": "Tetra Slime"},
       "tooltip": "ID = 44",
       "action": {
         "type": "minecraft:run_command",
@@ -136,7 +144,7 @@
       }
     },
     {
-      "label": {"translate": "Tetra Slime"},
+      "label": {"translate": "Truelight Glow"},
       "tooltip": "ID = 45",
       "action": {
         "type": "minecraft:run_command",
@@ -144,7 +152,7 @@
       }
     },
     {
-      "label": {"translate": "Truelight Glow"},
+      "label": {"translate": "World Soar"},
       "tooltip": "ID = 46",
       "action": {
         "type": "minecraft:run_command",
@@ -152,7 +160,7 @@
       }
     },
     {
-      "label": {"translate": "World Soar"},
+      "label": {"translate": "Worm Toothed Burrower"},
       "tooltip": "ID = 47",
       "action": {
         "type": "minecraft:run_command",
@@ -160,19 +168,11 @@
       }
     },
     {
-      "label": {"translate": "Worm Toothed Burrower"},
+      "label": {"translate": "Void Pull"},
       "tooltip": "ID = 48",
       "action": {
         "type": "minecraft:run_command",
         "command": "/trigger OMNI.COMMAND set 48"
-      }
-    },
-    {
-      "label": {"translate": "Void Pull"},
-      "tooltip": "ID = 49",
-      "action": {
-        "type": "minecraft:run_command",
-        "command": "/trigger OMNI.COMMAND set 49"
       }
     }
   ]
