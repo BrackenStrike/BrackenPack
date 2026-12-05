@@ -4,7 +4,7 @@
 ##########################################################
 
 execute unless function bracken:player/species/revoke_tick/enderling run return fail
-
+say enderling
 function bracken:player/species/enderling/hydrophobia/tick
 
 execute unless predicate bracken:input/shift \

@@ -38,6 +38,31 @@
                                     "predicate": {
                                         "can_see_sky": false
                                     }
+                                },
+                                {
+                                    "type": "any_of",
+                                    "terms": [
+                                        {
+                                            "type": "float_value_check",
+                                            "value": {
+                                                "type": "environment_attribute",
+                                                "attribute": "visual/sun_angle"
+                                            },
+                                            "test": {
+                                                "max": 90.0
+                                            }
+                                        },
+                                        {
+                                            "type": "float_value_check",
+                                            "value": {
+                                                "type": "environment_attribute",
+                                                "attribute": "visual/sun_angle"
+                                            },
+                                            "test": {
+                                                "min": 270.0
+                                            }
+                                        }
+                                    ]
                                 }
                             ]
                         },

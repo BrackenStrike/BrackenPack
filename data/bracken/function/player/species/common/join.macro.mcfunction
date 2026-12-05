@@ -3,9 +3,9 @@
 # Creators: crimdev
 ##########################################################
 
-$advancement revoke @s only bracken:technical/species/tick/$(species) impossible
 $advancement revoke @s only bracken:technical/food/species_fruit/$(species)
 execute if entity @s[tag=bp.species] run function bracken:player/species/leave
+$advancement revoke @s only bracken:technical/species/tick/$(species) impossible
 tag @s add bp.species
 $tag @s add bp.$(species)
 $execute if data storage bracken:config {teams_on:true} run team join bp.$(Species) @s

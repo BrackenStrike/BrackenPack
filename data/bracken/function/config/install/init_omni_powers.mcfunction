@@ -4,12 +4,12 @@
 ##########################################################
 
 # Note to the uninformed reader:
-# As you can see, the Omnipower system allows players to run any function that you specify below, not just functions from the Bracken Pack.
+# As you can see (?), the Omnipower system allows players to run any function that you specify below, not just functions from the Bracken Pack.
 # This means that you are empowered to introduce customized functionality for your server.
 # To inspect your changes in-game you can use /data get storage bracken:omni omni_powers
 # or even                                     /data get storage bracken:omni omni_powers[n] 
-#
-# This array is, later in this file, dynamically parsed once in order to generate the dialog interface that players open via /trigger OMNI.COMMAND.
+# 
+# Please note : this is a work in progress, and extending the omnipowers system is not yet as easy as I had wished to make it. I hope to fix this for next update.
 #
 # If you are uncertain of what you are doing, there may or may not be a tutorial on youtube for you. (idk if I'm going to post one)
 # Don't change this file without proper guidance.
@@ -73,35 +73,3 @@ data merge storage bracken:omni {omni_powers:[\
         "bracken:player/omni_powers/perms/list_cmds",\
         "bracken:player/omni_powers/perms/list_book",\
     ]}
-
-# Dialog skeleton
-data modify storage bracken:omni menu set value {\
-  "type": "minecraft:dialog_list",\
-  "title": "Omnipowers",\
-  "body": [\
-    {\
-      "type": "minecraft:plain_message",\
-      "contents": {\
-        "text": "With great powers comes great stupidity.",\
-        "font": "minecraft:alt",\
-        "italic": true\
-      }\
-    },\
-    {\
-      "type": "minecraft:plain_message",\
-      "contents": {\
-        "text": "These dialogs will do /trigger OMNI.COMMAND set (ID) for you.",\
-        "font": "minecraft:default",\
-        "italic": false\
-      }\
-    }\
-  ],\
-  "inputs": [],\
-  "can_close_with_escape": true,\
-  "after_action": "none",\
-  "pause": false,\
-  "columns": 2,\
-  "dialogs": []\
-}
-
-# Setting dialogs array

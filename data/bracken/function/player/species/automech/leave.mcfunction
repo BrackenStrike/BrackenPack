@@ -3,7 +3,6 @@
 # Creators: Grandmaster and Sulfenir
 ##########################################################
 
-say leaving automech
 function bracken:player/species/common/leave.macro {species:automech, Species:Automech}
 
 attribute @s minecraft:scale modifier remove bracken:automech.scale

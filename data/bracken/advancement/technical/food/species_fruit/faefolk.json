@@ -5,7 +5,7 @@
 			"conditions": {
 				"item": {
 					"items": [
-						"minecraft:beetroot"
+						"minecraft:baked_potato"
 					],
 					"components": {
 						"minecraft:item_model": "bracken:species_fruit/faefolk"

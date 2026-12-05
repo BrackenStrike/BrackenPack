@@ -24,6 +24,7 @@ advancement grant @s only bracken:technical/species/tick/outlander impossible
 advancement grant @s only bracken:technical/species/tick/realmkeeper impossible
 advancement grant @s only bracken:technical/species/tick/villain impossible
 advancement grant @s only bracken:technical/species/tick/watcher impossible
+
 execute if data storage bracken:config {species_on: true, bsb_on: true} run loot give @s loot bracken:item/species_beginner_scroll
 
 function bracken:player/set_player_id

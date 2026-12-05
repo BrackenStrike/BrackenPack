@@ -19,20 +19,6 @@
     "supported_items": "iron_helmet",
     "weight": 1,
     "effects": {
-        "minecraft:attributes": [
-            {
-                "attribute": "minecraft:attack_damage",
-                "id": "bracken:hunter.sweet_berries",
-                "amount": 0.12,
-                "operation": "add_multiplied_total"
-            },
-            {
-                "attribute": "minecraft:knockback_resistance",
-                "id": "bracken:hunter.sweet_berries",
-                "amount": 0.5,
-                "operation": "add_value"
-            }
-        ],
         "tick": [
             {
                 "requirements": {

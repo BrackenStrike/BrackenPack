@@ -57,6 +57,14 @@
                     ]
                 }
             }
+        ],
+        "tick": [
+            {
+                "effect": {
+                    "type": "run_function",
+                    "function": "bracken:player/species/hunter/morph/salmon"
+                }
+            }
         ]
     }
 }
