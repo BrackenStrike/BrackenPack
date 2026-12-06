@@ -92,42 +92,47 @@
         },
         {
           "type": "minecraft:loot_table",
-          "value": "bracken:item/potions/brine_potion/potion_of_haste_0_0",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/potions/brine_potion/potion_of_haste_1_0",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/potions/brine_potion/potion_of_haste_0_1",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/potions/brine_potion/potion_of_greed_0_0",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/potions/brine_potion/potion_of_greed_0_1",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/potions/brine_potion/potion_of_greed_1_0",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:loot_table",
           "value": "bracken:item/metal_apples/copper_apple",
           "weight": 2
         },
         {
           "type": "minecraft:loot_table",
-          "value": "bracken:item/average_weapons/old_world_bronze/random",
+          "value": "bracken:item/paintings/nether_sky",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/paintings/nether",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/paintings/end_sky",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/paintings/end",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/paintings/overworld_sky",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/paintings/overworld",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/paintings/water_floor",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/average_weapons/meteoric/axe",
           "weight": 1
         }
       ]

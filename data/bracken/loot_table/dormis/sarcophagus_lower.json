@@ -128,7 +128,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
+          "name": "minecraft:diamond",
           "weight": 3,
           "modifier": {
             "type": "minecraft:set_count",
@@ -162,26 +162,8 @@
             }
           }
         },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/ability_books/adamantine_will",
-          "weight": 3
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/ability_books/fireball",
-          "weight": 2
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/potions/brine_potion/potion_of_astral_projection_0_x",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/potions/brine_potion/potion_of_astral_projection_1_x",
-          "weight": 1
-        },
+        
+        
         {
           "type": "minecraft:loot_table",
           "value": "bracken:item/potions/brine_potion/potion_of_levitation_0_0",
@@ -219,17 +201,10 @@
       ]
     },
     {
-        "rolls": 1,
-        "entries": [
-            {
-                "type": "minecraft:loot_table",
-                "value": "bracken:item/average_weapons/wands/scepter",
-                "condition": {
-                    "type": "minecraft:random_chance",
-                    "chance": 0.33
-                }
-            }
-        ]
-    }
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/paintings/end_sky",
+          "weight": 2
+        }
+    
   ]
 }

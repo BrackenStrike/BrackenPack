@@ -49,7 +49,16 @@
 				"type": "minecraft:random_chance",
 				"chance": 0.1
 			}
-		},{
+		},
+		
+        {
+          "type": "loot_table",
+          "value": "bracken:item/paintings/diamond_ore",
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.04
+          }
+        },{
 			"type": "minecraft:item",
 			"name": "minecraft:rotten_flesh",
 			"condition": {

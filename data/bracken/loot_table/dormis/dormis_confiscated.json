@@ -15,6 +15,13 @@
 			}
 		},{
 			"type": "minecraft:item",
+			"name": "minecraft:netherite_scrap",
+			"condition": {
+				"type": "minecraft:random_chance",
+				"chance": 0.2
+			}
+		},{
+			"type": "minecraft:item",
 			"name": "minecraft:crafting_table",
 			"condition": {
 				"type": "minecraft:random_chance",

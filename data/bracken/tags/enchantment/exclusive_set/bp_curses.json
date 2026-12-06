@@ -1,30 +1,22 @@
 {
     "replace": false,
     "values": [
-        
 
-        "bracken:curse/devouring",
-        
-        "bracken:curse/decaying",
+        "bracken:curse/devouring",        
         "bracken:curse/glowing",
         "bracken:curse/dullness",
-        "bracken:curse/famine_walker",
-        
-        "bracken:curse/fragility",
-        "bracken:boon/freezing",
-        
-        "bracken:curse/lethargy",
-        
+        "bracken:curse/famine_walker",        
+        "bracken:curse/lethargy",        
         "bracken:curse/maiming",
-        
+        "minecraft:binding_curse",
+        "minecraft:vanishing_curse",        
         "bracken:curse/sentience_1",
         "bracken:curse/sentience_2",
         "bracken:curse/sentience_3",
         "bracken:curse/sentience_4",
         "bracken:curse/sentience_5",
         "bracken:curse/sentience_6",
-        "bracken:curse/sentience_7"
-        
+        "bracken:curse/sentience_7"       
 
     ]
 }

@@ -162,21 +162,8 @@
           "value": "bracken:item/ability_books/adamantine_will",
           "weight": 2
         },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/ability_books/fireball",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/potions/brine_potion/potion_of_astral_projection_0_x",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/potions/brine_potion/potion_of_astral_projection_1_x",
-          "weight": 1
-        },
+        
+        
         {
           "type": "minecraft:loot_table",
           "value": "bracken:item/potions/brine_potion/potion_of_levitation_0_0",
@@ -191,6 +178,11 @@
           "type": "minecraft:loot_table",
           "value": "bracken:item/potions/brine_potion/potion_of_levitation_1_0",
           "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/paintings/end",
+          "weight": 8
         }
       ]
     }

@@ -46,7 +46,7 @@
 			},
 			{
               "type": "minecraft:enchant_with_levels",
-              "levels": 30,
+              "levels": 10,
               "options": "#bracken:exclusive_set/bp_curses"
             },
 			{

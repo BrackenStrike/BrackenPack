@@ -9,14 +9,7 @@
         "max": 7
       },
       "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:tnt",
-          "condition": {
-            "type": "minecraft:random_chance",
-            "chance": 0.08
-          }
-        },
+        
         {
 			"type": "minecraft:item",
 			"name": "minecraft:rail",
@@ -25,14 +18,7 @@
 				"chance": 0.5
 			}
 		},
-        {
-			"type": "minecraft:item",
-			"name": "minecraft:crossbow",
-			"condition": {
-				"type": "minecraft:random_chance",
-				"chance": 0.05
-			}
-		},
+        
         {
 			"type": "minecraft:item",
 			"name": "minecraft:powered_rail",
@@ -75,7 +61,7 @@
         },
         {
           "type": "loot_table",
-          "value": "bracken:item/ability_books/fireball",
+          "value": "bracken:item/paintings/oak_planks",
           "condition": {
             "type": "minecraft:random_chance",
             "chance": 0.04
@@ -89,14 +75,7 @@
             "chance": 0.75
           }
         },
-        {
-          "type": "loot_table",
-          "value": "bracken:item/metal_apples/iron_apple",
-          "condition": {
-            "type": "minecraft:random_chance",
-            "chance": 0.06
-          }
-        },
+        
         {
           "type": "minecraft:item",
           "name": "minecraft:oak_log",

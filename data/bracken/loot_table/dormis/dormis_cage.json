@@ -26,36 +26,13 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
+          "name": "minecraft:pale_oak_planks",
           "condition": {
             "type": "minecraft:random_chance",
-            "chance": 0.04
-          },
-          "modifier": {
-            "type": "minecraft:set_enchantments",
-            "enchantments": {
-              "bracken:flame_walker": 1,
-              "bracken:curse/maiming": 1
-            },
-            "add": false
+            "chance": 0.3
           }
         },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "condition": {
-            "type": "minecraft:random_chance",
-            "chance": 0.04
-          },
-          "modifier": {
-            "type": "minecraft:set_enchantments",
-            "enchantments": {
-              "bracken:mortality": 1,
-              "bracken:curse/devouring": 1
-            },
-            "add": false
-          }
-        },
+        
         {
           "type": "minecraft:loot_table",
           "value": "bracken:item/articles/weighted_cuffs",
@@ -72,30 +49,7 @@
             }
           }
         },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/average_weapons/meteoric/axe",
-          "condition": {
-            "type": "minecraft:random_chance",
-            "chance": 0.05
-          },
-          "modifier": {
-            "type": "minecraft:set_damage",
-            "damage": {
-              "type": "minecraft:uniform",
-              "min": 0.0,
-              "max": 0.4
-            }
-          }
-        },
-        {
-          "type": "minecraft:loot_table",
-          "value": "bracken:item/ability_books/fireball",
-          "condition": {
-            "type": "minecraft:random_chance",
-            "chance": 0.05
-          }
-        },
+        
         {
           "type": "minecraft:item",
           "name": "minecraft:wither_rose",

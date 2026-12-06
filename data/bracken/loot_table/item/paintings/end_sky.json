@@ -16,7 +16,7 @@
 					"color": "blue",
 					"italic": false
 				},{
-					"translate": "Nether Sky",
+					"translate": "End Sky",
 					"color": "yellow",
 					"italic": false
 				},{
@@ -32,7 +32,7 @@
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:painting/variant": "bracken:nether_sky"
+					"minecraft:painting/variant": "bracken:end_sky"
 				}
 			},{
 				"type": "minecraft:toggle_tooltips",

@@ -30,14 +30,7 @@
 				"chance": 0.1
 			}
 		},
-		{
-			"type": "minecraft:item",
-			"name": "minecraft:smithing_table",
-			"condition": {
-				"type": "minecraft:random_chance",
-				"chance": 0.2
-			}
-		},		
+				
 		{
 			"type": "loot_table",
 			"value": "bracken:item/ability_books/adamantine_will",

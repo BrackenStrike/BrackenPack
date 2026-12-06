@@ -164,19 +164,7 @@
     {
       "rolls": 1,
       "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:amethyst_shard",
-          "weight": 15,
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 3
-            }
-          }
-        },
+        
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_ingot",
@@ -216,64 +204,11 @@
             }
           }
         },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:diamond",
-          "weight": 5,
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 2
-            }
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:lapis_lazuli",
-          "weight": 10,
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 5
-            }
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:redstone",
-          "weight": 10,
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 5
-            }
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:golden_apple",
-          "weight": 13
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_golden_apple",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:netherite_scrap",
-          "weight": 2,
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": 1
-          }
-        },
+        
+        
+        
+        
+        
         {
           "type": "minecraft:item",
           "name": "minecraft:obsidian",
@@ -300,32 +235,8 @@
             }
           }
         },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:golden_carrot",
-          "weight": 8,
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 2
-            }
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:tnt",
-          "weight": 9,
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 4
-            }
-          }
-        },
+        
+        
         {
           "type": "minecraft:item",
           "name": "minecraft:water_bucket",
@@ -335,6 +246,11 @@
           "type": "minecraft:loot_table",
           "value": "bracken:item/maps/dormis_courtyard_map",
           "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/paintings/nether",
+          "weight": 4
         }
       ]
     },
@@ -555,7 +471,7 @@
         },
         {
           "type": "minecraft:loot_table",
-          "value": "bracken:item/average_weapons/meteoric/random",
+          "value": "bracken:item/average_weapons/meteoric/axe",
           "weight": 1
         }
       ]

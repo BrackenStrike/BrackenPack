@@ -29,6 +29,14 @@
 				"chance": 0.2
 			}
 		},
+		{
+          "type": "loot_table",
+          "value": "bracken:item/paintings/water_floor",
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.04
+          }
+        },
 		
 		{
 			"type": "minecraft:item",
@@ -46,6 +54,15 @@
 				"chance": 0.1
 			}
 		},
+		{
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/ability_books/crimson_spark",
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.04
+          }
+        },
+		
 		{
 			"type": "item",
 			"name": "minecraft:crossbow",
@@ -108,54 +125,12 @@
 				"chance": 0.2
 			}
 		},{
-			"type": "item",
-			"name": "minecraft:iron_boots",
-			"condition": {
-				"type": "minecraft:random_chance",
-				"chance": 0.1
-			},
-			"modifier": [{
-				"type": "minecraft:set_enchantments",
-				"enchantments": {
-					"minecraft:binding_curse": 1
-				},
-				"add": false
-			},{
-				"type": "set_damage",
-				"damage": {
-					"type": "uniform",
-					"min": 0.18,
-					"max": 0.23
-				}
-			}]
-		},{
 			"type": "minecraft:item",
 			"name": "minecraft:arrow",
 			"condition": {
 				"type": "minecraft:random_chance",
 				"chance": 0.2
 			}
-		},{
-			"type": "item",
-			"name": "minecraft:iron_shovel",
-			"condition": {
-				"type": "minecraft:random_chance",
-				"chance": 0.1
-			},
-			"modifier": [{
-				"type": "minecraft:set_enchantments",
-				"enchantments": {
-					"minecraft:vanishing_curse": 1
-				},
-				"add": false
-			},{
-				"type": "set_damage",
-				"damage": {
-					"type": "uniform",
-					"min": 0.18,
-					"max": 0.23
-				}
-			}]
 		}]
 	}]
 }

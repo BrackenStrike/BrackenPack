@@ -16,7 +16,7 @@
 					"color": "blue",
 					"italic": false
 				},{
-					"translate": "Swing",
+					"translate": "Accolade",
 					"color": "yellow",
 					"italic": false
 				},{
@@ -32,7 +32,7 @@
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:painting/variant": "bracken:swing"
+					"minecraft:painting/variant": "bracken:accolade"
 				}
 			},{
 				"type": "minecraft:toggle_tooltips",

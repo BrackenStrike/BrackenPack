@@ -15,6 +15,15 @@
 			}
 		},
 		{
+          "type": "loot_table",
+          "value": "bracken:item/paintings/overworld",
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.04
+          }
+        },
+
+		{
 			"type": "minecraft:item",
 			"name": "minecraft:stone",
 			"condition": {
@@ -77,52 +86,25 @@
 			"modifier": [{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:potion_contents": "minecraft:weakness"
+					"minecraft:potion_contents": "minecraft:instant_damage"
 				}
 			}]
 		},
-		{
-			"type": "item",
-			"name": "minecraft:leather_leggings",
-			"condition": {
-				"type": "minecraft:random_chance",
-				"chance": 0.1
-			},
-			"modifier": [{
-				"type": "minecraft:set_enchantments",
-				"enchantments": {
-					"minecraft:binding_curse": 1
-				},
-				"add": false
-			},{
-				"type": "set_damage",
-				"damage": {
-					"type": "uniform",
-					"min": 0.28,
-					"max": 0.33
-				}
-			}]
-		},{
-			"type": "item",
-			"name": "minecraft:leather_boots",
-			"condition": {
-				"type": "minecraft:random_chance",
-				"chance": 0.1
-			},
-			"modifier": [{
-				"type": "minecraft:set_enchantments",
-				"enchantments": {
-					"minecraft:binding_curse": 1
-				},
-				"add": false
-			},{
-				"type": "set_damage",
-				"damage": {
-					"type": "uniform",
-					"min": 0.18,
-					"max": 0.23
-				}
-			}]
-		}]
+	{
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/ability_books/fireball",
+		  "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.04
+          }
+        },
+	{
+          "type": "minecraft:loot_table",
+          "value": "bracken:item/ability_books/adamantine_will",
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.04
+          }
+        }]
 	}]
 }

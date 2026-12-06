@@ -23,6 +23,46 @@
 			}
 		},
 		{
+          "type": "minecraft:item",
+          "name": "minecraft:enchanted_book",
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.04
+          },
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+              "bracken:flame_walker": 1,
+              "bracken:curse/maiming": 1
+            },
+            "add": false
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:enchanted_book",
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.04
+          },
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+              "bracken:mortality": 1,
+              "bracken:curse/devouring": 1
+            },
+            "add": false
+          }
+        },
+		{
+          "type": "loot_table",
+          "value": "bracken:item/paintings/overworld_sky",
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.04
+          }
+        },
+		{
 			"type": "item",
 			"name": "minecraft:enchanted_book",
 			"condition": {
@@ -150,7 +190,7 @@
 			"modifier": [{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:potion_contents": "minecraft:weakness"
+					"minecraft:potion_contents": "minecraft:instant_damage"
 				}
 			}]
 		},{

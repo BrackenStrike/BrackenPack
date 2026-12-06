@@ -3,7 +3,7 @@
         "minecraft:visual/ambient_particles": [
             {
                 "particle": {
-                    "type": "minecraft:warped_spore"
+                    "type": "minecraft:large_smoke"
                 },
                 "probability": 0.00625
             }
@@ -29,16 +29,7 @@
                     }
                 ],
                 "water_ambient": [
-                    {
-                        "type": "minecraft:tropical_fish",
-                        "weight": 25,
-                        "count": 8
-                    },
-                    {
-                        "type": "minecraft:squid",
-                        "weight": 10,
-                        "count": 4
-                    }
+                    
                 ]
             },
             "spawn_costs": {}
