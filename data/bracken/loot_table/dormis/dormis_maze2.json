@@ -190,7 +190,7 @@
 			"modifier": [{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:potion_contents": "minecraft:instant_damage"
+					"minecraft:potion_contents": "minecraft:strong_harming"
 				}
 			}]
 		},{
