@@ -1,0 +1,1 @@
+effect @p[sort=nearest,distance=2..100] glowing 2 2 true

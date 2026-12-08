@@ -19,6 +19,24 @@
     "supported_items": "iron_helmet",
     "weight": 1,
     "effects": {
+        "minecraft:post_attack": [
+            {
+                "affected": "victim",
+                "effect": {
+				"type": "minecraft:play_sound",
+				"sound": "minecraft:entity.goat.hurt",
+				"volume": 1,
+				"pitch": 1
+			},
+                "enchanted": "victim",
+                "requirements": {
+                    "type": "minecraft:damage_source_properties",
+                    "predicate": {
+                        "is_direct": true
+                    }
+                }
+            }
+        ],
         "minecraft:attributes": [
             {
                 "attribute": "minecraft:step_height",

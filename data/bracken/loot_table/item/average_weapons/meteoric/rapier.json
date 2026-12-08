@@ -30,12 +30,7 @@
 				}],
 				"mode": "insert"
 			},
-			{
-				"type": "set_enchantments",
-				"enchantments": {
-					"bracken:curse/dishonor": 1
-				}
-			},
+			
 			{
               "type": "minecraft:enchant_with_levels",
               "levels": 10,
@@ -59,7 +54,8 @@
 			},{
 				"type": "minecraft:toggle_tooltips",
 				"toggles": {
-					"attribute_modifiers": false
+					"attribute_modifiers": false,
+					"minecraft:enchantments": false
 				}
 			},{
 				"type": "minecraft:set_components",

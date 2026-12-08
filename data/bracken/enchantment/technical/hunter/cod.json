@@ -19,6 +19,26 @@
     "supported_items": "iron_helmet",
     "weight": 1,
     "effects": {
+        "minecraft:damage_immunity": [
+            {
+                "effect": {},
+                "requirements": {
+                    "type": "minecraft:damage_source_properties",
+                    "predicate": {
+                        "tags": [
+                            {
+                                "expected": true,
+                                "id": "#minecraft:is_freezing"
+                            },
+                            {
+                                "expected": false,
+                                "id": "#minecraft:bypasses_invulnerability"
+                            }
+                        ]
+                    }
+                }
+            }
+        ],
         "minecraft:attributes": [
             {
                 "attribute": "minecraft:water_movement_efficiency",
@@ -37,6 +57,24 @@
                 "amount": 4,
                 "id": "bracken:hunter.cod",
                 "operation": "add_multiplied_total"
+            }
+        ],
+        "minecraft:post_attack": [
+            {
+                "affected": "victim",
+                "effect": {
+				"type": "minecraft:play_sound",
+				"sound": "minecraft:entity.cod.hurt",
+				"volume": 1,
+				"pitch": 1
+			},
+                "enchanted": "victim",
+                "requirements": {
+                    "type": "minecraft:damage_source_properties",
+                    "predicate": {
+                        "is_direct": true
+                    }
+                }
             }
         ],
         "tick": [

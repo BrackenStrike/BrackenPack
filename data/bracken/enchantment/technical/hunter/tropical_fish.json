@@ -39,6 +39,24 @@
                 "operation": "add_multiplied_total"
             }
         ],
+        "minecraft:post_attack": [
+            {
+                "affected": "victim",
+                "effect": {
+				"type": "minecraft:play_sound",
+				"sound": "minecraft:entity.tropical_fish.hurt",
+				"volume": 1,
+				"pitch": 1
+			},
+                "enchanted": "victim",
+                "requirements": {
+                    "type": "minecraft:damage_source_properties",
+                    "predicate": {
+                        "is_direct": true
+                    }
+                }
+            }
+        ],
         "tick": [
             {
                 "effect": {

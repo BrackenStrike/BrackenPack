@@ -19,17 +19,30 @@
     "supported_items": "iron_helmet",
     "weight": 1,
     "effects": {
-        "minecraft:attributes": [
+        "minecraft:post_attack": [
             {
-                "attribute": "minecraft:movement_speed",
-                "id": "bracken:hunter.rabbit",
-                "amount": 0.01,
-                "operation": "add_value"
-            },
+                "affected": "victim",
+                "effect": {
+				"type": "minecraft:play_sound",
+				"sound": "minecraft:entity.rabbit.hurt",
+				"volume": 1,
+				"pitch": 1
+			},
+                "enchanted": "victim",
+                "requirements": {
+                    "type": "minecraft:damage_source_properties",
+                    "predicate": {
+                        "is_direct": true
+                    }
+                }
+            }
+        ],
+        "minecraft:attributes": [
+            
             {
                 "attribute": "minecraft:jump_strength",
                 "id": "bracken:hunter.rabbit",
-                "amount": 0.19,
+                "amount": 0.29,
                 "operation": "add_value"
             }
         ]

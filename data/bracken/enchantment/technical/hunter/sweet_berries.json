@@ -19,6 +19,23 @@
     "supported_items": "iron_helmet",
     "weight": 1,
     "effects": {
+        "post_attack": [
+            {
+                "enchanted": "victim",
+                "affected": "attacker",
+                "effect": {
+                    "type": "minecraft:all_of",
+                    "effects": [
+                        {
+                            "type": "minecraft:damage_entity",
+                            "damage_type": "minecraft:thorns",
+                            "max_damage": 5,
+                            "min_damage": 3
+                        }
+                    ]
+                }
+            }
+        ],
         "tick": [
             {
                 "requirements": {
@@ -60,6 +77,19 @@
                                 }
                             ]
                         },
+                        {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "minecraft:type_specific/player": {
+                      "food": {
+                        "level": {
+                          "max": 7
+                        }
+                      }
+                    }
+                  }
+                },
                         {
                             "type": "entity_properties",
                             "entity": "this",

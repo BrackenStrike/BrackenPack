@@ -1,8 +1,4 @@
 summon lightning_bolt ~ ~ ~
-summon lightning_bolt ~1 ~ ~
-summon lightning_bolt ~-1 ~ ~
-summon lightning_bolt ~ ~ ~1
-summon lightning_bolt ~ ~ ~-1
 
 #particle flash{color:[0.7,0.0,0.0,1.00]} ~ ~1 ~ 0 0 0 0.01 0 normal
 particle minecraft:electric_spark ~ ~25 ~ 4 15 4 0.01 500

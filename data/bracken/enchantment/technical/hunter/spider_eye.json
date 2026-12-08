@@ -39,25 +39,26 @@
                 }
             }
         ],
-        "post_attack": [
-            {
-                "affected": "victim",
-                "enchanted": "attacker",
-                "effect": {
-                    "type": "apply_mob_effect",
-                    "to_apply": "poison",
-                    "max_amplifier": 1,
-                    "min_amplifier": 0,
-                    "max_duration": 5,
-                    "min_duration": 1
-                },
-                "requirements": {
-                    "type": "damage_source_properties",
-                    "predicate": {
-                        "is_direct": true
-                    }
-                }
-            }
-        ]
+        "minecraft:post_attack": [{
+			"enchanted": "attacker",
+			"affected": "victim",
+			"effect": {
+				"type": "minecraft:all_of",
+				"effects": [{
+					"type": "minecraft:apply_mob_effect",
+					"to_apply": "minecraft:poison",
+					"min_duration": 5,
+					"max_duration": 10,
+					"min_amplifier": 0,
+					"max_amplifier": 1
+				},
+				{
+				  "type": "minecraft:play_sound",
+				  "pitch": 1,
+				  "sound": "minecraft:entity.spider.ambient",
+				  "volume": 5.0
+				}]
+			}
+		}]
     }
 }

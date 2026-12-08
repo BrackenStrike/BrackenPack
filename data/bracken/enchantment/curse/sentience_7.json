@@ -27,6 +27,6 @@
 	"slots": [
 		"mainhand"
 	],
-	"supported_items": "#minecraft:enchantable/durability",
+	"supported_items": "#bracken:enchantable/item_weapons",
 	"weight": 10
 }

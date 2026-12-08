@@ -28,6 +28,44 @@
             },
             {
                 "requirements": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type_specific/player": {
+                            "input": {
+                                "sneak": true
+                            }
+                        }
+                    }
+                },
+                "effect": {
+                    "type": "minecraft:apply_mob_effect",
+                    "to_apply": "minecraft:glowing",
+                    "min_duration": 1,
+                    "max_duration": 1,
+                    "min_amplifier": 0,
+                    "max_amplifier": 0
+                }
+            },
+            {
+                "requirements": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type_specific/player": {
+                            "input": {
+                                "sprint": true
+                            }
+                        }
+                    }
+                },
+                "effect": {
+                    "type": "minecraft:run_function",
+                    "function": "bracken:player/species/hunter/morph/glow_track"
+                }
+            },
+            {
+                "requirements": {
                     "type": "minecraft:all_of",
                     "terms": [
                         {
@@ -66,6 +104,19 @@
                                 }
                             ]
                         },
+                        {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "minecraft:type_specific/player": {
+                      "food": {
+                        "level": {
+                          "max": 7
+                        }
+                      }
+                    }
+                  }
+                },
                         {
                             "type": "entity_properties",
                             "entity": "this",

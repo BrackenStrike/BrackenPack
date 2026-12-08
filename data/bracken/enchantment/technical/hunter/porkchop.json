@@ -19,17 +19,37 @@
     "supported_items": "iron_helmet",
     "weight": 1,
     "effects": {
+        "post_attack": [
+            {
+                "enchanted": "victim",
+                "affected": "victim",
+                "effect": {
+                    "type": "minecraft:all_of",
+                    "effects": [
+                        {
+				"type": "minecraft:play_sound",
+				"sound": "minecraft:entity.piglin.hurt",
+				"volume": 1,
+				"pitch": 1
+			},
+                        {
+                            "type": "apply_mob_effect",
+                            "to_apply": "strength",
+                            "max_amplifier": 1,
+                            "min_amplifier": 0,
+                            "max_duration": 1,
+                            "min_duration": 2
+                        }
+                    ]
+                }
+            }
+        ],
+        
         "minecraft:attributes": [
             {
                 "attribute": "minecraft:movement_speed",
                 "id": "bracken:hunter.porkchop",
                 "amount": 0.0225,
-                "operation": "add_value"
-            },
-            {
-                "attribute": "minecraft:knockback_resistance",
-                "id": "bracken:hunter.porkchop",
-                "amount": 0.5,
                 "operation": "add_value"
             }
         ]
