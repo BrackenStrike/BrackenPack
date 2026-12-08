@@ -1,0 +1,1 @@
+summon armor_stand ~ ~ ~ {Health:4f,Tags:["bp.stand","bp.fae_stand"],attributes:[{id:"minecraft:scale",base:5}],equipment:{chest:{id:"minecraft:ominous_bottle",count:1},head:{id:"minecraft:bamboo",count:1,components:{"minecraft:item_model":"bracken:shadows/heart_inky","minecraft:enchantments":{"bracken:curse/instability":3,"thorns":3,"binding_curse":1,"vanishing_curse":1}}}}}
