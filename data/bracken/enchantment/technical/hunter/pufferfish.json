@@ -43,7 +43,7 @@
                         {
                             "type": "minecraft:damage_entity",
                             "damage_type": "minecraft:thorns",
-                            "max_damage": 5,
+                            "max_damage": 2,
                             "min_damage": 1
                         },
                         {
@@ -62,7 +62,7 @@
             {
                 "effect": {
                     "type": "run_function",
-                    "function": "bracken:player/species/hunter/morph/salmon"
+                    "function": "bracken:player/species/hunter/morph/pufferfish"
                 }
             }
         ]

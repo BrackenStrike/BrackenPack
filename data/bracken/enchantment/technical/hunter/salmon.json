@@ -41,7 +41,7 @@
             {
                 "attribute": "minecraft:water_movement_efficiency",
                 "id": "bracken:hunter.salmon",
-                "amount": 1,
+                "amount": 0.5,
                 "operation": "add_value"
             },
             {

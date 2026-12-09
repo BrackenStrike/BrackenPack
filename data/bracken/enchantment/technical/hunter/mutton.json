@@ -41,13 +41,13 @@
             {
                 "attribute": "minecraft:step_height",
                 "id": "bracken:hunter.mutton",
-                "amount": 1,
+                "amount": 2,
                 "operation": "add_value"
             },
             {
                 "attribute": "minecraft:attack_knockback",
                 "id": "bracken:hunter.mutton",
-                "amount": 0.3,
+                "amount": 0.5,
                 "operation": "add_value"
             }
         ]

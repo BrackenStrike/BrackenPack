@@ -44,6 +44,12 @@
                 "id": "bracken:hunter.rabbit",
                 "amount": 0.29,
                 "operation": "add_value"
+            },
+            {
+                "attribute": "minecraft:safe_fall_distance",
+                "id": "bracken:hunter.chicken",
+                "amount": 3,
+                "operation": "add_value"
             }
         ]
     }
