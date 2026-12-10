@@ -16,7 +16,7 @@
   },
   "actions": [
     {
-      "label": {"translate": "Toggle flight"},
+      "label": {"translate": "Toggle Flight"},
       "tooltip": "ID = 27",
       "action": {
         "type": "minecraft:run_command",
@@ -24,7 +24,7 @@
       }
     },
     {
-      "label": {"translate": "Toggle sprinting"},
+      "label": {"translate": "Toggle Sprinting"},
       "tooltip": "ID = 28",
       "action": {
         "type": "minecraft:run_command",

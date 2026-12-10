@@ -8,7 +8,7 @@
 		"modifier": [{
 			"type": "minecraft:set_name",
 			"target": "item_name",
-			"name": {"translate":"Bronze Ingot"}
+			"name": {"translate":"Old World Bronze Ingot"}
 		},{
 			"type": "minecraft:set_components",
 			"components": {"minecraft:entity_data": {

@@ -27,6 +27,6 @@ execute if data storage bracken:var {omni:{perm_ok:1}} \
 
 # Not allowed
 execute if data storage bracken:var {omni:{perm_ok:0}} \
-    run tellraw @s {text:"You do not have the necessary permissions to use this power.",color:"red"}
+    run tellraw @s {"translate":"You do not have the necessary permissions to use this power.",color:"red"}
 
 scoreboard players set @s OMNI.COMMAND -1

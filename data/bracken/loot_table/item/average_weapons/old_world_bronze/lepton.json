@@ -8,7 +8,7 @@
 		"modifier": [{
 			"type": "minecraft:set_name",
 			"target": "item_name",
-			"name": {"translate":"Bronze Lepton"}
+			"name": {"translate":"Old World Bronze Lepton"}
 		},{
 			"type": "minecraft:set_components",
 			"components": {"minecraft:entity_data": {
