@@ -7,7 +7,7 @@
 				"player": "bracken:species/hunter",
 				"item": {
 					"items": [
-						"minecraft:melon"
+						"minecraft:melon_slice"
 					]				
 				}
 			}

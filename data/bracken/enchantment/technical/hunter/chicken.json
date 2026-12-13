@@ -47,6 +47,12 @@
         ],
         "minecraft:tick": [
             {
+                "effect": {
+                    "type": "run_function",
+                    "function": "bracken:player/species/hunter/base_hunger"
+                }
+            },
+            {
                 "requirements": {
                     "type": "entity_properties",
                     "entity": "this",

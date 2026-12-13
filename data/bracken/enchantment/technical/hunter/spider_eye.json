@@ -19,7 +19,8 @@
     "supported_items": "iron_helmet",
     "weight": 1,
     "effects": {
-        "minecraft:post_attack": [{
+        "minecraft:post_attack": [
+            {
                 "affected": "victim",
                 "effect": {
 				"type": "minecraft:play_sound",
@@ -34,14 +35,22 @@
                         "is_direct": true
                     }
                 }
-            }],
+            }
+        ],
         "minecraft:attributes": [
             {
                 "attribute": "minecraft:camera_distance",
                 "id": "bracken:hunter.spider",
                 "amount": 4,
                 "operation": "add_value"
+            },
+            {
+                "attribute": "minecraft:step_height",
+                "id": "bracken:hunter.mutton",
+                "amount": 20,
+                "operation": "add_value"
             }
+
         ],
         "tick": [
             {

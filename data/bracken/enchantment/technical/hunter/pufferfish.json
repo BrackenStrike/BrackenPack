@@ -27,6 +27,12 @@
                 "operation": "add_value"
             },
             {
+                "attribute": "minecraft:bounciness",
+                "id": "bracken:hunter.pufferfish",
+                "amount": 0.5,
+                "operation": "add_value"
+            },
+            {
                 "attribute": "movement_speed",
                 "amount": -0.02,
                 "id": "bracken:hunter.pufferfish",

@@ -17,7 +17,7 @@ execute if items entity @s bracken:hunter_no_helmet *[minecraft:custom_data~{bra
 execute if items entity @s player.cursor *[minecraft:custom_data~{bracken:{id:"hunter_morph_helmet"}}] \
     run item replace entity @s player.cursor with air
 
-execute if score @s bp.hunter_morph matches 1..20 \
+execute if score @s bp.hunter_morph matches 1..21 \
     if predicate bracken:item/empty_slot/head \
     run function bracken:player/species/hunter/reset_helmet
 
@@ -42,3 +42,4 @@ execute if score @s bp.hunter_morph matches 1..20 \
 # apple           : 18
 # chorus_fruit    : 19
 # mushroom_stew   : 20
+# honey           : 21

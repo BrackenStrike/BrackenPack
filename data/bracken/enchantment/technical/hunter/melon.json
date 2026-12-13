@@ -53,12 +53,12 @@
                     "type": "minecraft:all_of",
                     "terms": [
                         {
-                            "type": "all_of",
+                            "type": "any_of",
                             "terms": [
                                 {
                                     "type": "location_check",
                                     "predicate": {
-                                        "can_see_sky": true
+                                        "can_see_sky": false
                                     }
                                 },
                                 {
@@ -71,7 +71,7 @@
                                                 "attribute": "visual/sun_angle"
                                             },
                                             "test": {
-                                                "max": 90.0
+                                                "max": 270.0
                                             }
                                         },
                                         {
@@ -81,42 +81,18 @@
                                                 "attribute": "visual/sun_angle"
                                             },
                                             "test": {
-                                                "min": 270.0
+                                                "min": 90.0
                                             }
                                         }
                                     ]
                                 }
                             ]
-                        },
-                        {
-                  "type": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "minecraft:type_specific/player": {
-                      "food": {
-                        "level": {
-                          "max": 7
-                        }
-                      }
-                    }
-                  }
-                },
-                        {
-                            "type": "entity_properties",
-                            "entity": "this",
-                            "predicate": {
-                                "periodic_tick": 600
-                            }
                         }
                     ]
                 },
                 "effect": {
-                    "type": "minecraft:apply_mob_effect",
-                    "to_apply": "minecraft:saturation",
-                    "min_duration": 1,
-                    "max_duration": 1,
-                    "min_amplifier": 0,
-                    "max_amplifier": 0
+                    "type": "run_function",
+                    "function": "bracken:player/species/hunter/base_hunger"
                 }
             }
         ]

@@ -1,0 +1,45 @@
+{
+    "anvil_cost": 2,
+    "description": {
+        "text": "Chorus Fruit Morph",
+        "color": "#7c511c"
+    },
+    "max_cost": {
+        "base": 0,
+        "per_level_above_first": 8
+    },
+    "max_level": 1,
+    "min_cost": {
+        "base": 5,
+        "per_level_above_first": 8
+    },
+    "slots": [
+        "head"
+    ],
+    "supported_items": "iron_helmet",
+    "weight": 1,
+    "effects": {
+       
+        "minecraft:post_attack": [
+            {
+                "enchanted": "victim",
+                "affected": "attacker",
+                "effect": {
+                    "type": "minecraft:all_of",
+                    "effects": [
+                        {
+				"type": "minecraft:play_sound",
+				"sound": "minecraft:item.chorus_fruit.teleport",
+				"volume": 1,
+				"pitch": 1
+			},
+                        {
+                    "type": "run_function",
+                    "function": "bracken:player/species/hunter/morph/chorus_fruit"
+                }
+                    ]
+                }
+            }
+        ]
+    }
+}

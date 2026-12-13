@@ -19,6 +19,13 @@
     "supported_items": "iron_helmet",
     "weight": 1,
     "effects": {
+        "minecraft:tick": [
+            {
+                "effect": {
+                    "type": "run_function",
+                    "function": "bracken:player/species/hunter/base_hunger"
+                }
+            }],
         "post_attack": [
             {
                 "enchanted": "victim",
