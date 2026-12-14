@@ -39,11 +39,8 @@
         "tick": [
             {
                 "requirements": {
-                    "type": "minecraft:all_of",
-                    "terms": [
-                        {
                             "type": "any_of",
-                            "terms": [
+                            "terms":[
                                 {
                                     "type": "location_check",
                                     "predicate": {
@@ -51,7 +48,7 @@
                                     }
                                 },
                                 {
-                                    "type": "any_of",
+                                    "type": "all_of",
                                     "terms": [
                                         {
                                             "type": "float_value_check",
@@ -75,8 +72,7 @@
                                         }
                                     ]
                                 }
-                            ]
-                        }
+                            
                     ]
                 },
                 "effect": {
