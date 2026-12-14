@@ -45,9 +45,15 @@
                 "operation": "add_value"
             },
             {
-                "attribute": "minecraft:step_height",
-                "id": "bracken:hunter.mutton",
-                "amount": 20,
+                "attribute": "minecraft:movement_speed",
+                "id": "bracken:hunter.spider",
+                "amount": 0.0225,
+                "operation": "add_value"
+            },
+            {
+                "attribute": "mminecraft:attack_speed",
+                "id": "bracken:hunter.spider",
+                "amount": 0.25,
                 "operation": "add_value"
             }
 

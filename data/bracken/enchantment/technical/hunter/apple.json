@@ -2,7 +2,7 @@
     "anvil_cost": 2,
     "description": {
         "text": "Tree Morph",
-        "color": "#7c511c"
+        "color": "#be2d1c"
     },
     "max_cost": {
         "base": 0,
@@ -35,7 +35,7 @@
             {
                 "attribute": "minecraft:entity_interaction_range",
                 "id": "bracken:hunter.apple",
-                "amount": 2,
+                "amount": 3,
                 "operation": "add_value"
             },
             {

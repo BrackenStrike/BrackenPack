@@ -54,7 +54,7 @@
                         },
                         {
 				"type": "minecraft:play_sound",
-				"sound": "minecraft:entity.pufferfish.hurt",
+				"sound": "minecraft:entity.puffer_fish.hurt",
 				"volume": 1,
 				"pitch": 1
 			},
