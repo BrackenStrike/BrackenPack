@@ -16,11 +16,7 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": {"translate": "Metamorphosis: Has the ability to take on the abilities of the first mob it eats"}
-    },
-    {
-      "type": "minecraft:plain_message",
-      "contents": {"translate": "Abilities are reset after drinking milk or honey"}
+      "contents": {"translate": "Metamorphosis: Has the ability to absorb the properties of the raw food it eats"}
     },
     {
       "type": "minecraft:plain_message",
@@ -28,7 +24,15 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": {"translate": "Granted brief hunger and poison effects when first morphed"}
+      "contents": {"translate": "-Takes damage after morphing"}
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {"translate": "-Head armor slot is always occupied by a morph texture"}
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {"translate": "Begin with the beetroot form equipped"}
     }
   ],
   "yes": {

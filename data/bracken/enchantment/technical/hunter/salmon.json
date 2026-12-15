@@ -37,11 +37,31 @@
                 }
             }
         ],
+        "minecraft:damage_immunity": [
+            {
+                "effect": {},
+                "requirements": {
+                    "type": "minecraft:damage_source_properties",
+                    "predicate": {
+                        "tags": [
+                            {
+                                "expected": true,
+                                "id": "minecraft:starve"
+                            },
+                            {
+                                "expected": false,
+                                "id": "#minecraft:bypasses_invulnerability"
+                            }
+                        ]
+                    }
+                }
+            }
+        ],
         "minecraft:attributes": [
             {
                 "attribute": "minecraft:water_movement_efficiency",
                 "id": "bracken:hunter.salmon",
-                "amount": 0.05,
+                "amount": 0.7,
                 "operation": "add_value"
             },
             {
