@@ -25,7 +25,7 @@
 				"block_state": {
 					"type": "minecraft:simple",
 					"state": {
-						"id": "minecraft:stone"
+						"id": "minecraft:mycelium"
 					}
 				},
 				"height": 1.0,
@@ -72,6 +72,13 @@
 				}
 			}
 		}],
+        "minecraft:tick": [
+            {
+                "effect": {
+                    "type": "run_function",
+                    "function": "bracken:player/species/hunter/base_hunger"
+                }
+            }],
         
         "minecraft:post_attack": [
             {

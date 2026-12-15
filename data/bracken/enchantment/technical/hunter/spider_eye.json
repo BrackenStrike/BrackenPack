@@ -51,9 +51,9 @@
                 "operation": "add_value"
             },
             {
-                "attribute": "mminecraft:attack_speed",
+                "attribute": "minecraft:attack_speed",
                 "id": "bracken:hunter.spider",
-                "amount": 0.25,
+                "amount": 0.5,
                 "operation": "add_value"
             }
 
