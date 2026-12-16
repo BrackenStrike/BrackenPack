@@ -10,8 +10,7 @@
 			"minecraft:item_name": {"translate": "Cryolith Dagger"},
 			"minecraft:enchantments": {
 				"minecraft:vanishing_curse": 1,
-				"bracken:boon/freezing": 1,
-				"bracken:curse/fragility": 1
+				"bracken:boon/freezing": 1
 			},
 			"minecraft:item_model": "bracken:average_weapons/cryolith/dagger",
 			"minecraft:lore": [

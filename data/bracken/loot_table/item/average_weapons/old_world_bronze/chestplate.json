@@ -29,7 +29,7 @@
 				},{
 					"attribute": "minecraft:armor_toughness",
 					"id": "bracken:old_world_bronze_chestplate_armor_tough",
-					"amount": 0,
+					"amount": -0.5,
 					"operation": "add_value",
 					"slot": "chest"
 				}]

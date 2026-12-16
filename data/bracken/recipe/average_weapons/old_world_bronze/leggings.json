@@ -23,7 +23,7 @@
 			{
 					"type": "minecraft:armor_toughness",
 					"id": "bracken:old_world_bronze_leggings_armor_toughness",
-					"amount": 0,
+					"amount": -0.5,
 					"operation": "add_value",
 					"slot": "legs"
 				}]
