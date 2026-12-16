@@ -13,5 +13,8 @@ $item replace entity @s armor.head with bamboo[\
     unbreakable={},\
     rarity="epic",\
     custom_data={bracken:{id:"hunter_morph_helmet"}},\
-    item_model="bracken:shadows/hunter_$(morph)"\
+    item_model="bracken:shadows/hunter_$(morph)",\
+    equippable={\
+        slot:"head",\
+    }\
 ]
