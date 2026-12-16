@@ -14,7 +14,7 @@
 		"id": "minecraft:netherite_axe",
 		"components": {
 			"minecraft:max_damage": 1000,
-			"minecraft:enchantment_glint_override": false,
+			
 			"minecraft:item_name": {"translate": "Meteoric Axe"},
 			"minecraft:item_model": "bracken:average_weapons/meteoric/axe",
 			"minecraft:lore": [
@@ -38,8 +38,7 @@
 				}],
 				"minecraft:tooltip_display": {
         "hidden_components": [
-          "minecraft:attribute_modifiers",
-		  "minecraft:enchantments"
+          "minecraft:attribute_modifiers"
         ]
       }
 		}

@@ -14,7 +14,7 @@
 		"components": {
 			"minecraft:item_name": {"translate": "Meteoric Dagger"},
 			"minecraft:max_damage": 1000,
-			"minecraft:enchantment_glint_override": false,
+			
 			
 			"minecraft:item_model": "bracken:average_weapons/meteoric/dagger",
 			"minecraft:lore": [
@@ -59,8 +59,7 @@
 				}],
 				"minecraft:tooltip_display": {
         "hidden_components": [
-          "minecraft:attribute_modifiers",
-		  "minecraft:enchantments"
+          "minecraft:attribute_modifiers"
         ]
       },
 			"attack_animation": {

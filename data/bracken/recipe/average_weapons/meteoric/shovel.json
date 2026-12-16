@@ -15,7 +15,7 @@
 		"components": {
 			"minecraft:max_damage": 1000,
 			"minecraft:item_name": {"translate": "Meteoric Shovel"},
-			"minecraft:enchantment_glint_override": false,
+			
 			
 			"minecraft:item_model": "bracken:average_weapons/meteoric/shovel",
 			"minecraft:lore": [
@@ -39,8 +39,7 @@
 				}],
 				"minecraft:tooltip_display": {
         "hidden_components": [
-          "minecraft:attribute_modifiers",
-		  "minecraft:enchantments"
+          "minecraft:attribute_modifiers"
         ]
       }
 		}

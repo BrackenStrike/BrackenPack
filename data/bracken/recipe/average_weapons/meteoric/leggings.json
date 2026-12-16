@@ -14,17 +14,13 @@
 		"components": {
 			"minecraft:max_damage": 478,
 			"minecraft:item_name": {"translate": "Meteoric Leggings"},
-			"minecraft:enchantment_glint_override": false,
+			
 			
 			"minecraft:equippable": {
 				"slot": "legs",
 				"asset_id": "bracken:meteoric"
 			},
-			"minecraft:tooltip_display": {
-        "hidden_components": [          
-		  "minecraft:enchantments"
-        ]
-      },
+			
 			"minecraft:item_model": "bracken:average_weapons/meteoric/leggings"
 		}
 	}
