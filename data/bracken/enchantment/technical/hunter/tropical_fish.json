@@ -28,7 +28,7 @@
                         "tags": [
                             {
                                 "expected": true,
-                                "id": "#minecraft:witch_resistant_to"
+                                "id": "minecraft:thorns"
                             },
                             {
                                 "expected": false,

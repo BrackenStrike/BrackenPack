@@ -69,8 +69,8 @@
                     "to_apply": "minecraft:slow_falling",
                     "min_duration": 1,
                     "max_duration": 1,
-                    "min_amplifier": 0,
-                    "max_amplifier": 0
+                    "min_amplifier": 1,
+                    "max_amplifier": 1
                 }
             }
         ]

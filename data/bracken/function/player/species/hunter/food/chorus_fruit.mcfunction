@@ -1,5 +1,5 @@
 advancement revoke @s only bracken:technical/species/hunter/chorus_fruit
-function bracken:player/species/hunter/morph
+execute unless entity @s[scores={bp.hunter_morph=19}] run function bracken:player/species/hunter/morph
 
 
 scoreboard players set @s bp.hunter_morph 19
