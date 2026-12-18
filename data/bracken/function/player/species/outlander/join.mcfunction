@@ -4,7 +4,7 @@
 ##########################################################
 
 function bracken:player/species/common/join.macro {species:outlander, Species:Outlander}
-
+clear @s *[minecraft:custom_data~{bracken:{id:"species_scroll"}}]
 attribute @s minecraft:scale modifier add bracken:outlander.scale -0.35 add_multiplied_base
 attribute @s minecraft:block_interaction_range modifier add bracken:outlander.block_range 0.25 add_multiplied_base
 attribute @s minecraft:sneaking_speed modifier add bracken:outlander.sneaking_speed 1 add_multiplied_base

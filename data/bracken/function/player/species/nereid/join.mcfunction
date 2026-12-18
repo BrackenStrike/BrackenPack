@@ -4,7 +4,7 @@
 ##########################################################
 
 function bracken:player/species/common/join.macro {species:nereid, Species:Nereid}
-
+clear @s *[minecraft:custom_data~{bracken:{id:"species_scroll"}}]
 # so sad had to remove water movement efficiency because it combines with dolphins_grace to make the most broken thing
 #attribute @s minecraft:water_movement_efficiency modifier add bracken:nereid.water_movement_efficiency 1 add_value
 

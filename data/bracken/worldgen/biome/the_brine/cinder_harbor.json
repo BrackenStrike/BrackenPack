@@ -5,7 +5,7 @@
                 "particle": {
                     "type": "minecraft:large_smoke"
                 },
-                "probability": 0.00625
+                "probability": 0.00325
             }
         ],
         "minecraft:gameplay/natural_mob_spawns": {

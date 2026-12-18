@@ -4,7 +4,7 @@
 ##########################################################
 
 function bracken:player/species/common/join.macro {species:frostkin, Species:Frostkin}
-
+clear @s *[minecraft:custom_data~{bracken:{id:"species_scroll"}}]
 attribute @s minecraft:armor modifier add bracken:frostkin.armor 4 add_value
 attribute @s minecraft:armor_toughness modifier add bracken:frostkin.armor_toughness 4 add_value
 attribute @s minecraft:scale modifier add bracken:frostkin.scale 0.32 add_multiplied_base

@@ -4,7 +4,7 @@
 ##########################################################
 
 function bracken:player/species/common/join.macro {species:dweller, Species:Dweller}
-
+clear @s *[minecraft:custom_data~{bracken:{id:"species_scroll"}}]
 attribute @s minecraft:scale modifier add bracken:dweller.scale -0.25 add_multiplied_base
 attribute @s minecraft:block_break_speed modifier add bracken:dweller.break 0.5 add_multiplied_base
 

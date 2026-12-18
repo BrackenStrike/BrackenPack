@@ -26,6 +26,6 @@ execute if predicate bracken:item/empty_slot/offhand \
     ]
 
 # Teleportation destination particles
-execute if items entity @s weapon.offhand *[minecraft:custom_data~{bracken:{id:"enderling_controlled_teleport"}}] \
+#execute if items entity @s weapon.offhand *[minecraft:custom_data~{bracken:{id:"enderling_controlled_teleport"}}] \
     anchored eyes positioned ^ ^ ^ \
     run function bracken:player/species/enderling/indicator/raycast

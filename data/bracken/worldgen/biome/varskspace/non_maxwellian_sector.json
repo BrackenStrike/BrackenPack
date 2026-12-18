@@ -19,19 +19,7 @@
         },
         "probability": 0.00118093334
       }
-    ],
-    "minecraft:gameplay/natural_mob_spawns": {
-      "spawns_by_category": {
-        "monster": [
-          {
-            "type": "minecraft:silverfish",
-            "count": 1,
-            "weight": 5
-          }
-        ]
-      },
-      "spawn_costs": {}
-    }
+    ]
   },
   "carvers": [],
   "features": [

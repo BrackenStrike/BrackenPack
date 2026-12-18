@@ -6,6 +6,7 @@
 function bracken:player/species/common/join.macro {species:automech, Species:Automech}
 advancement revoke @s only bracken:technical/omnitrigger/enable_books
 
+clear @s *[minecraft:custom_data~{bracken:{id:"species_scroll"}}]
 attribute @s minecraft:scale modifier add bracken:automech.scale 0.5 add_multiplied_base
 attribute @s minecraft:armor modifier add bracken:automech.armor 8 add_value
 attribute @s minecraft:knockback_resistance modifier add bracken:automech.knockback_resistance 0.65 add_value

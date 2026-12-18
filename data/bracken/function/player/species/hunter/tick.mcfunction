@@ -5,11 +5,7 @@
 
 execute unless function bracken:player/species/revoke_tick/hunter run return fail
 
-execute if predicate bracken:periodic/10t \
-    if predicate bracken:input/shift \
-    if predicate bracken:has_target \
-    at @s anchored eyes \
-    run function bracken:player/species/hunter/stalk/raycast
+
 
 execute if items entity @s bracken:hunter_no_helmet *[minecraft:custom_data~{bracken:{id:"hunter_morph_helmet"}}] \
     run clear @s *[minecraft:custom_data~{bracken:{id:"hunter_morph_helmet"}}]

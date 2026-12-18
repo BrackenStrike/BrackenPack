@@ -4,3 +4,9 @@ execute if predicate bracken:periodic/10t \
 
     effect clear @s poison
     effect give @s hunger 2 0 true
+
+    execute if predicate bracken:periodic/10t \
+    if predicate bracken:input/shift \
+    if predicate bracken:has_target \
+    at @s anchored eyes \
+    run function bracken:player/species/hunter/stalk/raycast
