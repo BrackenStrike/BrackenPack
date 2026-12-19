@@ -16,7 +16,7 @@
 			"minecraft:item_name": {"translate": "Meteoric Short Spear"},
 			
 			
-			"minecraft:item_model": "bracken:average_weapons/meteoric/short_spear",
+			"minecraft:item_model": "bracken:average_weapons/meteoric/short_spear","minecraft:enchantment_glint_override": false,
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},
 				{"translate":"When in Main Hand:","color":"gray","italic":false},

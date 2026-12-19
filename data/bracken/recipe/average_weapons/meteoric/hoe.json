@@ -17,7 +17,7 @@
 			"minecraft:item_name": {"translate": "Meteoric Hoe"},
 			
 			
-			"minecraft:item_model": "bracken:average_weapons/meteoric/hoe",
+			"minecraft:item_model": "bracken:average_weapons/meteoric/hoe","minecraft:enchantment_glint_override": false,
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},
 				{"translate":"When in Main Hand:","color":"gray","italic":false},
