@@ -30,9 +30,19 @@
                         "type": "minecraft:mul",
                         "left": 0.64,
                         "right": {
-                            "type": "minecraft:interpolated",
-                            "cell_size_xz": 4,
-                            "cell_size_y": 8,
+                            "type": "minecraft:upscale",
+                            "x": {
+                                "cell_size": 4,
+                                "mode": "interpolate_linear"
+                            },
+                            "y": {
+                                "cell_size": 8,
+                                "mode": "interpolate_linear"
+                            },
+                            "z": {
+                                "cell_size": 4,
+                                "mode": "interpolate_linear"
+                            },
                             "input": {
                                 "type": "minecraft:blend_density",
                                 "input": {
@@ -169,9 +179,19 @@
             }
         },
         "chunk_surface_level": {
-            "type": "minecraft:interpolated",
-            "cell_size_xz": 16,
-            "cell_size_y": 1,
+            "type": "minecraft:upscale",
+            "x": {
+                "cell_size": 16,
+                "mode": "interpolate_linear"
+            },
+            "y": {
+                "cell_size": 1,
+                "mode": "interpolate_linear"
+            },
+            "z": {
+                "cell_size": 16,
+                "mode": "interpolate_linear"
+            },
             "input": {
                 "type": "minecraft:add",
                 "left": 4.0,

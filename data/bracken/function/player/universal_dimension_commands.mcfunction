@@ -6,7 +6,7 @@
 
 
 #glacium
-execute if entity @s[scores={bp.ice=1..}] run particle minecraft:item_snowball ~ ~ ~ 0.2 0.2 0.2 0.01 1
+execute if entity @s[scores={bp.ice=1..}] run particle item{item:"snowball"} ~ ~ ~ 0.2 0.2 0.2 0.01 1
 execute if entity @s[scores={bp.ice=5..}] run particle minecraft:cloud ~ ~ ~ 2 2 2 0.01 10
 
 #pax

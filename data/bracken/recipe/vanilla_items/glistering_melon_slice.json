@@ -22,6 +22,7 @@
       "minecraft:consumable": {
         "consume_seconds": 0.5,
         "animation": "eat",
+        "sound": "entity.generic.eat",
         "on_consume_effects": [
           {
             "type": "minecraft:apply_effects",

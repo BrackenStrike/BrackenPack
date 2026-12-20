@@ -97,8 +97,7 @@
                                         "location": {
                                             "fluid": {
                                                 "fluids": [
-                                                    "water",
-                                                    "flowing_water"
+                                                    "water"
                                                 ]
                                             }
                                         }
@@ -122,8 +121,7 @@
                                             "predicate": {
                                                 "fluid": {
                                                     "fluids": [
-                                                        "water",
-                                                        "flowing_water"
+                                                        "water"
                                                     ]
                                                 }
                                             }

@@ -24,8 +24,19 @@
                     "input": {
                         "left": 0.64,
                         "right": {
-                            "cell_size_xz": 16,
-                            "cell_size_y": 16,
+                            "type": "minecraft:upscale",
+                            "x": {
+                                "cell_size": 16,
+                                "mode": "interpolate_linear"
+                            },
+                            "y": {
+                                "cell_size": 16,
+                                "mode": "interpolate_linear"
+                            },
+                            "z": {
+                                "cell_size": 16,
+                                "mode": "interpolate_linear"
+                            },
                             "input": {
                                 "input": {
                                     "type": "minecraft:add",
@@ -154,8 +165,7 @@
                                     "right": -0.234375
                                 },
                                 "type": "minecraft:blend_density"
-                            },
-                            "type": "minecraft:interpolated"
+                            }
                         },
                         "type": "minecraft:mul"
                     },
@@ -169,9 +179,19 @@
         "depth": "bracken:varskspace/depth",
         "ridges": "minecraft:overworld/ridges",
         "chunk_surface_level": {
-            "type": "minecraft:interpolated",
-            "cell_size_xz": 16,
-            "cell_size_y": 1,
+            "type": "minecraft:upscale",
+            "x": {
+                "cell_size": 16,
+                "mode": "interpolate_linear"
+            },
+            "y": {
+                "cell_size": 1,
+                "mode": "interpolate_linear"
+            },
+            "z": {
+                "cell_size": 16,
+                "mode": "interpolate_linear"
+            },
             "input": {
                 "left": 4,
                 "right": {
