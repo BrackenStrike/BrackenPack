@@ -4,9 +4,10 @@
 		"entries": [{
 			"type": "minecraft:item",
 			"name": "minecraft:iron_shovel",
-			"functions": [{
-				"function": "minecraft:set_components",
+			"modifier": [{
+				"type": "minecraft:set_components",
 				"components": {
+					"minecraft:max_damage": 5,
 					
 					"minecraft:enchantments": {
 						"bracken:boon/banishment": 1
@@ -18,7 +19,7 @@
 				}
 			},
 			{
-				"function": "minecraft:set_attributes",
+				"type": "minecraft:set_attributes",
 				"modifiers": [{
 					"attribute": "minecraft:attack_speed",
 					"id": "bracken:wanderlight_wand",
@@ -27,9 +28,9 @@
 					"slot": "hand"
 				}]
 			},{
-				"function": "minecraft:set_name",
+				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Wanderlight Wand"
+				"name": {"translate": "Wanderlight Wand"}
 			}]
 		}]
 	}]

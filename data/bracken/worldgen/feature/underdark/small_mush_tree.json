@@ -1,0 +1,5 @@
+{
+    "type": "minecraft:random_selector",
+        "features": [],
+        "default": "bracken:underdark/small_mush_tree1"
+}

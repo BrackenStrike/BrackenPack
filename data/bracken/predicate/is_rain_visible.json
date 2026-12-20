@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:inverted",
+      "term": "bracken:rainless_biomes"
+    },
+    {
+      "type": "minecraft:weather_check",
+      "raining": true
+    }
+  ]
+}

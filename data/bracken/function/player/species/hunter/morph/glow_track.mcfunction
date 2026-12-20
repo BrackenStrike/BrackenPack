@@ -1,0 +1,1 @@
+effect give @p[distance=2..100] glowing 2 2 true

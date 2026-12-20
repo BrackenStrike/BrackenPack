@@ -3,8 +3,8 @@
 		"requirement": {
 			"trigger": "minecraft:lightning_strike",
 			"conditions": {
-				"lightning": [{
-					"condition": "minecraft:entity_properties",
+				"lightning": {
+					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
 						
@@ -15,13 +15,9 @@
 								"max": 3
 							}
 						},
-						"nbt": {
-						"Tags": [
-						"bp.varsk_lightning"
-					]
-              }
+						"entity_tags": { "all_of": [ "bp.varsk_lightning"] }
 					}
-				}]
+				}
 			}
 		}
 	},

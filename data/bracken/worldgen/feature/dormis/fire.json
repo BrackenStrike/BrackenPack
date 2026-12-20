@@ -1,0 +1,37 @@
+{
+    "type": "minecraft:tree",
+        "minimum_size": {
+            "type": "minecraft:two_layers_feature_size"
+        },
+        "trunk_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:fire"
+            }
+        },
+        "foliage_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:air"
+            }
+        },
+        "trunk_placer": {
+            "type": "minecraft:straight_trunk_placer",
+            "base_height": 1,
+            "height_rand_a": 0,
+            "height_rand_b": 0
+        },
+        "foliage_placer": {
+            "type": "minecraft:fancy_foliage_placer",
+            "radius": 1,
+            "offset": 0,
+            "height": 0
+        },
+        "below_trunk_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:magma_block"
+            }
+        },
+        "decorators": []
+}

@@ -1,5 +1,7 @@
 {
-	"description": "Curse of Fragility",
+	"description": {
+		"translate": "Curse of Fragility"
+	},
 	"slots": [
 		"any"
 	],

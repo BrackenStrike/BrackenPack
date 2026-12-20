@@ -6,7 +6,7 @@
 	"result": {
 		"id": "minecraft:netherite_pickaxe",
 		"components": {
-			"minecraft:item_name": "Netherite Pickaxe",
+			"minecraft:item_name": {"translate": "Netherite Pickaxe"},
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},
 				{"translate":"When in Main Hand:","color":"gray","italic":false},

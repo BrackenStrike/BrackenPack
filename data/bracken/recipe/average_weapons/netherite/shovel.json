@@ -6,7 +6,7 @@
 	"result": {
 		"id": "minecraft:netherite_shovel",
 		"components": {
-			"minecraft:item_name": "Netherite Shovel",
+			"minecraft:item_name": {"translate": "Netherite Shovel"},
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},
 				{"translate":"When in Main Hand:","color":"gray","italic":false},

@@ -13,7 +13,7 @@
 		"id": "minecraft:stone_shovel",
 		"components": {
 			"minecraft:max_damage": 59,
-			"minecraft:item_name": "Stone Short Spear",
+			"minecraft:item_name": {"translate": "Stone Short Spear"},
 			"minecraft:item_model": "bracken:average_weapons/stone/short_spear",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

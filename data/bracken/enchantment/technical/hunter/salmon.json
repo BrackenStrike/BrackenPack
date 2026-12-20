@@ -1,0 +1,83 @@
+{
+    "anvil_cost": 2,
+    "description": {
+        "text": "Salmon Morph",
+        "color": "#863a4f"
+    },
+    "max_cost": {
+        "base": 0,
+        "per_level_above_first": 8
+    },
+    "max_level": 1,
+    "min_cost": {
+        "base": 5,
+        "per_level_above_first": 8
+    },
+    "slots": [
+        "head"
+    ],
+    "supported_items": "iron_helmet",
+    "weight": 1,
+    "effects": {
+        "minecraft:post_attack": [
+            {
+                "affected": "victim",
+                "effect": {
+				"type": "minecraft:play_sound",
+				"sound": "minecraft:entity.salmon.hurt",
+				"volume": 1,
+				"pitch": 1
+			},
+                "enchanted": "victim",
+                "requirements": {
+                    "type": "minecraft:damage_source_properties",
+                    "predicate": {
+                        "is_direct": true
+                    }
+                }
+            }
+        ],
+        "minecraft:damage_immunity": [
+            {
+                "effect": {},
+                "requirements": {
+                    "type": "minecraft:damage_source_properties",
+                    "predicate": {
+                        "tags": [
+                            {
+                                "expected": true,
+                                "id": "minecraft:starve"
+                            },
+                            {
+                                "expected": false,
+                                "id": "#minecraft:bypasses_invulnerability"
+                            }
+                        ]
+                    }
+                }
+            }
+        ],
+        "minecraft:attributes": [
+            {
+                "attribute": "minecraft:water_movement_efficiency",
+                "id": "bracken:hunter.salmon",
+                "amount": 0.7,
+                "operation": "add_value"
+            },
+            {
+                "attribute": "movement_speed",
+                "amount": -0.03,
+                "id": "bracken:hunter.salmon",
+                "operation": "add_value"
+            }
+        ],
+        "tick": [
+            {
+                "effect": {
+                    "type": "run_function",
+                    "function": "bracken:player/species/hunter/morph/salmon"
+                }
+            }
+        ]
+    }
+}

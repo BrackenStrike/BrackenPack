@@ -1,0 +1,59 @@
+{
+    "type": "minecraft:tree",
+        "minimum_size": {
+            "type": "minecraft:two_layers_feature_size"
+        },
+        "trunk_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:cracked_deepslate_bricks"
+            }
+        },
+        "foliage_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:air"
+            }
+        },
+        "trunk_placer": {
+            "type": "minecraft:straight_trunk_placer",
+            "base_height": 1,
+            "height_rand_a": 2,
+            "height_rand_b": 3
+        },
+        "foliage_placer": {
+            "type": "minecraft:fancy_foliage_placer",
+            "radius": 1,
+            "offset": 2,
+            "height": 0
+        },
+        "below_trunk_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:cracked_polished_blackstone_bricks"
+            }
+        },
+        "decorators": [
+            {
+                "type": "minecraft:alter_ground",
+                "provider": {
+                    "type": "minecraft:rule_based",
+                    "rules": [{
+                        "if_true":{
+                            "type": "minecraft:matching_blocks",
+                            "blocks": [
+                                "gravel",
+                                "tuff"
+                            ]
+                        },
+                        "then": {
+                            "type": "minecraft:simple",
+                            "state": {
+                                "id": "minecraft:cracked_polished_blackstone_bricks"
+                            }
+                        }
+                    }]
+                }
+            }
+        ]
+}

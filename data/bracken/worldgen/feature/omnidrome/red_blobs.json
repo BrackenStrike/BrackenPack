@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:nether_bricks"
+        },
+        "state": {
+            "id": "minecraft:red_nether_bricks"
+        },
+        "radius": 9
+}

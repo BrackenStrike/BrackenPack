@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:water"
+        },
+        "state": {
+            "id": "minecraft:ice"
+        },
+        "radius": 3
+}

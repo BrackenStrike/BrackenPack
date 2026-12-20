@@ -1,6 +1,6 @@
 {
 	"description": {
-		"text": "It returned from the Void different...",
+		"translate": "It returned from the Void different...",
 		"color": "gray"
 	},
 	"supported_items": [],
@@ -25,7 +25,7 @@
 				"function": "bracken:item/nightfall/nightfall"
 			},
 			"requirements": {
-				"condition": "entity_properties",
+				"type": "entity_properties",
 				"entity": "this",
 				"predicate": {
 					"minecraft:entity_type": "minecraft:player",

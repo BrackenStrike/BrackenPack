@@ -1,14 +1,14 @@
 {
 	"type": "minecraft:smithing_transform",
-	"template": "minecraft:raiser_armor_trim_smithing_template",
+	"template": "minecraft:warden_spawn_egg",
 	"base": "minecraft:netherite_sword",
 	"addition": "minecraft:wolf_spawn_egg",
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Silversteel Rapier",
+			"minecraft:item_name": {"translate": "Silversteel Rapier"},
 			"minecraft:enchantments": {
-				"bracken:boon/silver": 1,"bracken:boon/cleansing": 1
+				"bracken:boon/silver": 1
 				},
 			"minecraft:enchantment_glint_override": false,
 			"minecraft:item_model": "bracken:average_weapons/silversteel/rapier",
@@ -48,7 +48,7 @@
           "minecraft:attribute_modifiers"
         ]
       },
-			"swing_animation": {
+			"attack_animation": {
 				"type": "stab"
 			}
 		}

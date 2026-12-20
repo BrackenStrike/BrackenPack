@@ -1,13 +1,13 @@
 {
 	"type": "minecraft:smithing_transform",
-	"template": "minecraft:wayfinder_armor_trim_smithing_template",
+	"template": "minecraft:witch_spawn_egg",
 	"base": "minecraft:wooden_sword",
 	"addition": "minecraft:creeper_spawn_egg",
 	"result": {
 		"id": "minecraft:wooden_sword",
 		"components": {
 			"minecraft:max_damage": 500,
-			"minecraft:item_name": "Verdant Katana",
+			"minecraft:item_name": {"translate": "Verdant Katana"},
 			"minecraft:item_model": "bracken:average_weapons/verdant/katana",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0.25,

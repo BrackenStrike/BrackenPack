@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:honey_block"
+        },
+        "state": {
+            "id": "minecraft:ochre_froglight"
+        },
+        "radius": 0
+}

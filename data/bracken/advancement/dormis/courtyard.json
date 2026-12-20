@@ -2,7 +2,7 @@
 	"parent": "bracken:dormis/yellow",
 	"display": {
 		"title": {
-			"translate": "An Awful Lot of an Alloted Lot"
+			"translate": "An Awful Lot of an Allotted Lot"
 		},
 		"description": {
 			"translate": "Find the Thrall's courtyard",
@@ -20,8 +20,8 @@
 		"bracken:dormis/courtyard1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player": [{
-					"condition": "minecraft:entity_properties",
+				"player": {
+					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
 						"location": {
@@ -29,11 +29,8 @@
 							"structures": "bracken:dormis_thrall_courtyard"
 						}
 					}
-				}]
+				}
 			}
 		}
-	},
-	"requirements": [[
-		"bracken:dormis/courtyard1"
-	]]
+	}
 }

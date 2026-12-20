@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:block_blob",
+        "can_place_on": {
+            "type": "matching_blocks",
+            "blocks": [
+                "grass_block",
+                "crimson_nylium",
+                "moss_block"
+            ]
+        },
+        "state": {
+            "id": "minecraft:nether_quartz_ore"
+        }
+}

@@ -1,6 +1,6 @@
 {
   "type": "minecraft:confirmation",
-  "title": "Human Details",
+  "title": [{"translate": "Human Details"}],
   "can_close_with_escape": true,
   "body": [
     {
@@ -15,19 +15,19 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "2 blocks tall"
+      "contents": {"translate": "2 blocks tall"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "10 hearts"
+      "contents": {"translate": "10 hearts"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "Average movement speed"
+      "contents": {"translate": "Average movement speed"}
     }
   ],
   "yes": {
-    "label": "Yes",
+    "label": {"translate": "Yes"},
  
       "action": {
         "type": "run_command",
@@ -35,7 +35,7 @@
     }
   },
   "no": {
-    "label": "No, take me back",
+    "label": {"translate": "No, take me back"},
  
       "action": {
         "type": "show_dialog",

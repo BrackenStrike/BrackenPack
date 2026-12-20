@@ -1,0 +1,82 @@
+{
+    "anvil_cost": 2,
+    "description": {
+        "text": "Potato Morph",
+        "color": "#afa139"
+    },
+    "max_cost": {
+        "base": 0,
+        "per_level_above_first": 8
+    },
+    "max_level": 1,
+    "min_cost": {
+        "base": 5,
+        "per_level_above_first": 8
+    },
+    "slots": [
+        "head"
+    ],
+    "supported_items": "iron_helmet",
+    "weight": 1,
+    "effects": {
+        "minecraft:tick": [
+            {
+                "requirements": {
+                            "type": "any_of",
+                            "terms":[
+                                {
+                                    "type": "location_check",
+                                    "predicate": {
+                                        "can_see_sky": false
+                                    }
+                                },
+                                {
+                                    "type": "all_of",
+                                    "terms": [
+                                        {
+                                            "type": "float_value_check",
+                                            "value": {
+                                                "type": "environment_attribute",
+                                                "attribute": "visual/sun_angle"
+                                            },
+                                            "test": {
+                                                "max": 270.0
+                                            }
+                                        },
+                                        {
+                                            "type": "float_value_check",
+                                            "value": {
+                                                "type": "environment_attribute",
+                                                "attribute": "visual/sun_angle"
+                                            },
+                                            "test": {
+                                                "min": 90.0
+                                            }
+                                        }
+                                    ]
+                                }
+                            
+                    ]
+                },
+                "effect": {
+                    "type": "run_function",
+                    "function": "bracken:player/species/hunter/base_hunger"
+                }
+            }
+        ],
+        "attributes": [
+            {
+                "attribute": "block_break_speed",
+                "amount": 0.4,
+                "id": "bracken:hunter.potato",
+                "operation": "add_multiplied_base"
+            },
+            {
+                "attribute": "camera_distance",
+                "amount": 6,
+                "id": "bracken:hunter.potato",
+                "operation": "add_value"
+            }
+        ]
+    }
+}

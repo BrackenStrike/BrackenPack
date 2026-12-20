@@ -1,0 +1,8 @@
+{
+    "type": "minecraft:random_selector",
+        "features": [],
+        "default": {
+            "feature": "minecraft:huge_red_mushroom",
+            "placement": []
+        }
+}

@@ -1,6 +1,11 @@
 {
     "type": "minecraft:jigsaw",
-    "biomes": "bracken:the_brine/blossom_reef",
+    "biomes": [
+        
+        "bracken:the_brine/blossom_reef"
+        
+
+    ],
     "spawn_overrides": {},
     "start_pool": "bracken:reef/tempestflower",
     "size": 6,

@@ -1,0 +1,49 @@
+{
+    "type": "minecraft:huge_fungus",
+        "hat_state": {
+            "properties": {
+                "west": "false",
+                "up": "false",
+                "south": "false",
+                "north": "false",
+                "east": "false",
+                "down": "false"
+            },
+            "id": "minecraft:brown_mushroom_block"
+        },
+        "decor_state": {
+            "id": "minecraft:shroomlight"
+        },
+        "planted": false,
+        "valid_base_block": {
+            "id": "minecraft:mycelium",
+            "properties": {
+                "snowy": "false"
+            }
+        },
+        "stem_state": {
+            "properties": {
+                "west": "true",
+                "up": "true",
+                "south": "true",
+                "north": "true",
+                "east": "true",
+                "down": "true"
+            },
+            "id": "minecraft:mushroom_stem"
+        },
+        "replaceable_blocks": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+                "minecraft:oak_sapling",
+                "minecraft:mangrove_propagule",
+                "minecraft:brown_mushroom",
+                "minecraft:red_mushroom",
+                "minecraft:sugar_cane",
+                "minecraft:warped_fungus",
+                "minecraft:crimson_fungus",
+                "minecraft:twisting_vines",
+                "minecraft:twisting_vines_plant"
+            ]
+        }
+}

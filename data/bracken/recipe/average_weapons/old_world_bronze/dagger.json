@@ -1,12 +1,12 @@
 {
 	"type": "minecraft:smithing_transform",
-	"template": "minecraft:coast_armor_trim_smithing_template",
+	"template": "minecraft:zoglin_spawn_egg",
 	"base": "minecraft:netherite_sword",
 	"addition": "minecraft:cat_spawn_egg",
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Old World Bronze Dagger",
+			"minecraft:item_name": {"translate": "Old World Bronze Dagger"},
 			"minecraft:item_model": "bracken:average_weapons/old_world_bronze/dagger",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},
@@ -53,7 +53,7 @@
           "minecraft:attribute_modifiers"
         ]
       },
-			"swing_animation": {
+			"attack_animation": {
 				"type": "stab"
 			}
 		}

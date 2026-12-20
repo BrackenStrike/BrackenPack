@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:end_stone"
+        },
+        "state": {
+            "id": "minecraft:smooth_quartz"
+        },
+        "radius": 10
+}

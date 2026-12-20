@@ -12,7 +12,7 @@
 		"id": "minecraft:wooden_shovel",
 		"components": {
 			"minecraft:max_damage": 59,
-			"minecraft:item_name": "Wooden Staff",
+			"minecraft:item_name": {"translate": "Wooden Staff"},
 			"minecraft:item_model": "bracken:average_weapons/wooden/staff",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

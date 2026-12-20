@@ -1,6 +1,11 @@
 {
     "type": "minecraft:jigsaw",
-    "biomes": "bracken:the_brine/kelp_cove",
+    "biomes": [
+        
+        "bracken:the_brine/kelp_cove",
+        "bracken:the_brine/yonder_saltbreaker_bay"
+
+    ],
     "spawn_overrides": {},
     "start_pool": "bracken:reef/glass_elver",
     "size": 6,

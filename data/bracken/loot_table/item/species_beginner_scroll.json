@@ -3,24 +3,24 @@
 		"rolls": 1,
 		"entries": [{
 			"type": "minecraft:item",
-			"name": "minecraft:apple"
+			"name": "minecraft:carrot_on_a_stick"
 		}],
-		"functions": [{
-			"function": "minecraft:set_name",
+		"modifier": [{
+			"type": "minecraft:set_name",
 			"target": "item_name",
-			"name": "Bracken Species Scroll"
+			"name": {"translate":"Bracken Species Scroll"}
 		},
 		{
-				"function": "minecraft:set_lore",
+				"type": "minecraft:set_lore",
 				"lore": [{
-					"translate": "Eat to open species options.",
+					"translate": "Right click to open species options.",
 					"color": "gray",
 					"italic": false
 				}],
 				"mode": "insert"
 			},
 			{
-			"function": "minecraft:set_components",
+			"type": "minecraft:set_components",
 			"components": {
 				"minecraft:item_model": "bracken:species_beginner_book",
 				"minecraft:food": {
@@ -31,8 +31,8 @@
 				"minecraft:rarity": "rare"
 			}
 		},{
-			"function": "minecraft:set_custom_data",
-			"tag": "{bp:{id:\"species_scroll_with_dim\"}}"
+			"type": "minecraft:set_custom_data",
+			"tag": "{bp:{id:\"species_scroll\"}}"
 		}]
 	}]
 }

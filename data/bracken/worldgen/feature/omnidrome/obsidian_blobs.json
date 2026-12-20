@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:nether_bricks"
+        },
+        "state": {
+            "id": "minecraft:obsidian"
+        },
+        "radius": 5
+}

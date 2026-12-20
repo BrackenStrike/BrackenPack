@@ -13,11 +13,14 @@
 		"id": "minecraft:netherite_chestplate",
 		"components": {
 			"minecraft:max_damage": 515,
+			
 			"minecraft:equippable": {
 				"slot": "chest",
 				"asset_id": "bracken:meteoric"
 			},
-			"minecraft:item_name": "Meteoric Chestplate",
+			"minecraft:item_name": {"translate": "Meteoric Chestplate"},
+			
+			"minecraft:enchantment_glint_override": false,
 			"minecraft:item_model": "bracken:average_weapons/meteoric/chestplate"
 		}
 	}

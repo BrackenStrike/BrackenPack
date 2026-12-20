@@ -10,7 +10,7 @@
 		"id": "minecraft:tropical_fish_spawn_egg",
 		"count": 9,
 		"components": {
-			"minecraft:item_name": "Old World Bronze Assarion",
+			"minecraft:item_name": {"translate": "Old World Bronze Assarion"},
 			"minecraft:entity_data": {
 				"id": "minecraft:player"
 			},

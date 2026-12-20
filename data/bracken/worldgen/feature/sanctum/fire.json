@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:simple_block",
+        "to_place": {
+            "state": {
+                "properties": {
+                    "west": "false",
+                    "up": "false",
+                    "south": "false",
+                    "north": "false",
+                    "east": "false",
+                    "age": "0"
+                },
+                "id": "minecraft:fire"
+            },
+            "type": "minecraft:simple"
+        }
+}

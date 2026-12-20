@@ -20,8 +20,6 @@ execute if entity @s[scores={bp.boss_health=..12}] run function bracken:entity/b
 #arrow rain
 execute if score @s bp.boss_1 matches 1.. run function bracken:entity/boss/fae_emperor/attacks/arrow_rain
 
-#bomb fuse
-execute if score @s bp.boss_2 matches 1.. run function bracken:entity/boss/fae_emperor/attacks/bomb_fuse
 
 
 ########## 1 second counter

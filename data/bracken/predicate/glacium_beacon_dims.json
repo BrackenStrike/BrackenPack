@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+      "bracken:dimensions/glacium",
+      "bracken:dimensions/overworld",
+      "bracken:dimensions/varskspace"
+  ]
+}

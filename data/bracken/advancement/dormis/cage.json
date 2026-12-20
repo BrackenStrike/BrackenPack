@@ -17,23 +17,20 @@
 		"hidden": false
 	},
 	"criteria": {
-		"bracken:dormis/cage1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": [{
-					"condition": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"location": {
-							"dimension": "bracken:dormis",
-							"structures": "bracken:dormis_cage"
-						}
-					}
-				}]
-			}
-		}
-	},
-	"requirements": [[
-		"bracken:dormis/cage1"
-	]]
+        "bracken:dormis/cage1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:location": {
+                            "dimension": "bracken:dormis",
+                            "structures": "bracken:dormis_cage"
+                        }
+                    }
+                }
+            }
+        }
+    }
 }

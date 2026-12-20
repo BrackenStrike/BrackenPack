@@ -1,0 +1,68 @@
+{
+    "type": "minecraft:tree",
+        "ignore_vines": false,
+        "minimum_size": {
+            "limit": 1,
+            "lower_size": 1,
+            "upper_size": 2,
+            "type": "minecraft:two_layers_feature_size"
+        },
+        "decorators": [
+            {
+                "type": "minecraft:alter_ground",
+                "provider": {
+                    "type": "minecraft:rule_based",
+                    "rules": [{
+                        "if_true":{
+                            "type": "minecraft:matching_blocks",
+                            "blocks": [
+                                "dirt"
+                            ]
+                        },
+                        "then": {
+                            "type": "minecraft:simple",
+                            "state": {
+                                "properties": {
+                                    "snowy": "true"
+                                },
+                                "id": "minecraft:grass_block"
+                            }
+                        }
+                    }]
+                }
+            }
+        ],
+        "trunk_provider": {
+            "state": {
+                "properties": {
+                    "axis": "y"
+                },
+                "id": "minecraft:polished_basalt"
+            },
+            "type": "minecraft:simple"
+        },
+        "foliage_provider": {
+            "state": {
+                "id": "minecraft:warped_wart_block"
+            },
+            "type": "minecraft:simple"
+        },
+        "foliage_placer": {
+            "radius": 0,
+            "offset": 0,
+            "crown_height": 15,
+            "type": "minecraft:mega_pine_foliage_placer"
+        },
+        "trunk_placer": {
+            "base_height": 13,
+            "height_rand_a": 2,
+            "height_rand_b": 14,
+            "type": "minecraft:giant_trunk_placer"
+        },
+        "below_trunk_provider": {
+            "state": {
+                "id": "minecraft:dirt"
+            },
+            "type": "minecraft:simple"
+        }
+}

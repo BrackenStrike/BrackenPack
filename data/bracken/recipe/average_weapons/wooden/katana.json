@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:wooden_sword",
 		"components": {
-			"minecraft:item_name": "Wooden Katana",
+			"minecraft:item_name": {"translate": "Wooden Katana"},
 			"minecraft:item_model": "bracken:average_weapons/wooden/katana",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0.25,

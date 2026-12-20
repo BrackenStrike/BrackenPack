@@ -6,14 +6,15 @@
                 {
                     "type": "minecraft:loot_table",
                     "value": "bracken:item/panacea/panaspore",
-                    "functions": [{
-                        "function": "set_count",
+                    "modifier": [{
+                        "type": "set_count",
                         "count": 3
                     },{
-                        "function": "enchanted_count_increase",
+                        "type": "enchanted_count_increase",
                         "count": {
                             "max": 3,
-                            "min": 1
+                            "type": "uniform",
+			        		"min": 1
                         },
                         "enchantment": "minecraft:looting"
                     }]
@@ -26,17 +27,19 @@
                 {
                     "type": "minecraft:item",
                     "name": "minecraft:gunpowder",
-                    "functions": [{
-                        "function": "set_count",
+                    "modifier": [{
+                        "type": "set_count",
                         "count": {
-                            "min": 5,
+                            "type": "uniform",
+				        	"min": 5,
                             "max": 12
                         }
                     },{
-                        "function": "enchanted_count_increase",
+                        "type": "enchanted_count_increase",
                         "count": {
                             "max": 5,
-                            "min": 1
+                            "type": "uniform",
+				        	"min": 1
                         },
                         "enchantment": "minecraft:looting"
                     }]

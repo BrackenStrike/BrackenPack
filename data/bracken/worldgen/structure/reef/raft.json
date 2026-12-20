@@ -1,6 +1,10 @@
 {
     "type": "minecraft:jigsaw",
-    "biomes": "bracken:the_brine/incursive_fungus",
+    "biomes": [
+        "bracken:the_brine/incursive_fungus",
+        "bracken:the_brine/sugar_sand_beach"
+
+    ],
     "spawn_overrides": {},
     "start_pool": "bracken:reef/raft",
     "size": 6,

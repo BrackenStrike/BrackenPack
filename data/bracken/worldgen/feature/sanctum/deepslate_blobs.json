@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:cracked_polished_blackstone_bricks"
+        },
+        "state": {
+            "id": "minecraft:polished_deepslate"
+        },
+        "radius": 1
+}

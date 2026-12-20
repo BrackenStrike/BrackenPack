@@ -1,0 +1,48 @@
+{
+    "type": "minecraft:tree",
+        "ignore_vines": false,
+        "minimum_size": {
+            "limit": 1,
+            "lower_size": 0,
+            "upper_size": 1,
+            "type": "minecraft:two_layers_feature_size"
+        },
+        "decorators": [],
+        "trunk_provider": {
+            "state": {
+                "properties": {
+                    "axis": "y"
+                },
+                "id": "minecraft:dark_oak_log"
+            },
+            "type": "minecraft:simple"
+        },
+        "foliage_provider": {
+            "state": {
+                "properties": {
+                    "persistent": "false",
+                    "distance": "7"
+                },
+                "id": "minecraft:spruce_leaves"
+            },
+            "type": "minecraft:simple"
+        },
+        "foliage_placer": {
+            "radius": 2,
+            "offset": 0,
+            "height": 3,
+            "type": "minecraft:jungle_foliage_placer"
+        },
+        "trunk_placer": {
+            "base_height": 3,
+            "height_rand_a": 3,
+            "height_rand_b": 0,
+            "type": "minecraft:mega_jungle_trunk_placer"
+        },
+        "below_trunk_provider": {
+            "state": {
+                "id": "minecraft:dirt"
+            },
+            "type": "minecraft:simple"
+        }
+}

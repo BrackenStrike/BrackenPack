@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:netherrack"
+        },
+        "state": {
+            "id": "minecraft:white_concrete_powder"
+        },
+        "radius": 8
+}

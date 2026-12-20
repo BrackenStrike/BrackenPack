@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:block_pile",
+        "state_provider": {
+            "entries": [
+                {
+                    "weight": 1,
+                    "data": {
+                        "id": "minecraft:ice"
+                    }
+                }
+            ],
+            "type": "minecraft:weighted"
+        }
+}

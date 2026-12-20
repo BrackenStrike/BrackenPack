@@ -1,6 +1,9 @@
 {
     "type": "minecraft:jigsaw",
-    "biomes": "bracken:the_brine/yonder_saltbreaker_bay",
+    "biomes": [
+        "bracken:the_brine/yonder_saltbreaker_bay"
+
+    ],
     "spawn_overrides": {},
     "start_pool": "bracken:the_brine/brine_zeppelin",
     "size": 6,

@@ -1,12 +1,12 @@
 {
 	"type": "minecraft:smithing_transform",
-	"template": "minecraft:shaper_armor_trim_smithing_template",
+	"template": "minecraft:wandering_trader_spawn_egg",
 	"base": "minecraft:netherite_sword",
 	"addition": "minecraft:cat_spawn_egg",
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Old World Bronze Sabre",
+			"minecraft:item_name": {"translate": "Old World Bronze Sabre"},
 			"minecraft:item_model": "bracken:average_weapons/old_world_bronze/sabre",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

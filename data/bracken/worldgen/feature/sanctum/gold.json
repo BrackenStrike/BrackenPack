@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:tuff"
+        },
+        "state": {
+            "id": "minecraft:gilded_blackstone"
+        },
+        "radius": 0
+}

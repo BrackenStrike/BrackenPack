@@ -1,0 +1,7 @@
+{
+	"type": "any_of",
+	"terms": [
+		"bracken:item/unruly_compass_mainhand",
+		"bracken:item/unruly_compass_offhand"
+	]
+}

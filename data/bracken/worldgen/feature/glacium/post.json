@@ -1,0 +1,41 @@
+{
+    "type": "minecraft:tree",
+        "minimum_size": {
+            "type": "minecraft:two_layers_feature_size"
+        },
+        "trunk_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:stone_brick_wall"
+            }
+        },
+        "foliage_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:soul_lantern",
+                "properties": {
+                    "waterlogged": "false",
+                    "hanging": "false"
+                }
+            }
+        },
+        "trunk_placer": {
+            "type": "minecraft:straight_trunk_placer",
+            "base_height": 1,
+            "height_rand_a": 2,
+            "height_rand_b": 0
+        },
+        "foliage_placer": {
+            "type": "minecraft:acacia_foliage_placer",
+            "radius": 0,
+            "offset": 1,
+            "height": 1
+        },
+        "below_trunk_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:cracked_stone_bricks"
+            }
+        },
+        "decorators": []
+}

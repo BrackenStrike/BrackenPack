@@ -25,21 +25,18 @@
 		"bracken:glacium/valk1": {
 			"trigger": "minecraft:player_killed_entity",
 			"conditions": {
-				"entity": [{
-					"condition": "minecraft:entity_properties",
+				"entity": {
+					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
 						"minecraft:entity_type": "minecraft:drowned",
-						"nbt": "{Tags:[\"bp.valkyrie\"]}",
+						"entity_tags": { "all_of": [ "bp.valkyrie" ] },
 						"location": {
 							"dimension": "bracken:glacium"
 						}
 					}
-				}]
+				}
 			}
 		}
-	},
-	"requirements": [[
-		"bracken:glacium/valk1"
-	]]
+	}
 }

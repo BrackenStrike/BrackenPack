@@ -1,18 +1,17 @@
 {
 	"type": "minecraft:smithing_transform",
-	"template": "minecraft:dune_armor_trim_smithing_template",
+	"template": "minecraft:wither_skeleton_spawn_egg",
 	"base": "minecraft:iron_sword",
 	"addition": "minecraft:polar_bear_spawn_egg",
 	"result": {
 		"id": "minecraft:iron_sword",
 		"components": {
 			"minecraft:max_damage": 200,
-			"minecraft:item_name": "Cryolith Greatsword",
+			"minecraft:item_name": {"translate": "Cryolith Greatsword"},
 			"minecraft:item_model": "bracken:average_weapons/cryolith/greatsword",
 			"minecraft:enchantments": {
 				"minecraft:vanishing_curse": 1,
-				"bracken:boon/freezing": 1,
-				"bracken:curse/fragility": 1
+				"bracken:boon/freezing": 1
 			},
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:snow_block"
+        },
+        "state": {
+            "id": "minecraft:warped_wart_block"
+        },
+        "radius": 1
+}

@@ -6,7 +6,7 @@
 	"result": {
 		"id": "minecraft:netherite_hoe",
 		"components": {
-			"minecraft:item_name": "Netherite Hoe",
+			"minecraft:item_name": {"translate": "Netherite Hoe"},
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},
 				{"translate":"When in Main Hand:","color":"gray","italic":false},

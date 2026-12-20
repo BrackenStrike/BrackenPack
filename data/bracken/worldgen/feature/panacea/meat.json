@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:mossy_cobblestone"
+        },
+        "state": {
+            "id": "minecraft:nether_quartz_ore"
+        },
+        "radius": 4
+}

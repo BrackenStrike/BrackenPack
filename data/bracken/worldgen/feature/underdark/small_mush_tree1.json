@@ -1,0 +1,53 @@
+{
+    "type": "minecraft:tree",
+        "decorators": [],
+        "ignore_vines": true,
+        "minimum_size": {
+            "limit": 1,
+            "lower_size": 0,
+            "upper_size": 0,
+            "type": "minecraft:two_layers_feature_size"
+        },
+        "foliage_provider": {
+            "state": {
+                "properties": {
+                    "level": "9",
+                    "waterlogged": "false"
+                },
+                "id": "minecraft:light"
+            },
+            "type": "minecraft:simple"
+        },
+        "foliage_placer": {
+            "radius": 1,
+            "offset": 0,
+            "height": 3,
+            "type": "minecraft:fancy_foliage_placer"
+        },
+        "trunk_provider": {
+            "state": {
+                "properties": {
+                    "west": "true",
+                    "up": "true",
+                    "south": "true",
+                    "north": "true",
+                    "east": "true",
+                    "down": "true"
+                },
+                "id": "minecraft:mushroom_stem"
+            },
+            "type": "minecraft:simple"
+        },
+        "trunk_placer": {
+            "base_height": 11,
+            "height_rand_a": 6,
+            "height_rand_b": 6,
+            "type": "minecraft:forking_trunk_placer"
+        },
+        "below_trunk_provider": {
+            "state": {
+                "id": "minecraft:dirt"
+            },
+            "type": "minecraft:simple"
+        }
+}

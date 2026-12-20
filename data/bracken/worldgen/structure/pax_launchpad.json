@@ -1,6 +1,11 @@
 {
     "type": "minecraft:jigsaw",
-    "biomes": "bracken:pax/autumn_idyll",
+    "biomes":[ 
+        "bracken:pax/autumn_idyll",
+        "bracken:pax/cenotaph",
+        "bracken:pax/petal_grove"
+
+    ],
     "spawn_overrides": {},
     "start_pool": "bracken:pax_launchpad",
     "size": 6,

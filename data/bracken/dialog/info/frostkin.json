@@ -1,6 +1,6 @@
 {
   "type": "minecraft:notice",
-  "title": "Frostkin Details",
+  "title": [{"translate": "Frostkin Details"}],
   "can_close_with_escape": true,
   "body": [
     {
@@ -16,39 +16,39 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "2.64 blocks tall"
+      "contents": {"translate": "2.64 blocks tall"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "12 hearts"
+      "contents": {"translate": "12 hearts"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+4 natural armor"
+      "contents": {"translate": "+4 natural armor"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Bonus sweeping melee attacks"
+      "contents": {"translate": "+Bonus sweeping melee attacks"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Bonus step height"
+      "contents": {"translate": "+Bonus step height"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Immunity to slowness, poison, wither, hunger, and mining fatigue effects"
+      "contents": {"translate": "+Immunity to slowness, poison, wither, hunger, and mining fatigue effects"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "+Cannot starve"
+      "contents": {"translate": "+Cannot starve"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "-Granted weakness effect in hot biomes or dimensions"
+      "contents": {"translate": "-Granted weakness effect in hot biomes or dimensions"}
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "-Takes extra damage from fire sources"
+      "contents": {"translate": "-Takes extra damage from fire sources"}
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:diorite"
+        },
+        "state": {
+            "id": "minecraft:dead_brain_coral_block"
+        },
+        "radius": 2
+}

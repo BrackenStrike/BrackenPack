@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:air"
+        },
+        "state": {
+            "id": "minecraft:sea_lantern"
+        },
+        "radius": 0
+}

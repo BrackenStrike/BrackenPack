@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:iron_sword",
 		"components": {
-			"minecraft:item_name": "Iron Sabre",
+			"minecraft:item_name": {"translate": "Iron Sabre"},
 			"minecraft:item_model": "bracken:average_weapons/iron/sabre",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

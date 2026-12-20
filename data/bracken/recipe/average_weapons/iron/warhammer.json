@@ -12,7 +12,7 @@
 	},"result": {
 		"id": "minecraft:iron_sword",
 		"components": {
-			"minecraft:item_name": "Iron Warhammer",
+			"minecraft:item_name": {"translate": "Iron Warhammer"},
 			"minecraft:item_model": "bracken:average_weapons/iron/warhammer",
 			"minecraft:weapon": {
 				"disable_blocking_for_seconds": 3

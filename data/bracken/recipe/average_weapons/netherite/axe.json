@@ -6,7 +6,7 @@
 	"result": {
 		"id": "minecraft:netherite_axe",
 		"components": {
-			"minecraft:item_name": "Netherite Axe",
+			"minecraft:item_name": {"translate": "Netherite Axe"},
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},
 				{"translate":"When in Main Hand:","color":"gray","italic":false},

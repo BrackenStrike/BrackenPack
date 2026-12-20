@@ -1,6 +1,11 @@
 {
     "type": "minecraft:jigsaw",
-    "biomes": "bracken:the_brine/keeper_district",
+    "biomes": [
+        
+        "bracken:the_brine/keeper_district",
+        "bracken:the_brine/dead_reef"
+
+    ],
     "spawn_overrides": {},
     "start_pool": "bracken:brine_station_core",
     "size": 7,

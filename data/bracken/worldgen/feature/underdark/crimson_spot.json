@@ -1,0 +1,13 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "properties": {
+                "snowy": "false"
+            },
+            "id": "minecraft:mycelium"
+        },
+        "state": {
+            "id": "minecraft:crimson_nylium"
+        },
+        "radius": 0
+}

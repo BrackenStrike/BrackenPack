@@ -1,0 +1,46 @@
+{
+	"pools": [{
+		"rolls": 1,
+		"entries": [{
+			"type": "minecraft:item",
+			"name": "minecraft:nautilus_shell"
+		}],
+		"condition": {
+			"type": "minecraft:random_chance",
+			"chance": 0.12
+		}
+	},{
+		"rolls": {
+			"type": "uniform",
+			"min": 0,
+			"max": 1
+		},
+		"entries": [{
+			"type": "minecraft:item",
+			"name": "minecraft:prismarine_shard"
+		}]
+	},{
+		"rolls": 1,
+		"entries": [{
+			"type": "minecraft:item",
+			"name": "minecraft:melon_slice",
+			"modifier": [{
+				"type": "minecraft:set_count",
+				"count": {
+					"max": 2,
+					"type": "uniform",
+					"min": 0
+				}
+			},{
+				"type": "enchanted_count_increase",
+				"count": {
+					"max": 3.0,
+					"type": "uniform",
+					"min": 1.0
+				},
+				"enchantment": "looting",
+				"limit": 10
+			}]
+		}]
+	}]
+}

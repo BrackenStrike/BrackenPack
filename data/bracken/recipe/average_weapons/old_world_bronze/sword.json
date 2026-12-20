@@ -7,7 +7,7 @@
 		"id": "minecraft:netherite_sword",
 		"components": {
 			"minecraft:max_damage": 2070,
-			"minecraft:item_name": "Old World Bronze Sword",
+			"minecraft:item_name": {"translate": "Old World Bronze Sword"},
 			"minecraft:item_model": "bracken:average_weapons/old_world_bronze/sword",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

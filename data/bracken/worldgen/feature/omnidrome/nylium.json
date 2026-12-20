@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:obsidian"
+        },
+        "state": {
+            "id": "minecraft:crimson_nylium"
+        },
+        "radius": 2
+}

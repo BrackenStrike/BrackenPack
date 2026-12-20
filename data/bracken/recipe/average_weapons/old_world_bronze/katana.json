@@ -1,12 +1,12 @@
 {
 	"type": "minecraft:smithing_transform",
-	"template": "minecraft:wayfinder_armor_trim_smithing_template",
+	"template": "minecraft:witch_spawn_egg",
 	"base": "minecraft:netherite_sword",
 	"addition": "minecraft:cat_spawn_egg",
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Old World Bronze Katana",
+			"minecraft:item_name": {"translate": "Old World Bronze Katana"},
 			"minecraft:item_model": "bracken:average_weapons/old_world_bronze/katana",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0.25,

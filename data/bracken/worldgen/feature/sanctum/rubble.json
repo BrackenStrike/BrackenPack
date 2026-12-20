@@ -1,0 +1,37 @@
+{
+    "type": "minecraft:tree",
+        "minimum_size": {
+            "type": "minecraft:two_layers_feature_size"
+        },
+        "trunk_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:air"
+            }
+        },
+        "foliage_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:cracked_deepslate_bricks"
+            }
+        },
+        "trunk_placer": {
+            "type": "minecraft:mega_jungle_trunk_placer",
+            "base_height": 9,
+            "height_rand_a": 1,
+            "height_rand_b": 3
+        },
+        "foliage_placer": {
+            "type": "minecraft:fancy_foliage_placer",
+            "radius": 3,
+            "offset": 0,
+            "height": 15
+        },
+        "below_trunk_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:deepslate_bricks"
+            }
+        },
+        "decorators": []
+}

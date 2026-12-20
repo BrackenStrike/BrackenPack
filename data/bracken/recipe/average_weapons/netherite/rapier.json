@@ -1,12 +1,12 @@
 {
 	"type": "minecraft:smithing_transform",
-	"template": "minecraft:raiser_armor_trim_smithing_template",
+	"template": "minecraft:warden_spawn_egg",
 	"base": "minecraft:netherite_sword",
 	"addition": "minecraft:netherite_ingot",
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Netherite Rapier",
+			"minecraft:item_name": {"translate": "Netherite Rapier"},
 			"minecraft:item_model": "bracken:average_weapons/netherite/rapier",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0,
@@ -44,7 +44,7 @@
           "minecraft:attribute_modifiers"
         ]
       },
-			"swing_animation": {
+			"attack_animation": {
 				"type": "stab"
 			}
 		}

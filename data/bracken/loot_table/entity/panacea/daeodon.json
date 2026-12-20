@@ -6,17 +6,19 @@
                 {
                     "type": "minecraft:loot_table",
                     "value": "bracken:item/panacea/panaspore",
-                    "functions": [{
-                        "function": "set_count",
+                    "modifier": [{
+                        "type": "set_count",
                         "count": {
-                            "min": 0,
+                            "type": "uniform",
+				        	"min": 0,
                             "max": 2
                         }
                     },{
-                        "function": "enchanted_count_increase",
+                        "type": "enchanted_count_increase",
                         "count": {
                             "max": 3,
-                            "min": 1
+                            "type": "uniform",
+				        	"min": 1
                         },
                         "enchantment": "minecraft:looting"
                     }]
@@ -29,17 +31,19 @@
                 {
                     "type": "minecraft:item",
                     "name": "minecraft:porkchop",
-                    "functions": [{
-                        "function": "set_count",
+                    "modifier": [{
+                        "type": "set_count",
                         "count": {
-                            "min": 1,
+                            "type": "uniform",
+				        	"min": 1,
                             "max": 4
                         }
                     },{
-                        "function": "enchanted_count_increase",
+                        "type": "enchanted_count_increase",
                         "count": {
                             "max": 3,
-                            "min": 1
+                            "type": "uniform",
+				        	"min": 1
                         },
                         "enchantment": "minecraft:looting"
                     }]
@@ -52,17 +56,19 @@
                 {
                     "type": "minecraft:item",
                     "name": "minecraft:leather",
-                    "functions": [{
-                        "function": "set_count",
+                    "modifier": [{
+                        "type": "set_count",
                         "count": {
-                            "min": 1,
+                            "type": "uniform",
+				        	"min": 1,
                             "max": 4
                         }
                     },{
-                        "function": "enchanted_count_increase",
+                        "type": "enchanted_count_increase",
                         "count": {
                             "max": 3,
-                            "min": 1
+                            "type": "uniform",
+				        	"min": 1
                         },
                         "enchantment": "minecraft:looting"
                     }]

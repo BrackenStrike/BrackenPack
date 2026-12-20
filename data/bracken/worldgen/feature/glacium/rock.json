@@ -1,0 +1,44 @@
+{
+    "type": "minecraft:block_pile",
+        "state_provider": {
+            "entries": [
+                {
+                    "weight": 1,
+                    "data": {
+                        "id": "minecraft:diamond_ore"
+                    }
+                },
+                {
+                    "weight": 5,
+                    "data": {
+                        "id": "minecraft:stone"
+                    }
+                },
+                {
+                    "weight": 20,
+                    "data": {
+                        "id": "minecraft:stone_bricks"
+                    }
+                },
+                {
+                    "weight": 300,
+                    "data": {
+                        "id": "minecraft:snow_block"
+                    }
+                },
+                {
+                    "weight": 10,
+                    "data": {
+                        "id": "minecraft:smooth_stone"
+                    }
+                },
+                {
+                    "weight": 120,
+                    "data": {
+                        "id": "minecraft:cracked_stone_bricks"
+                    }
+                }
+            ],
+            "type": "minecraft:weighted"
+        }
+}

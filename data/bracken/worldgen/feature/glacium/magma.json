@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:magma_block"
+        },
+        "state": {
+            "id": "minecraft:shroomlight"
+        },
+        "radius": 0
+}

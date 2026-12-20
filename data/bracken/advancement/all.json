@@ -1,0 +1,74 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:netherite_boots"
+        },
+        "title": "Bracken Time",
+        "description": "Visit all dimensions of the Bracken Pack",
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+    },
+    "parent": "bracken:root",
+    "criteria": {
+        "bracken:dormis": {
+            "trigger": "location",
+            "conditions": {
+                "player": "bracken:dimensions/dormis"
+            }
+        },
+        "bracken:glacium": {
+            "trigger": "location",
+            "conditions": {
+                "player": "bracken:dimensions/glacium"
+            }
+        },
+        "bracken:omnidrome": {
+            "trigger": "location",
+            "conditions": {
+                "player": "bracken:dimensions/omnidrome"
+            }
+        },
+        "bracken:pax": {
+            "trigger": "location",
+            "conditions": {
+                "player": "bracken:dimensions/pax"
+            }
+        },
+        "bracken:sanctum": {
+            "trigger": "location",
+            "conditions": {
+                "player": "bracken:dimensions/sanctum"
+            }
+        },
+        "bracken:the_brine": {
+            "trigger": "location",
+            "conditions": {
+                "player": "bracken:dimensions/the_brine"
+            }
+        },
+        "bracken:the_underdark": {
+            "trigger": "location",
+            "conditions": {
+                "player": "bracken:dimensions/the_underdark"
+            }
+        },
+        "bracken:varskspace": {
+            "trigger": "location",
+            "conditions": {
+                "player": "bracken:dimensions/varskspace"
+            }
+        },
+        "bracken:void": {
+            "trigger": "location",
+            "conditions": {
+                "player": "bracken:dimensions/void"
+            }
+        }
+    },
+    "rewards": {
+        "experience": 2000
+    },
+    "sends_telemetry_event": true
+}

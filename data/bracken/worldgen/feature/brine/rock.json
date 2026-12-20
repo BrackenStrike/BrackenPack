@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:block_blob",
+        "can_place_on": {
+            "type": "matching_blocks",
+            "blocks": "rooted_dirt"
+        },
+        "state": {
+            "id": "minecraft:nether_gold_ore"
+        }
+}

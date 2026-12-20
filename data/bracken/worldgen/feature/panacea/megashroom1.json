@@ -1,0 +1,37 @@
+{
+    "type": "minecraft:tree",
+        "minimum_size": {
+            "type": "minecraft:two_layers_feature_size"
+        },
+        "trunk_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:mushroom_stem"
+            }
+        },
+        "foliage_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:red_mushroom_block"
+            }
+        },
+        "trunk_placer": {
+            "type": "minecraft:giant_trunk_placer",
+            "base_height": 12,
+            "height_rand_a": 2,
+            "height_rand_b": 0
+        },
+        "foliage_placer": {
+            "type": "minecraft:fancy_foliage_placer",
+            "radius": 4,
+            "offset": 0,
+            "height": 6
+        },
+        "below_trunk_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:mycelium"
+            }
+        },
+        "decorators": []
+}

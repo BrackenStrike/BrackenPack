@@ -3,11 +3,12 @@
 # Creators: Bracken and Grandmaster
 ##########################################################
 
-function bracken:player/species/common/heat_vulnerability
+execute unless function bracken:player/species/revoke_tick/frostkin run return fail
 
-execute unless predicate bracken:periodic/2t if predicate bracken:on_fire run damage @s 3.0 on_fire
-execute unless predicate bracken:periodic/2t if block ~ ~-1 ~ magma_block unless predicate bracken:sneak run damage @s 3.0 hot_floor
-execute unless predicate bracken:periodic/2t if block ~ ~ ~ #campfires unless predicate bracken:sneak run damage @s 3.0 campfire
+execute at @s[predicate=bracken:survival_like,predicate=bracken:hot_environment] \
+    run function bracken:player/species/common/hot_environment
+
+execute unless predicate bracken:periodic/2t run function bracken:player/species/frostkin/fire_damage
 execute if block ~ ~ ~ lava run damage @s 10.0 lava
 
 effect give @s[scores={bp.food=..15}] minecraft:saturation 1 0 true

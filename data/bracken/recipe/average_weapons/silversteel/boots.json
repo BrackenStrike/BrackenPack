@@ -12,9 +12,9 @@
 				"slot": "feet",
 				"asset_id": "bracken:silversteel"
 			},
-			"minecraft:item_name": "Silversteel Boots",
+			"minecraft:item_name": {"translate": "Silversteel Boots"},
 			"minecraft:enchantments": {
-				"bracken:boon/silver": 1,"bracken:boon/cleansing": 1
+				"bracken:boon/silver": 1
 				},
 			"minecraft:item_model": "bracken:average_weapons/silversteel/boots",
 			"minecraft:attribute_modifiers":[{

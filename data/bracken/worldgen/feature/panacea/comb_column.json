@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:block_pile",
+        "state_provider": {
+            "entries": [
+                {
+                    "weight": 1,
+                    "data": {
+                        "id": "minecraft:bee_nest"
+                    }
+                }
+            ],
+            "type": "minecraft:weighted"
+        }
+}

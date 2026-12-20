@@ -1,13 +1,13 @@
 {
 	"type": "minecraft:smithing_transform",
-	"template": "minecraft:wayfinder_armor_trim_smithing_template",
+	"template": "minecraft:witch_spawn_egg",
 	"base": "minecraft:iron_sword",
 	"addition": "minecraft:polar_bear_spawn_egg",
 	"result": {
 		"id": "minecraft:iron_sword",
 		"components": {
 			"minecraft:max_damage": 200,
-			"minecraft:item_name": "Cryolith Katana",
+			"minecraft:item_name": {"translate": "Cryolith Katana"},
 			"minecraft:item_model": "bracken:average_weapons/cryolith/katana",
 			"minecraft:blocks_attacks": {
   "block_delay_seconds": 0.25,
@@ -23,8 +23,7 @@
 },
 			"minecraft:enchantments": {
 				"minecraft:vanishing_curse": 1,
-				"bracken:boon/freezing": 1,
-				"bracken:curse/fragility": 1
+				"bracken:boon/freezing": 1
 			},
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

@@ -1,0 +1,119 @@
+{
+    "anvil_cost": 2,
+    "description": {
+        "text": "Mushroom Morph",
+        "color": "#7c511c"
+    },
+    "max_cost": {
+        "base": 0,
+        "per_level_above_first": 8
+    },
+    "max_level": 1,
+    "min_cost": {
+        "base": 5,
+        "per_level_above_first": 8
+    },
+    "slots": [
+        "head"
+    ],
+    "supported_items": "iron_helmet",
+    "weight": 1,
+    "effects": {
+        "minecraft:location_changed": [{
+			"effect": {
+				"type": "minecraft:replace_disk",
+				"block_state": {
+					"type": "minecraft:simple",
+					"state": {
+						"id": "minecraft:mycelium"
+					}
+				},
+				"height": 1.0,
+				"offset": [
+					0,-1,0
+				],
+				"predicate": {
+					"type": "minecraft:all_of",
+					"predicates": [{
+						"type": "minecraft:matching_block_tag",
+						"offset": [
+							0,1,0
+						],
+						"tag": "minecraft:air"
+					},{
+						"type": "minecraft:matching_blocks",
+						"blocks": "#bracken:all_but_mycelium"
+					}]
+				},
+				"radius": {
+					"type": "minecraft:clamped",
+					"max": 16.0,
+					"min": 0.0,
+					"value": {
+						"type": "minecraft:linear",
+						"base": 1.0,
+						"per_level_above_first": 1.0
+					}
+				},
+				"trigger_game_event": "minecraft:block_place"
+			},
+			"requirements": {
+				"type": "minecraft:entity_properties",
+				"entity": "this",
+				"predicate": {
+                    "type_specific/player": {
+                            "input": {
+                                "sneak": true
+                            }
+                        },
+					"flags": {
+						"is_on_ground": true
+					}
+				}
+			}
+		}],
+        "minecraft:tick": [
+            {
+                "effect": {
+                    "type": "run_function",
+                    "function": "bracken:player/species/hunter/base_hunger"
+                }
+            }],
+        
+        "minecraft:post_attack": [
+            {
+                "enchanted": "victim",
+                "affected": "attacker",
+                "effect": {
+                    "type": "minecraft:all_of",
+                    "effects": [
+                        {
+				"type": "minecraft:play_sound",
+				"sound": "minecraft:block.shelf_mushroom.step",
+				"volume": 1,
+				"pitch": 1
+			},
+                        {
+          "type": "minecraft:apply_exhaustion",
+          "amount": 3
+        }
+                    ]
+                }
+            },
+            {
+                "enchanted": "victim",
+                "affected": "victim",
+                "effect": {
+                        
+                            "type": "apply_mob_effect",
+                            "to_apply": "saturation",
+                            "max_amplifier": 0,
+                            "min_amplifier": 0,
+                            "max_duration": 0.2,
+                            "min_duration": 0.2
+                        }
+                    
+            }
+        ]
+    }
+}

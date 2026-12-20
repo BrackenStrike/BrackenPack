@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:diamond_sword",
 		"components": {
-			"minecraft:item_name": "Diamond Sickle",
+			"minecraft:item_name": {"translate": "Diamond Sickle"},
 			"minecraft:item_model": "bracken:average_weapons/diamond/sickle",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

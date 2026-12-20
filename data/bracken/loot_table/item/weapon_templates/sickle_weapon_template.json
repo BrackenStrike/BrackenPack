@@ -3,16 +3,19 @@
 		"rolls": 1,
 		"entries": [{
 			"type": "minecraft:item",
-			"name": "minecraft:vindicator_spawn_egg"
+			"name": "minecraft:pillager_spawn_egg"
 		}],
-		"functions": [{
-			"function": "minecraft:set_name",
+		"modifier": [{
+			"type": "minecraft:set_name",
 			"target": "item_name",
-			"name": "Sickle Weapon Template"
+			"name": {"translate":"Sickle Weapon Template"}
 		},{
-			"function": "minecraft:set_components",
+			"type": "minecraft:set_components",
 			"components": {
-				"minecraft:item_model": "bracken:weapon_templates/sickle"
+				"minecraft:item_model": "bracken:weapon_templates/sickle",
+				"minecraft:entity_data": {
+					"id": "minecraft:player"
+				}
 			}
 		}]
 	}]

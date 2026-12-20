@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:bedrock"
+        },
+        "state": {
+            "id": "minecraft:infested_stone"
+        },
+        "radius": 1
+}

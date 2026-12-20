@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:block_blob",
+        "can_place_on": {
+            "type": "matching_blocks",
+            "blocks": "coarse_dirt"
+        },
+        "state": {
+            "id": "minecraft:dried_kelp_block"
+        }
+}

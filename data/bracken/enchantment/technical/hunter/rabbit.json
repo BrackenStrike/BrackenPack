@@ -1,0 +1,63 @@
+{
+    "anvil_cost": 2,
+    "description": {
+        "text": "Hare Morph",
+        "color": "#ab9366"
+    },
+    "max_cost": {
+        "base": 0,
+        "per_level_above_first": 8
+    },
+    "max_level": 1,
+    "min_cost": {
+        "base": 5,
+        "per_level_above_first": 8
+    },
+    "slots": [
+        "head"
+    ],
+    "supported_items": "iron_helmet",
+    "weight": 1,
+    "effects": {
+        "minecraft:tick": [
+            {
+                "effect": {
+                    "type": "run_function",
+                    "function": "bracken:player/species/hunter/base_hunger"
+                }
+            }],
+        "minecraft:post_attack": [
+            {
+                "affected": "victim",
+                "effect": {
+				"type": "minecraft:play_sound",
+				"sound": "minecraft:entity.rabbit.hurt",
+				"volume": 1,
+				"pitch": 1
+			},
+                "enchanted": "victim",
+                "requirements": {
+                    "type": "minecraft:damage_source_properties",
+                    "predicate": {
+                        "is_direct": true
+                    }
+                }
+            }
+        ],
+        "minecraft:attributes": [
+            
+            {
+                "attribute": "minecraft:jump_strength",
+                "id": "bracken:hunter.rabbit",
+                "amount": 0.29,
+                "operation": "add_value"
+            },
+            {
+                "attribute": "minecraft:safe_fall_distance",
+                "id": "bracken:hunter.chicken",
+                "amount": 3,
+                "operation": "add_value"
+            }
+        ]
+    }
+}

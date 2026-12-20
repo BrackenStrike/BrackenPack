@@ -12,8 +12,11 @@
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Meteoric Dagger",
-			"minecraft:item_model": "bracken:average_weapons/meteoric/dagger",
+			"minecraft:item_name": {"translate": "Meteoric Dagger"},
+			"minecraft:max_damage": 1000,
+			
+			
+			"minecraft:item_model": "bracken:average_weapons/meteoric/dagger","minecraft:enchantment_glint_override": false,
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},
 				{"translate":"When in Main Hand:","color":"gray","italic":false},
@@ -59,7 +62,7 @@
           "minecraft:attribute_modifiers"
         ]
       },
-			"swing_animation": {
+			"attack_animation": {
 				"type": "stab"
 			}
 		}

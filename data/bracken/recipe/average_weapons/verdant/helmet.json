@@ -15,7 +15,7 @@
         "count": 1,
 		"components": {
 			"minecraft:max_damage": 330,
-			"minecraft:item_name": "Verdant Helmet",
+			"minecraft:item_name": {"translate": "Verdant Helmet"},
 			"minecraft:equippable": {
 				"slot": "head",
 				"asset_id": "bracken:verdant",

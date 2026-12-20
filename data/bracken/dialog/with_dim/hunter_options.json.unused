@@ -1,0 +1,183 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {"translate": "Pick a Species"},
+  "can_close_with_escape":true,
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {"translate": "Choose Wisely! Only rare items can change your species to something else!"}
+    }
+  ],
+  "columns":3,
+
+  "actions": [
+    {
+      "label": {"translate": "Tree Form"},
+      "tooltip": {"translate":"Greatly increased size but can barely move."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/human"
+    }
+    },
+    {
+      "label": {"translate": "Beet Form"},
+"tooltip": {"translate":"Extra hearts."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/faefolk"
+    }
+    },
+    {
+      "label": {"translate": "Carrot Form"},
+"tooltip": {"translate":"Night vison"},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/dweller"
+    }
+    },
+    {
+      "label": {"translate": "Chorus Fruit Form"},
+"tooltip": {"translate":"Confuse attackers by getting hit."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/outlander"
+    }
+    },
+    {
+      "label": {"translate": "Kelp Form"},
+"tooltip": {"translate":"Water breathing for you and your allies."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/nereid"
+    }
+    },
+     {
+      "label": {"translate": "Glow Berry Form"},
+"tooltip": {"translate":"Jump backward to shine, sneak forward to seek."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/hunter"
+    }
+    },
+    {
+      "label": {"translate": "Melon Form"},
+"tooltip": {"translate":"Feed allies by getting hit."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/automech"
+    }
+    },
+    {
+      "label": {"translate": "Mushroom Form"},
+"tooltip": {"translate":"Steal saturation by getting hit."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/netherkin"
+    }
+    },
+    {
+      "label": {"translate": "Potato Form"},
+"tooltip": {"translate":"Increased camera distance and block break speed."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/frostkin"
+    }
+    },
+    {
+      "label": {"translate": "Sweet Berry Form"},
+"tooltip": {"translate":"Spikey thorns."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/realmkeeper"
+    }
+    },   
+    {
+      "label": {"translate": "Bird Form"},
+"tooltip": {"translate":"No fall damage. Sneak to slowfall."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/villain"
+    }
+    },
+    {
+      "label": {"translate": "Bee Form"},
+"tooltip": {"translate":"Sneak to fly"},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/villain"
+    }
+    },
+    {
+      "label": {"translate": "Cod Form"},
+"tooltip": {"translate":"Water breathing. Cold damage immunity."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/villain"
+    }
+    },
+    {
+      "label": {"translate": "Cow Form"},
+"tooltip": {"translate":"Damage boost. Sneak to charge an attack."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/villain"
+    }
+    },
+    {
+      "label": {"translate": "Sheep Form"},
+"tooltip": {"translate":"Increased blockstep and knockback attacks."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/villain"
+    }
+    },
+    {
+      "label": {"translate": "Pig Form"},
+"tooltip": {"translate":"Increased speed, strength boost when hurt."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/villain"
+    }
+    },
+    {
+      "label": {"translate": "Pufferfish Form"},
+"tooltip": {"translate":"Thorns + poison. Immunity to nausia and poison"},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/villain"
+    }
+    },
+    {
+      "label": {"translate": "Rabbit Form"},
+"tooltip": {"translate":"Greatly enhansed jump strength"},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/villain"
+    }
+    },
+    {
+      "label": {"translate": "Spider Form"},
+"tooltip": {"translate":"Increased camera distance, movement speed, and attack speed."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/villain"
+    }
+    },
+    {
+      "label": {"translate": "Salmon Form"},
+"tooltip": {"translate":"Water breathing and immunity to hunger damage."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/villain"
+    }
+    },
+    {
+      "label": {"translate": "Tropical Fish Form"},
+"tooltip": {"translate":"Water breathing and immunity to magic damage."},
+      "action": {
+        "type": "show_dialog",
+        "dialog": "bracken:with_dim/villain"
+    }
+    }
+  ]
+}

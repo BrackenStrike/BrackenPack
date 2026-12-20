@@ -1,0 +1,191 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:netherite_boots"
+        },
+        "title": "Bracken Time",
+        "description": "Visit all biomes of the Bracken Pack",
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": true
+    },
+    "parent": "bracken:all",
+    "criteria": {
+        "bracken:dormis": {
+            "trigger": "location",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type_specific/player": {
+                            "advancements": {
+                                "bracken:dormis/all_biomes": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "bracken:glacium": {
+            "trigger": "location",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type_specific/player": {
+                            "advancements": {
+                                "bracken:glacium/all_biomes": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "bracken:omnidrome": {
+            "trigger": "location",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type_specific/player": {
+                            "advancements": {
+                                "bracken:omnidrome/all_biomes": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "bracken:panacea": {
+            "trigger": "location",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type_specific/player": {
+                            "advancements": {
+                                "bracken:panacea/all_biomes": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "bracken:pax": {
+            "trigger": "location",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type_specific/player": {
+                            "advancements": {
+                                "bracken:pax/all_biomes": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "bracken:sanctum": {
+            "trigger": "location",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type_specific/player": {
+                            "advancements": {
+                                "bracken:sanctum/all_biomes": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "bracken:the_brine": {
+            "trigger": "location",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type_specific/player": {
+                            "advancements": {
+                                "bracken:the_brine/all_biomes": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "bracken:the_faewild": {
+            "trigger": "location",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type_specific/player": {
+                            "advancements": {
+                                "bracken:the_faewild/all_biomes": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "bracken:the_underdark": {
+            "trigger": "location",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type_specific/player": {
+                            "advancements": {
+                                "bracken:the_underdark/all_biomes": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "bracken:varskspace": {
+            "trigger": "location",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "type_specific/player": {
+                            "advancements": {
+                                "bracken:varskspace/all_biomes": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "bracken:void": {
+            "trigger": "location",
+            "conditions": {
+                "player": {
+                    "type": "location_check",
+                    "predicate": {
+                        "dimension": "bracken:void"
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "experience": 5000
+    },
+    "sends_telemetry_event": true
+}

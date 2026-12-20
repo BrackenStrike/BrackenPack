@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:ice"
+        },
+        "state": {
+            "id": "minecraft:frosted_ice"
+        },
+        "radius": 0
+}

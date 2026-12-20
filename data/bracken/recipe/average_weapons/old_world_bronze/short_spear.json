@@ -13,7 +13,7 @@
 		"id": "minecraft:netherite_shovel",
 		"components": {
 			"minecraft:max_damage": 59,
-			"minecraft:item_name": "Old World Bronze Short Spear",
+			"minecraft:item_name": {"translate": "Old World Bronze Short Spear"},
 			"minecraft:item_model": "bracken:average_weapons/old_world_bronze/short_spear",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

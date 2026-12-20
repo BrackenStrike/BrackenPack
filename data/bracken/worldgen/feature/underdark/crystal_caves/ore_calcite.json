@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:ore",
+        "targets": [
+            {
+                "target": {
+                    "block": "minecraft:deepslate",
+                    "predicate_type": "minecraft:block_match"
+                },
+                "state": {
+                    "id": "minecraft:calcite"
+                }
+            }
+        ],
+        "size": 27,
+        "discard_chance_on_air_exposure": 0
+}

@@ -13,8 +13,11 @@
 	"result": {
 		"id": "minecraft:netherite_sword",
 		"components": {
-			"minecraft:item_name": "Meteoric Sickle",
-			"minecraft:item_model": "bracken:average_weapons/meteoric/sickle",
+			"minecraft:item_name": {"translate": "Meteoric Sickle"},
+			"minecraft:max_damage": 1000,
+			
+			
+			"minecraft:item_model": "bracken:average_weapons/meteoric/sickle","minecraft:enchantment_glint_override": false,
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},
 				{"translate":"When in Main Hand:","color":"gray","italic":false},

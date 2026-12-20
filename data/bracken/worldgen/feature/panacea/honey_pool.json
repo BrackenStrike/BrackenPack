@@ -1,0 +1,12 @@
+{
+    "type": "minecraft:delta_feature",
+        "contents": {
+            "id": "minecraft:honey_block"
+        },
+        "rim": {
+            "id": "minecraft:smooth_red_sandstone"
+        },
+        "size": 8,
+        "rim_size": 2
+
+}

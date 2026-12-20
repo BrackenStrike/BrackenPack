@@ -1,0 +1,12 @@
+{
+    "type": "minecraft:delta_feature",
+        "contents": {
+            "id": "minecraft:cyan_concrete_powder"
+        },
+        "rim": {
+            "id": "minecraft:calcite"
+        },
+        "size": 8,
+        "rim_size": 2
+    
+}

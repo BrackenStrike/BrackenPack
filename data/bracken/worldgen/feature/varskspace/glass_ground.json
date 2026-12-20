@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:cyan_concrete_powder"
+        },
+        "state": {
+            "id": "minecraft:blue_ice"
+        },
+        "radius": 0
+}

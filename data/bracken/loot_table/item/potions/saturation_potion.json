@@ -5,22 +5,9 @@
 			"type": "minecraft:item",
 			"name": "minecraft:potion"
 		}],
-		"functions": [{
-			"function": "minecraft:set_name",
-			"target": "item_name",
-			"name": "Saturation Potion"
-		},{
-			"function": "minecraft:set_components",
-			"components": {
-				"minecraft:potion_contents": {
-					"custom_color": 16711705,
-					"custom_effects": [{
-						"id": "minecraft:saturation",
-						"amplifier": 5,
-						"duration": 400
-					}]
-				}
-			}
+		"modifier": [{
+			"type": "minecraft:set_components",
+			"components": {"minecraft:custom_name":{"translate":"Saturation Potion"},"minecraft:potion_contents":{"custom_color":16711705,"custom_effects":[{"id":"saturation","duration":400,"amplifier":5}]}}
 		}]
 	}]
 }

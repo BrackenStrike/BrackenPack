@@ -16,7 +16,7 @@
         "count": 1,
 		"components": {
 			"minecraft:max_damage": 500,
-			"minecraft:item_name": "Verdant Axe",
+			"minecraft:item_name": {"translate": "Verdant Axe"},
 			"minecraft:enchantments": {
 				"bracken:enhanced/mending": 1,
 				"bracken:boon/poisoning": 1

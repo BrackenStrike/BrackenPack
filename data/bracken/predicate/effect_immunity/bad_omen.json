@@ -1,4 +1,7 @@
+
 {
-	"condition": "reference",
-	"name": "bracken:dimensions/pax"
+  "type": "minecraft:any_of",
+  "terms": [
+    "bracken:dimensions/pax"
+  ]
 }

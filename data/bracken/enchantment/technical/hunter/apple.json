@@ -1,0 +1,124 @@
+{
+    "anvil_cost": 2,
+    "description": {
+        "text": "Tree Morph",
+        "color": "#7c511c"
+    },
+    "max_cost": {
+        "base": 0,
+        "per_level_above_first": 8
+    },
+    "max_level": 1,
+    "min_cost": {
+        "base": 5,
+        "per_level_above_first": 8
+    },
+    "slots": [
+        "head"
+    ],
+    "supported_items": "iron_helmet",
+    "weight": 1,
+    "effects": {
+        "minecraft:attributes": [
+            {
+                "attribute": "minecraft:movement_speed",
+                "id": "bracken:hunter.apple",
+                "amount": -0.5,
+                "operation": "add_multiplied_total"
+            },
+            {
+                "attribute": "minecraft:knockback_resistance",
+                "id": "bracken:hunter.apple",
+                "amount": 1,
+                "operation": "add_value"
+            },
+            {
+                "attribute": "minecraft:entity_interaction_range",
+                "id": "bracken:hunter.apple",
+                "amount": 2.5,
+                "operation": "add_value"
+            },
+            {
+                "attribute": "minecraft:block_interaction_range",
+                "id": "bracken:hunter.apple",
+                "amount": 2.5,
+                "operation": "add_value"
+            },
+            {
+                "attribute": "minecraft:armor",
+                "id": "bracken:hunter.apple",
+                "amount": 4,
+                "operation": "add_value"
+            },
+            {
+                "attribute": "minecraft:scale",
+                "id": "bracken:hunter.apple",
+                "amount": 3,
+                "operation": "add_value"
+            }
+        ],
+        "minecraft:post_attack": [
+            {
+                "affected": "victim",
+                "effect": {
+				"type": "minecraft:play_sound",
+				"sound": "minecraft:block.cherry_wood.break",
+				"volume": 1,
+				"pitch": 1
+			},
+                "enchanted": "victim",
+                "requirements": {
+                    "type": "minecraft:damage_source_properties",
+                    "predicate": {
+                        "is_direct": true
+                    }
+                }
+            }
+        ],
+        "minecraft:tick": [
+            {
+                "requirements": {
+                            "type": "any_of",
+                            "terms":[
+                                {
+                                    "type": "location_check",
+                                    "predicate": {
+                                        "can_see_sky": false
+                                    }
+                                },
+                                {
+                                    "type": "all_of",
+                                    "terms": [
+                                        {
+                                            "type": "float_value_check",
+                                            "value": {
+                                                "type": "environment_attribute",
+                                                "attribute": "visual/sun_angle"
+                                            },
+                                            "test": {
+                                                "max": 270.0
+                                            }
+                                        },
+                                        {
+                                            "type": "float_value_check",
+                                            "value": {
+                                                "type": "environment_attribute",
+                                                "attribute": "visual/sun_angle"
+                                            },
+                                            "test": {
+                                                "min": 90.0
+                                            }
+                                        }
+                                    ]
+                                }
+                            
+                    ]
+                },
+                "effect": {
+                    "type": "run_function",
+                    "function": "bracken:player/species/hunter/base_hunger"
+                }
+            }
+        ]
+    }
+}

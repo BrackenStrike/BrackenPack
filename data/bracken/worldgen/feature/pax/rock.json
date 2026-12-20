@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:block_blob",
+        "can_place_on": {
+            "type": "matching_blocks",
+            "blocks": "minecraft:grass_block"
+        },
+        "state": {
+            "id": "minecraft:smooth_quartz"
+        }
+}

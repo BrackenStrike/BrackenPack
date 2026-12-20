@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:grass_block"
+        },
+        "state": {
+            "id": "minecraft:rooted_dirt"
+        },
+        "radius": 0
+}

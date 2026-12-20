@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:sand"
+        },
+        "state": {
+            "id": "minecraft:dead_horn_coral_block"
+        },
+        "radius": 0
+}

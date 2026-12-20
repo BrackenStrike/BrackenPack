@@ -1,0 +1,11 @@
+{
+    "type": "minecraft:delta_feature",
+        "contents": {
+            "id": "minecraft:water"
+        },
+        "rim": {
+            "id": "minecraft:prismarine"
+        },
+        "size": 8,
+        "rim_size": 2
+}

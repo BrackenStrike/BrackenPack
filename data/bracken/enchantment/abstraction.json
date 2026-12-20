@@ -4,6 +4,16 @@
 		"translate": "Abstraction"
 	},
 	"effects": {
+		"minecraft:mob_experience": [{
+			"effect": {
+				"type": "minecraft:add",
+				"value": {
+					"type": "minecraft:linear",
+					"base": 5,
+					"per_level_above_first": 5
+				}
+			}
+		}],
 		"minecraft:post_attack": [{
 			"enchanted": "attacker",
 			"affected": "victim",

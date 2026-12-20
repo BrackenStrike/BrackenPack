@@ -1,0 +1,25 @@
+{
+    "type": "minecraft:block_column",
+        "direction": "up",
+        "allowed_placement": {
+            "type": "minecraft:matching_fluids",
+            "offset": [
+                0,
+                2,
+                0
+            ],
+            "fluids": "minecraft:water"
+        },
+        "prioritize_tip": false,
+        "layers": [
+            {
+                "height": 2,
+                "provider": {
+                    "type": "minecraft:simple",
+                    "state": {
+                        "id": "minecraft:dead_bubble_coral_block"
+                    }
+                }
+            }
+        ]
+}

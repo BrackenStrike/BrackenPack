@@ -13,7 +13,7 @@
 	"result": {
 		"id": "minecraft:wooden_sword",
 		"components": {
-			"minecraft:item_name": "Wooden Sickle",
+			"minecraft:item_name": {"translate": "Wooden Sickle"},
 			"minecraft:item_model": "bracken:average_weapons/wooden/sickle",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

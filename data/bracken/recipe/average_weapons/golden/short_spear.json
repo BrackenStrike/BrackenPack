@@ -13,7 +13,7 @@
 		"id": "minecraft:golden_shovel",
 		"components": {
 			"minecraft:max_damage": 59,
-			"minecraft:item_name": "Golden Short Spear",
+			"minecraft:item_name": {"translate": "Golden Short Spear"},
 			"minecraft:item_model": "bracken:average_weapons/golden/short_spear",
 			"minecraft:lore": [
 				{"translate":"","color":"white","italic":false},

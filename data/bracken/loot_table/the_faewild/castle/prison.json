@@ -2,48 +2,52 @@
 	"type": "minecraft:chest",
 	"pools": [{
 		"rolls": {
+			"type": "uniform",
 			"min": 7,
 			"max": 12
 		},
 		"entries": [{
 			"type": "minecraft:item",
 			"name": "minecraft:bread",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.8
-			}]
-		},{
-			"type": "minecraft:item",
-			"name": "minecraft:copper_axe",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
-				"chance": 0.8
-			}]
-		},{
+			}
+		},
+{
+			"type": "loot_table",
+			"value": "bracken:item/weapon_templates/rapier_weapon_template",
+			"condition": {
+				"type": "minecraft:random_chance",
+				"chance": 0.05
+			}
+		},
+{
 			"type": "minecraft:item",
 			"name": "minecraft:iron_chain",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.8
-			}]
+			}
 		},{
 			"type": "minecraft:item",
 			"name": "minecraft:copper_pickaxe",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.8
-			}]
+			}
 		},
 		{
 			"type": "loot_table",
 			"value": "bracken:item/articles/weighted_cuffs",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.05
-			}],
-			"functions": [{
-				"function": "set_damage",
+			},
+			"modifier": [{
+				"type": "set_damage",
 				"damage": {
+					"type": "uniform",
 					"min": 0,
 					"max": 0.8
 				}
@@ -52,13 +56,14 @@
 		{
 			"type": "loot_table",
 			"value": "bracken:item/articles/bandana",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.05
-			}],
-			"functions": [{
-				"function": "set_damage",
+			},
+			"modifier": [{
+				"type": "set_damage",
 				"damage": {
+					"type": "uniform",
 					"min": 0,
 					"max": 0.8
 				}
@@ -66,82 +71,77 @@
 		},{
 			"type": "minecraft:item",
 			"name": "minecraft:potato",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.8
-			}]
+			}
 		},{
 			"type": "minecraft:item",
 			"name": "minecraft:mushroom_stew",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.8
-			}]
+			}
 		},{
 			"type": "minecraft:item",
 			"name": "minecraft:dried_kelp",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.8
-			}]
+			}
 		},{
 			"type": "minecraft:item",
 			"name": "minecraft:chainmail_helmet",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.2
-			}]
+			}
 		},{
 			"type": "minecraft:item",
 			"name": "minecraft:chainmail_leggings",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.2
-			}]
+			}
 		},{
 			"type": "minecraft:item",
 			"name": "minecraft:chainmail_boots",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.2
-			}]
+			}
 		},{
 			"type": "minecraft:item",
 			"name": "minecraft:potion",
-			"functions": [{
-				"function": "minecraft:set_name",
-				"name": {
-					"text": "Potion of Weakness",
-					"color": "white",
-					"italic": false
-				}
-			},{
-				"function": "minecraft:set_components",
+			"modifier": {
+				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:potion_contents": "minecraft:weakness"
+					"minecraft:potion_contents": {
+						"potion": "minecraft:weakness"
+					}
 				}
-			}]
+			}
 		},{
 			"type": "minecraft:item",
 			"name": "minecraft:chainmail_chestplate",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.8
-			}]
+			}
 		},{
 			"type": "minecraft:item",
 			"name": "minecraft:cobweb",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.9
-			}]
+			}
 		},{
 			"type": "minecraft:item",
 			"name": "minecraft:golden_carrot",
-			"conditions": [{
-				"condition": "minecraft:random_chance",
+			"condition": {
+				"type": "minecraft:random_chance",
 				"chance": 0.3
-			}]
+			}
 		}]
 	}]
 }

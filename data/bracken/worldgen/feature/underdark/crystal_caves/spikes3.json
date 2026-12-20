@@ -1,0 +1,64 @@
+{
+    "type": "minecraft:tree",
+        "minimum_size": {
+            "type": "minecraft:two_layers_feature_size"
+        },
+        "trunk_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:light_blue_stained_glass"
+            }
+        },
+        "foliage_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:light",
+                "properties": {
+                    "waterlogged": "false",
+                    "level": "15"
+                }
+            }
+        },
+        "trunk_placer": {
+            "type": "minecraft:giant_trunk_placer",
+            "base_height": 15,
+            "height_rand_a": 5,
+            "height_rand_b": 7
+        },
+        "foliage_placer": {
+            "type": "minecraft:fancy_foliage_placer",
+            "radius": 1,
+            "offset": 2,
+            "height": 0
+        },
+        "below_trunk_provider": {
+            "type": "minecraft:simple",
+            "state": {
+                "id": "minecraft:prismarine"
+            }
+        },
+        "decorators": [
+            {
+                "type": "minecraft:alter_ground",
+                "provider": {
+                    "type": "minecraft:rule_based",
+                    "rules": [{
+                        "if_true":{
+                            "type": "minecraft:matching_blocks",
+                            "blocks": [
+                                "calcite",
+                                "prismarine",
+                                "deepslate"
+                            ]
+                        },
+                        "then": {
+                            "type": "minecraft:simple",
+                            "state": {
+                                "id": "minecraft:prismarine"
+                            }
+                        }
+                    }]
+                }
+            }
+        ]
+}

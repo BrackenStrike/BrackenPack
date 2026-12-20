@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {"translate": "Bracken Pack Options"},
+  "body": [],
+  "inputs": [],
+  "can_close_with_escape": true,
+  "pause": true,
+  "exit_action": {
+    "label": {"translate": "Exit"}
+  },
+  "columns": 1,
+  "actions": [
+    {
+      "label": {"translate": "Check species info"},
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger bracken.species_info"
+      }
+    },
+    {
+      "label": {"translate": "Open omnipowers dialog"},
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger OMNI.COMMAND"
+      }
+    }
+  ]
+}

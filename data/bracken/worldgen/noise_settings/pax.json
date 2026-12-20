@@ -1,74 +1,72 @@
 {
     "sea_level": 63,
     "disable_mob_generation": false,
-    "aquifers_enabled": false,
-    "ore_veins_enabled": false,
     "legacy_random_source": false,
     "default_block": {
-        "Name": "minecraft:smooth_quartz"
+        "id": "minecraft:smooth_quartz"
     },
     "default_fluid": {
-        "Name": "minecraft:water",
-        "Properties": {
+        "id": "minecraft:water",
+        "properties": {
             "level": "0"
         }
     },
     "noise": {
         "min_y": 0,
-        "height": 464,
-        "size_horizontal": 4,
-        "size_vertical": 2
+        "height": 464
     },
     "noise_router": {
         "final_density": {
-            "argument": {
-                "argument1": 0.64,
-                "argument2": {
-                    "argument": {
-                        "argument": {
-                            "type": "minecraft:add",
-                            "argument1": {
-                                "type": "minecraft:mul",
-                                "argument1": {
-                                    "type": "minecraft:y_clamped_gradient",
-                                    "from_y": 440,
-                                    "to_y": 464,
-                                    "from_value": 1,
-                                    "to_value": 0
+            "type": "add",
+			"right": { "type": "beardifier" },
+            "left": {
+                "input": {
+                    "left": 0.64,
+                    "right": {
+                        "cell_size_xz": 16,
+                        "cell_size_y": 8,
+                        "input": {
+                            "input": {
+                                "type": "minecraft:add",
+                                "left": {
+                                    "type": "minecraft:mul",
+                                    "left": {
+                                        "type": "minecraft:gradient",
+                                        "from_coordinate": 440,
+                                        "to_coordinate": 464,
+                                        "from_value": 1,
+                                        "to_value": 0,
+                                        "axis": "y",
+                                        "tiling": "clamp_to_edge"
+                                    },
+                                    "right": {
+                                        "type": "minecraft:add",
+                                        "left": "minecraft:end/sloped_cheese",
+                                        "right": 0.078125
+                                    }
                                 },
-                                "argument2": {
-                                    "type": "minecraft:add",
-                                    "argument1": "minecraft:end/sloped_cheese",
-                                    "argument2": 0.078125
-                                }
+                                "right": -0.078125
                             },
-                            "argument2": -0.078125
+                            "type": "minecraft:blend_density"
                         },
-                        "type": "minecraft:blend_density"
+                        "type": "minecraft:interpolated"
                     },
-                    "type": "minecraft:interpolated"
+                    "type": "minecraft:mul"
                 },
-                "type": "minecraft:mul"
-            },
-            "type": "minecraft:squeeze"
+                "type": "minecraft:squeeze"
+            }
         },
-        "vein_toggle": 0,
-        "vein_ridged": 0,
-        "vein_gap": 0,
         "erosion": 0,
         "depth": 0,
         "ridges": 0,
-        "preliminary_surface_level": {
-            "argument": {
-                "type": "minecraft:end_islands"
-            },
-            "type": "minecraft:cache_2d"
-        },
-        "lava": {
-            "noise": "minecraft:aquifer_lava",
-            "xz_scale": 1,
-            "y_scale": 1,
-            "type": "minecraft:noise"
+        "chunk_surface_level": {
+            "type": "minecraft:interpolated",
+            "cell_size_xz": 16,
+            "cell_size_y": 1,
+            "input": {
+                "input": "minecraft:end/islands",
+                "type": "minecraft:cache"
+            }
         },
         "temperature": {
             "xz_scale": 0.25,
@@ -77,7 +75,7 @@
             "shift_x": "minecraft:shift_x",
             "shift_y": 0,
             "shift_z": "minecraft:shift_z",
-            "type": "minecraft:shifted_noise"
+            "type": "minecraft:noise"
         },
         "vegetation": {
             "xz_scale": 0.25,
@@ -86,29 +84,11 @@
             "shift_x": "minecraft:shift_x",
             "shift_y": 0,
             "shift_z": "minecraft:shift_z",
-            "type": "minecraft:shifted_noise"
-        },
-        "continents": "minecraft:overworld/continents",
-        "barrier": {
-            "noise": "minecraft:aquifer_barrier",
-            "xz_scale": 1,
-            "y_scale": 0.5,
             "type": "minecraft:noise"
         },
-        "fluid_level_floodedness": {
-            "noise": "minecraft:aquifer_fluid_level_floodedness",
-            "xz_scale": 1,
-            "y_scale": 0.67,
-            "type": "minecraft:noise"
-        },
-        "fluid_level_spread": {
-            "noise": "minecraft:aquifer_fluid_level_spread",
-            "xz_scale": 1,
-            "y_scale": 0.7142857142857143,
-            "type": "minecraft:noise"
-        }
+        "continents": "minecraft:overworld/continents"
     },
-    "surface_rule": {
+    "material_rule": {
         "type": "minecraft:sequence",
         "sequence": [
             {
@@ -158,7 +138,7 @@
                                     "then_run": {
                                         "type": "minecraft:block",
                                         "result_state": {
-                                            "Name": "minecraft:smooth_sandstone"
+                                            "id": "minecraft:smooth_sandstone"
                                         }
                                     }
                                 },
@@ -174,7 +154,7 @@
                                     "then_run": {
                                         "type": "minecraft:block",
                                         "result_state": {
-                                            "Name": "minecraft:smooth_sandstone"
+                                            "id": "minecraft:smooth_sandstone"
                                         }
                                     }
                                 }
@@ -206,7 +186,7 @@
                             "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                    "Name": "minecraft:grass_block"
+                                    "id": "minecraft:grass_block"
                                 }
                             }
                         },
@@ -222,7 +202,7 @@
                             "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                    "Name": "minecraft:dirt"
+                                    "id": "minecraft:dirt"
                                 }
                             }
                         }
@@ -252,7 +232,7 @@
                             "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                    "Name": "minecraft:grass_block"
+                                    "id": "minecraft:grass_block"
                                 }
                             }
                         },
@@ -268,7 +248,7 @@
                             "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                    "Name": "minecraft:chiseled_quartz_block"
+                                    "id": "minecraft:chiseled_quartz_block"
                                 }
                             }
                         }
@@ -298,7 +278,7 @@
                             "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                    "Name": "minecraft:grass_block"
+                                    "id": "minecraft:grass_block"
                                 }
                             }
                         },
@@ -314,7 +294,7 @@
                             "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                    "Name": "minecraft:dirt"
+                                    "id": "minecraft:dirt"
                                 }
                             }
                         }
@@ -344,7 +324,7 @@
                             "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                    "Name": "minecraft:grass_block"
+                                    "id": "minecraft:grass_block"
                                 }
                             }
                         },
@@ -360,7 +340,7 @@
                             "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                    "Name": "minecraft:dirt"
+                                    "id": "minecraft:dirt"
                                 }
                             }
                         }
@@ -390,7 +370,7 @@
                             "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                    "Name": "minecraft:grass_block"
+                                    "id": "minecraft:grass_block"
                                 }
                             }
                         },
@@ -406,7 +386,7 @@
                             "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                    "Name": "minecraft:dirt"
+                                    "id": "minecraft:dirt"
                                 }
                             }
                         }
@@ -436,7 +416,7 @@
                             "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                    "Name": "minecraft:grass_block"
+                                    "id": "minecraft:grass_block"
                                 }
                             }
                         },
@@ -452,7 +432,7 @@
                             "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                    "Name": "minecraft:dirt"
+                                    "id": "minecraft:dirt"
                                 }
                             }
                         }
@@ -463,49 +443,47 @@
     },
     "spawn_target": [
         {
-            "erosion": [
+            "minecraft:overworld/erosion": [
                 -1,
                 1
             ],
-            "depth": 0,
-            "weirdness": [
+            
+            "minecraft:overworld/ridges": [
                 -1,
                 -0.16
             ],
-            "offset": 0,
-            "temperature": [
+            "minecraft:overworld/temperature": [
                 -1,
                 1
             ],
-            "humidity": [
+            "minecraft:overworld/vegetation": [
                 -1,
                 1
             ],
-            "continentalness": [
+            "minecraft:overworld/continents": [
                 -0.11,
                 1
             ]
         },
         {
-            "erosion": [
+            "minecraft:overworld/erosion": [
                 -1,
                 1
             ],
-            "depth": 0,
-            "weirdness": [
+            
+            "minecraft:overworld/ridges": [
                 0.16,
                 1
             ],
-            "offset": 0,
-            "temperature": [
+            "minecraft:overworld/temperature": [
                 -1,
                 1
             ],
-            "humidity": [
+            "minecraft:overworld/vegetation": [
                 -1,
                 1
             ],
-            "continentalness": [
+            "minecraft:overworld/continents": [
                 -0.11,
                 1
             ]

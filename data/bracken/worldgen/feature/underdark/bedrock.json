@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:netherrack_replace_blobs",
+        "target": {
+            "id": "minecraft:stone"
+        },
+        "state": {
+            "id": "minecraft:bedrock"
+        },
+        "radius": 3
+}
