@@ -2,9 +2,6 @@
     "sea_level": 0,
     "disable_mob_generation": false,
     "legacy_random_source": false,
-    "default_block": {
-        "id": "minecraft:deepslate"
-    },
     "default_fluid": {
         "id": "minecraft:water",
         "properties": {
@@ -601,6 +598,12 @@
                             }
                         }
                     ]
+                }
+            },
+            {
+                "type": "minecraft:block",
+                "result_state": {
+                    "id": "minecraft:deepslate"
                 }
             }
         ]

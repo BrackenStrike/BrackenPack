@@ -1,9 +1,9 @@
 {
     "sea_level": 0,
     "disable_mob_generation": false,
-    "legacy_random_source": false,
-    "default_block": {
-        "id": "minecraft:air"
+    "noise": {
+        "min_y": 0,
+        "height": 256
     },
     "default_fluid": {
         "id": "minecraft:water",
@@ -11,9 +11,10 @@
             "level": "0"
         }
     },
-    "noise": {
-        "min_y": 0,
-        "height": 256
+    "legacy_random_source": false,
+    "material_rule": {
+        "type": "minecraft:sequence",
+        "sequence": []
     },
     "noise_router": {
         "continents": 0.0,
@@ -109,10 +110,6 @@
             "xz_scale": 0.25,
             "y_scale": 0.0
         }
-    },
-    "material_rule": {
-        "type": "minecraft:sequence",
-        "sequence": []
     },
     "spawn_target": [
         {

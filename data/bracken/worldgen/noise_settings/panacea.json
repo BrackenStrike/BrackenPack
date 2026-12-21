@@ -5,9 +5,6 @@
         "min_y": 0,
         "height": 208
     },
-    "default_block": {
-        "id": "minecraft:moss_block"
-    },
     "default_fluid": {
         "id": "minecraft:water",
         "properties": {
@@ -727,6 +724,12 @@
                         }
                     ]
                 }
+            },
+            {
+                "type": "minecraft:block",
+                "result_state": {
+                    "id": "minecraft:moss_block"
+                }
             }
         ]
     },
@@ -736,7 +739,7 @@
         "erosion": "minecraft:overworld/erosion",
         "final_density": {
             "type": "add",
-			"right": { "type": "beardifier" },
+            "right": { "type": "beardifier" },
             "left": {
                 "type": "minecraft:min",
                 "left": {

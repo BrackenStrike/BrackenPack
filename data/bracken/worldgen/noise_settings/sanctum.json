@@ -2,9 +2,6 @@
     "sea_level": 31,
     "disable_mob_generation": false,
     "legacy_random_source": false,
-    "default_block": {
-        "id": "minecraft:clay"
-    },
     "default_fluid": {
         "id": "minecraft:water",
         "properties": {
@@ -21,7 +18,9 @@
         "erosion": "minecraft:overworld/erosion",
         "final_density": {
             "type": "add",
-			"right": { "type": "beardifier" },
+            "right": {
+                "type": "beardifier"
+            },
             "left": {
                 "type": "minecraft:min",
                 "left": {
@@ -596,6 +595,12 @@
                         }
                     ]
                 }
+            },
+            {
+                "type": "minecraft:block",
+                "result_state": {
+                    "id": "minecraft:clay"
+                }
             }
         ]
     },
@@ -605,7 +610,6 @@
                 -1,
                 1
             ],
-            
             "minecraft:overworld/ridges": [
                 -1,
                 -0.16
@@ -628,7 +632,6 @@
                 -1,
                 1
             ],
-            
             "minecraft:overworld/ridges": [
                 0.16,
                 1
