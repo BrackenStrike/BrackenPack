@@ -68,7 +68,7 @@
     ],
     [],
     [],
-    [],
+    ["bracken:glacium/blue_ice_crystal"],
     [
       "minecraft:ore_tuff",
       "minecraft:ore_coal_upper",

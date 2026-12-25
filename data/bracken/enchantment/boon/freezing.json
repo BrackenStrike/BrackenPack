@@ -14,7 +14,7 @@
 				"type": "minecraft:all_of",
 				"effects": [{
 					"type": "minecraft:apply_mob_effect",
-					"to_apply": "minecraft:slowness",
+					"to_apply": "minecraft:freezing",
 					"min_duration": 5,
 					"max_duration": 10,
 					"min_amplifier": 0,

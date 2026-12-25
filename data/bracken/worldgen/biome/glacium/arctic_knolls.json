@@ -69,7 +69,7 @@
       "minecraft:ice_patch",
       "minecraft:blue_ice"
     ],
-    [],
+    ["bracken:glacium/blue_ice_crystal"],
     [
       "bracken:glacium/snow_pile"
     ],

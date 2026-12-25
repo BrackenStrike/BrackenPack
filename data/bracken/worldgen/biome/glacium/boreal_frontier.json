@@ -127,7 +127,7 @@
       "minecraft:iceberg_packed",
       "minecraft:iceberg_blue"
     ],
-    [],
+    ["bracken:glacium/blue_ice_crystal"],
     [
       "minecraft:blue_ice"
     ],

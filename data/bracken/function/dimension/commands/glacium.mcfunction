@@ -6,7 +6,7 @@
 execute unless function bracken:dimension/commands/revoke_tick/glacium run return fail
 
 # Effects
-execute if predicate bracken:in_water run effect give @s minecraft:wither 2 0 true
+execute if predicate bracken:in_water run effect give @s minecraft:freezing 2 0 true
 execute if score @s bp.1_second matches 15 run function bracken:dimension/commands/other/no_fire_fill_commands
 
 # Blizzard

@@ -12,7 +12,7 @@ execute if predicate bracken:periodic/10t \
 # so much for "removing positioned over" when you still have to use anchored eyes 
 # because can_see_sky doesn't work properly if the player is in a boat :facepalm:
 # at least it's less expensive that using 'positioned over <heightmap>' + '@s[dy=]'
-execute if predicate bracken:periodic/1s \
+execute if predicate bracken:periodic/10t \
     anchored eyes positioned ^ ^ ^ \
     if predicate bracken:in_rain \
     run function bracken:player/species/netherkin/hydrophobia/rain

@@ -124,7 +124,7 @@
       "minecraft:ice_patch",
       "minecraft:blue_ice"
     ],
-    [],
+    ["bracken:glacium/blue_ice_crystal"],
     [],
     [],
     [],
