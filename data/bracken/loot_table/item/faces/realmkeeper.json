@@ -3,15 +3,15 @@
 		"rolls": 1,
 		"entries": [{
 			"type": "item",
-			"name": "minecraft:carved_pumpkin",
+			"name": "minecraft:bamboo",
 			"modifier": [{
 				"type": "minecraft:set_name",
 				"target": "item_name",
-				"name": "Netherkin #2"
+				"name": "Realmkeeper Face"
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:item_model": "bracken:shadows/playernetherkin2"
+					"minecraft:item_model": "bracken:shadows/non_hunter_species/realmkeeper_base"
 				}
 			}]
 		}]

@@ -21,6 +21,9 @@ function bracken:entity/glacium/summons/bowkin
 ## Slayerkin -- Wither Skeleton
 function bracken:entity/glacium/summons/slayerkin
 
+## Pelterkin -- Frostbite
+function bracken:entity/glacium/summons/pelterkin
+
 ## Ice Pixie -- Vex
 function bracken:entity/glacium/summons/ice_pixie
 

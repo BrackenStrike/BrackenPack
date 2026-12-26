@@ -41,7 +41,11 @@
     [],
     [],
     [],
-    [],
+    [
+      "minecraft:snow_layers",
+      "minecraft:icicle_cluster",
+      "minecraft:ice_crevasse"
+    ],
     [
       "minecraft:ore_tuff",
       "minecraft:ore_coal_upper",
@@ -52,7 +56,18 @@
       "minecraft:ore_diamond",
       "minecraft:ore_diamond_medium",
       "minecraft:ore_diamond_large",
-      "minecraft:ore_diamond_buried"
+      "minecraft:ore_diamond_buried",
+      "minecraft:seagrass_cold",
+      "minecraft:kelp_cold",
+      "minecraft:ice_cave_ore_diamond",
+      "minecraft:ice_cave_ore_diamond_medium",
+      "minecraft:ice_cave_ore_diamond_large",
+      "minecraft:ice_cave_ore_diamond_buried",
+      "minecraft:ice_cave_ore_gravel",
+      "minecraft:ice_cave_ore_diorite_upper",
+      "minecraft:ice_cave_ore_diorite_lower",
+      "minecraft:ice_cave_ore_andesite_upper",
+      "minecraft:ice_cave_ore_andesite_lower"
     ],
     [
       "minecraft:freeze_top_layer"
