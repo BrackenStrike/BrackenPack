@@ -5,4 +5,4 @@
 
 advancement revoke @s only bracken:technical/equipment/glacium_glider/off
 
-effect clear @s minecraft:wither
+effect clear @s minecraft:freezing

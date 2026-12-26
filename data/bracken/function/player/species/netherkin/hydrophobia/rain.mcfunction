@@ -3,4 +3,4 @@
 # Creators: crimdev
 ##########################################################
 
-effect give @s minecraft:freezing 1 0 true
+effect give @s minecraft:freezing 5 0 true

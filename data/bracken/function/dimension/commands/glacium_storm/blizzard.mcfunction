@@ -3,5 +3,5 @@
 # Creators: Bracken
 ##########################################################
 
-effect give @s minecraft:freezing 1 1 false
+effect give @s minecraft:freezing 4 1 false
 advancement grant @s only bracken:glacium/rain
