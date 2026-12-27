@@ -28,7 +28,11 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": {"translate": "+Passively granted 9 seconds of absorption x2 once every 10 seconds"}
+      "contents": {"translate": "+Bonus attack knockback"}
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {"translate": "+Passively granted 10 seconds of absorption x2 once every 10 seconds"}
     },
     {
       "type": "minecraft:plain_message",
@@ -36,7 +40,7 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": {"translate": "-Loses passive absorption when in dark places or when wearing a helmet"}
+      "contents": {"translate": "-Loses passive absorption when in dark places"}
     }
   ],
   "yes": {

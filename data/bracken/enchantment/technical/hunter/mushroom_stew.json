@@ -109,8 +109,8 @@
                             "to_apply": "saturation",
                             "max_amplifier": 0,
                             "min_amplifier": 0,
-                            "max_duration": 0.2,
-                            "min_duration": 0.2
+                            "max_duration": 0.1,
+                            "min_duration": 0.1
                         }
                     
             }

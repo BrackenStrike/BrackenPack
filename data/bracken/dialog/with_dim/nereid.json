@@ -37,7 +37,7 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": {"translate": "-Reduced movement speed and increased gravity on land"}
+      "contents": {"translate": "-Reduced movement speed"}
     },
     {
       "type": "minecraft:plain_message",

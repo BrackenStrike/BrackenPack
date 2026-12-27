@@ -32,7 +32,11 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": {"translate": "+Bonus knockback resistance and knockback melee attacks"}
+      "contents": {"translate": "+Bonus knockback resistance"}
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {"translate": "+Bonus block interaction range"}
     },
     {
       "type": "minecraft:plain_message",
