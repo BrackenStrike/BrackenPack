@@ -49,7 +49,7 @@
     "visual/cloud_fog_end_distance": 2040.0026
   },
   "coordinate_scale": 1,
-  "has_ceiling": true,
+  "has_ceiling": false,
   "has_skylight": true,
   "has_fixed_time": true,
   "height": 384,
