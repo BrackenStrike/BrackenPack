@@ -24,7 +24,7 @@
 				  "type": "minecraft:play_sound",
 				  "pitch": 0.5,
 				  "sound": "minecraft:block.glass.break",
-				  "volume": 5.0
+				  "volume": 1.0
 				}]
 			}
 		}]

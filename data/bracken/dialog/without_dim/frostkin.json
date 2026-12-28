@@ -36,7 +36,7 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": {"translate": "+Immunity to slowness, poison, wither, hunger, and mining fatigue effects"}
+      "contents": {"translate": "+Immunity to slowness, poison, wither, hunger, freezing, and mining fatigue effects"}
     },
     {
       "type": "minecraft:plain_message",

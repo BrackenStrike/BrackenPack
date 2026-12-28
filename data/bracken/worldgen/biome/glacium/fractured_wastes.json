@@ -93,6 +93,11 @@
             "count": 4
           },
           {
+            "type": "minecraft:frostbite",
+            "weight": 1,
+            "count": 4
+          },
+          {
             "type": "minecraft:vex",
             "weight": 1,
             "count": 1

@@ -6,7 +6,47 @@
             "count": 3
         },
         {
-            "type": "minecraft:in_square"
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+                "type": "minecraft:all_of",
+                "predicates": [
+                    {
+                        "type": "minecraft:replaceable"
+                    },
+                    {
+                        "type": "minecraft:matching_blocks",
+                        "offset": [
+                            0,
+                            -1,
+                            0
+                        ],
+                        "blocks": [
+                            "minecraft:grass_block",
+                            "minecraft:moss_block",
+                            "minecraft:podzol",
+                            "minecraft:dirt",
+                            "minecraft:snow_block"
+                        ]
+                    },
+                    {
+                        "type": "minecraft:not",
+                        "predicate": {
+                            "type": "minecraft:matching_blocks",
+                            "offset": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "blocks": [
+                                "minecraft:ice",
+                                "minecraft:packed_ice",
+                                "minecraft:blue_ice",
+                                "minecraft:warped_wart_block"
+                            ]
+                        }
+                    }
+                ]
+            }
         },
         {
             "type": "heightmap",

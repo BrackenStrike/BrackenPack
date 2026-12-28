@@ -2,7 +2,7 @@
     "parent": "bracken:glacium/enter_glacium",
     "display": {
         "title": {
-            "translate": "Wither Water"
+            "translate": "Winter Water"
         },
         "description": {
             "translate": "Submerge yourself into the chilly Glacium waters",
@@ -21,7 +21,7 @@
             "trigger": "minecraft:effects_changed",
             "conditions": {
                 "effects": {
-                    "minecraft:wither": {}
+                    "minecraft:freezing": {}
                 },
                 "player": {
                     "type": "minecraft:entity_properties",

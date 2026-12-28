@@ -83,7 +83,7 @@
         ],
         "monster": [
           {
-            "type": "minecraft:zombie_villager",
+            "type": "minecraft:frsotbite",
             "weight": 2,
             "count": 1
           },
