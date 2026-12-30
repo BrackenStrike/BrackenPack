@@ -1,0 +1,9 @@
+{
+    "replace": false,
+    "values": [        
+        "bracken:enhanced/mending",        
+        "minecraft:unbreaking",        
+        "minecraft:mending"
+
+    ]
+}

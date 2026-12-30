@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": "minecraft:gold_nugget",
+    "#": "minecraft:gold_ingot",
     "X": "minecraft:melon_slice"
   },
   "pattern": [
@@ -14,6 +14,9 @@
     "count": 1,
     "id": "minecraft:glistering_melon_slice",
     "components": {
+      "minecraft:item_name": {"translate":"Enchanted Glistering Melon Slice"},
+			"minecraft:rarity": "rare",      
+			"minecraft:enchantment_glint_override": true,
       "minecraft:food": {
         "nutrition": 6,
         "saturation": 7.2,

@@ -4,7 +4,7 @@
 			"trigger": "minecraft:consume_item",
 			"conditions": {
 				"item": {
-					"items": "minecraft:apple",
+					"items": "minecraft:baked_potato",
 					"components": {
 						"minecraft:item_model": "bracken:metal_apples/iron_apple"
 					}

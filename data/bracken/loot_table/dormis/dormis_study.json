@@ -313,7 +313,7 @@
 				"type": "minecraft:set_enchantments",
 				"enchantments": {
 					
-					"bracken:flame_walker": 1
+					"bracken:curse/flame_walker": 1
 				},
 				"add": false
 			}]

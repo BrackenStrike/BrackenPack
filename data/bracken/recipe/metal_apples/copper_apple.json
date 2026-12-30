@@ -11,7 +11,7 @@
 		"/": "minecraft:apple"
 	},
 	"result": {
-		"id": "minecraft:apple",
+		"id": "minecraft:baked_potato",
 		"components": {
 			"minecraft:item_name": {"translate":"Copper Apple"},
 			"minecraft:rarity": "rare",

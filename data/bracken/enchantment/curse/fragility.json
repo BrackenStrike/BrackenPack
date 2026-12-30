@@ -14,7 +14,7 @@
 		}]
 	},
 	"max_level": 1,
-	"exclusive_set": "minecraft:unbreaking",
+	"exclusive_set": "#bracken:mending_like",
 	"supported_items": "#minecraft:enchantable/durability",
 	"weight": 1,
 	"anvil_cost": 0,

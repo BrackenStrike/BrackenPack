@@ -267,7 +267,7 @@
 				"type": "minecraft:set_enchantments",
 				"enchantments": {
 					"bracken:dentine_touch": 1,
-					"bracken:flame_walker": 1
+					"bracken:curse/flame_walker": 1
 				},
 				"add": false
 			}]

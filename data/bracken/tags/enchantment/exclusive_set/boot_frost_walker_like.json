@@ -3,7 +3,7 @@
     "values": [
 
         "bracken:curse/famine_walker",
-        "bracken:flame_walker",
+        "bracken:curse/flame_walker",
         "bracken:float_walker",
         "bracken:flood_walker",        
         "minecraft:frost_walker"

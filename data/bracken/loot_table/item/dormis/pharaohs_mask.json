@@ -3,16 +3,38 @@
 		"rolls": 1,
 		"entries": [{
 			"type": "minecraft:item",
-			"name": "minecraft:golden_helmet",
+			"name": "minecraft:netherite_helmet",
 			"modifier": [{
+				"type": "set_enchantments",
+				"enchantments": {
+					"minecraft:binding_curse": 1,
+					"bracken:curse/fragility": 1
+				}
+			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:item_model": "bracken:shadows/pharaoh",
+					"minecraft:item_model": "bracken:articles/pharaoh_nemes",
 					"minecraft:equippable": {
 						"slot": "head"
 					},
-					"minecraft:item_name": {"translate":"Pharaoh's Mask","color":"gold","bold":true}
+					"minecraft:item_name": {"translate":"Pharaoh's Nemes","color":"gold","bold":true}
 				}
+			},
+		{
+				"type": "minecraft:set_attributes",
+				"modifiers": [{
+					"attribute": "minecraft:armor",
+					"id": "bracken:pharaoh_nemes_armor",
+					"amount": 4,
+					"operation": "add_value",
+					"slot": "head"
+				},{
+					"attribute": "minecraft:armor_toughness",
+					"id": "bracken:pharaoh_nemes_armor_tough",
+					"amount": 11,
+					"operation": "add_value",
+					"slot": "head"
+				}]
 			}]
 		}]
 	}]
