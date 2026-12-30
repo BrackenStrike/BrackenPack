@@ -83,7 +83,7 @@
         ],
         "monster": [
           {
-            "type": "minecraft:frsotbite",
+            "type": "minecraft:frostbite",
             "weight": 2,
             "count": 1
           },
