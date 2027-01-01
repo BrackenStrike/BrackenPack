@@ -12,12 +12,7 @@
 		},{
 			"type": "minecraft:set_components",
 			"components": {
-				"minecraft:item_model": "bracken:species_fruit/warped_fig",
-				"minecraft:food": {
-					"nutrition": 4,
-					"saturation": 2.4,
-					"can_always_eat": true
-				}
+				"minecraft:item_model": "bracken:species_fruit/warped_fig"
 			}
 		}]
 	}]

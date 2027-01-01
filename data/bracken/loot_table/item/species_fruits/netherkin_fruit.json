@@ -1,0 +1,37 @@
+{
+	"pools": [{
+		"rolls": 1,
+		"entries": [{
+			"type": "minecraft:item",
+			"name": "minecraft:baked_potato"
+		}],
+		"modifier": [{
+			"type": "minecraft:set_name",
+			"target": "item_name",
+			"name": {"translate":"Netherkin Fruit"}
+		},{
+			"type": "minecraft:set_lore",
+			"entity": "this",
+			"lore": [{
+				"translate": "Become Netherkin",
+				"color": "blue",
+				"italic": false
+			}],
+			"mode": "insert"
+		},{
+			"type": "minecraft:set_custom_data",
+			"tag": "{bp:{species_fruit:1b,id:\"netherkin_fruit\"}}"
+		},{
+			"type": "minecraft:set_components",
+			"components": {
+				"minecraft:item_model": "bracken:species_fruit/netherkin",
+				"minecraft:enchantment_glint_override": true,
+				"minecraft:food": {
+					"nutrition": 4,
+					"saturation": 2.4,
+					"can_always_eat": true
+				}
+			}
+		}]
+	}]
+}

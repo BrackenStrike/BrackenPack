@@ -1,0 +1,18 @@
+{
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:consume_item",
+			"conditions": {
+				"item": {
+					"items": "minecraft:turtle_spawn_egg",
+					"components": {
+						"minecraft:item_model": "bracken:lele_nerves"
+					}
+				}
+			}
+		}
+	},
+	"rewards": {
+		"function": "bracken:item/food/lele_nerves"
+	}
+}

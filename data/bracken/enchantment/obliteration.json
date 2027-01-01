@@ -1,61 +1,47 @@
 {
 	"description": "Obliteration",
 	"effects": {
-		
-		"minecraft:post_attack": [
-		  {
-			"affected": "victim",
-			"effect": {
-			  "type": "minecraft:all_of",
-			  "effects": [
-				{
-				  "type": "minecraft:summon_entity",
-				  "entity": "minecraft:lightning_bolt"
-				},
-				{
-				  "type": "minecraft:play_sound",
-				  "pitch": 0.5,
-				  "sound": "minecraft:block.amethyst_block.step",
-				  "volume": 5.0
-				}
-			  ]
-			},
-			"enchanted": "attacker",
-			"requirements": {
-			  "type": "minecraft:all_of",
-			  "terms": [
-				{
-				  "type": "minecraft:weather_check",
-				  "thundering": true
-				},
-				{
-				  "type": "minecraft:entity_properties",
-				  "entity": "this",
-				  "predicate": {
-					"location": {
-					  "can_see_sky": true
-					}
-				  }
-				}
-			  ]
-			}
-		  }
-		]
-	  },
-	  "max_cost": {
-		"base": 50,
-		"per_level_above_first": 0
-	  },
-	  "anvil_cost": 8,
-	  "max_level": 1,
-	  "min_cost": {
+    "minecraft:damage": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 2.0,
+            "per_level_above_first": 1.0
+          }
+        },
+        "requirements": {
+          "type": "minecraft:entity_properties",
+          "entity": "direct_attacker",
+          "predicate": {
+            "minecraft:flags": {
+              "is_on_ground": false
+            },
+            "movement": {
+              "y": {
+                "max": -0.01
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+	"exclusive_set": "#bracken:exclusive_set/sword_sharpness_like",
+	"max_cost": {
 		"base": 25,
-		"per_level_above_first": 0
-	  },
-	  "slots": [
+		"per_level_above_first": 8
+	},
+	"max_level": 5,
+	"min_cost": {
+		"base": 5,
+		"per_level_above_first": 8
+	},
+	"primary_items": "#minecraft:enchantable/sweeping",
+	"slots": [
 		"mainhand"
-	  ],
-	  "primary_items": "#minecraft:enchantable/lunge",
-	"supported_items": "#minecraft:enchantable/lunge",
-	"weight": 1
+	],
+	"supported_items": "#minecraft:swords",
+	"weight": 5
 }

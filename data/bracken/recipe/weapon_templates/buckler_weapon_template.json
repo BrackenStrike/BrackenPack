@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"pattern": [
+		"###",
+		"#/#",
+		"###"
+	],
+	"key": {
+		"#": "minecraft:iron_ingot",
+		"/": "minecraft:zombie_villager_spawn_egg"
+	},
+	"result": {
+		"count": 2,
+		"id": "minecraft:zombie_villager_spawn_egg",
+		"components": {
+			"minecraft:item_name": {"translate":"Buckler Weapon Template"},
+			"minecraft:item_model": "bracken:weapon_templates/buckler",
+			"minecraft:entity_data": {
+			"id": "minecraft:player"
+				}
+			}
+	}
+}

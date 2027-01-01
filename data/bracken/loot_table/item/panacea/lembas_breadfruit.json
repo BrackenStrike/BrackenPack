@@ -3,7 +3,7 @@
 		"rolls": 1,
 		"entries": [{
 			"type": "minecraft:item",
-			"name": "minecraft:apple"
+			"name": "minecraft:zombie_nautilus_spawn_egg"
 		}],
 		"modifier": [{
 			"type": "minecraft:set_name",
@@ -21,7 +21,13 @@
 		},{
 			"type": "minecraft:set_components",
 			"components": {
-				"minecraft:item_model": "bracken:lembas_breadfruit"
+				"minecraft:item_model": "bracken:lembas_breadfruit",
+				"minecraft:food": {
+					"nutrition": 4,
+					"saturation": 2.4,
+					"can_always_eat": true
+				},
+				"minecraft:entity_data": { "id": "minecraft:player" }
 			}
 		},{
 			"type": "minecraft:set_custom_data",
