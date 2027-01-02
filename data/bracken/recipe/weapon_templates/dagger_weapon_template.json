@@ -8,11 +8,11 @@
 	],
 	"key": {
 		"#": "minecraft:iron_ingot",
-		"/": "minecraft:zoglinn_spawn_egg"
+		"/": "minecraft:zoglin_spawn_egg"
 	},
 	"result": {
 		"count": 2,
-		"id": "minecraft:zoglin_piglin_spawn_egg",
+		"id": "minecraft:zoglin_spawn_egg",
 		"components": {
 			"minecraft:item_name": {"translate":"Dagger Weapon Template"},
 			"minecraft:item_model": "bracken:weapon_templates/dagger",
