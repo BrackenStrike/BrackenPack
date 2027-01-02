@@ -32,7 +32,7 @@
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:painting/variant": "bracken:stanczyk"
+					"minecraft:rarity": "uncommon","minecraft:painting/variant": "bracken:stanczyk"
 				}
 			},{
 				"type": "minecraft:toggle_tooltips",

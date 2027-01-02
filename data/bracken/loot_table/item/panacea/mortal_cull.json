@@ -23,7 +23,7 @@
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:item_model": "bracken:mortal_cull"
+					"minecraft:rarity": "epic","minecraft:item_model": "bracken:mortal_cull"
 				}
 			},{
 				"type": "minecraft:set_attributes",

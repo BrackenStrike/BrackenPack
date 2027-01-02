@@ -7,6 +7,7 @@
 			"modifier": [{
 				"type": "minecraft:set_components",
 				"components": {
+					"minecraft:rarity": "rare",
 					"minecraft:enchantments": {
 						"minecraft:loyalty": 5,
 						"minecraft:impaling": 5,

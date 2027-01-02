@@ -32,7 +32,7 @@
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:painting/variant": "bracken:oak_planks"
+					"minecraft:rarity": "uncommon","minecraft:painting/variant": "bracken:oak_planks"
 				}
 			},{
 				"type": "minecraft:toggle_tooltips",

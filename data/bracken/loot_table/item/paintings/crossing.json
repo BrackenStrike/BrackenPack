@@ -32,7 +32,7 @@
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:painting/variant": "bracken:crossing"
+					"minecraft:rarity": "uncommon","minecraft:painting/variant": "bracken:crossing"
 				}
 			},{
 				"type": "minecraft:toggle_tooltips",

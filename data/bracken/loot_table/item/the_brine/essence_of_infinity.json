@@ -16,7 +16,7 @@
 			"type": "minecraft:set_components",
 			"components": {
 				"minecraft:item_model": "bracken:the_brine/essence_of_infinity",
-				"minecraft:rarity": "uncommon"
+				"minecraft:rarity": "rare"
 			}
 		}]
 	}]

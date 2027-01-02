@@ -10,6 +10,7 @@
 		"components": {
 			"minecraft:item_name": {"translate":"Inscribed Mim Silk Patch"},
 			"minecraft:item_model": "bracken:the_faewild/inscribed_mim_silk_patch",
+			"minecraft:rarity": "rare",
 			"minecraft:entity_data": {
 				"id": "minecraft:player"
 			},

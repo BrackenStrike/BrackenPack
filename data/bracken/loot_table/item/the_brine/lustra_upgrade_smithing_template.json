@@ -12,6 +12,7 @@
 		},{
 			"type": "minecraft:set_components",
 			"components": {
+				"minecraft:rarity": "uncommon",
 				"minecraft:item_model": "bracken:weapon_templates/lustra_upgrade_smithing_template",
 				"minecraft:entity_data": {
 					"id": "minecraft:player"

@@ -13,6 +13,7 @@
 						"bracken:boon/banishment": 1
 					},
 					"minecraft:item_model": "bracken:average_weapons/wands/wanderlight_wand",
+					"minecraft:rarity": "epic",
 					"minecraft:enchantment_glint_override": false
 					
 					

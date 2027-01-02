@@ -28,7 +28,7 @@
 		},{
 			"type": "minecraft:set_components",
 			"components": {
-				"minecraft:item_model": "bracken:portal_keys/end_key"
+				"minecraft:rarity": "epic","minecraft:item_model": "bracken:portal_keys/end_key"
 			}
 		}]
 	}]

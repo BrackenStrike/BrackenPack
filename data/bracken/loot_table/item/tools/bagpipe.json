@@ -21,7 +21,8 @@
 		},{
 			"type": "minecraft:set_components",
 			"components": {
-				"minecraft:item_model": "bracken:tools/bagpipe"
+				"minecraft:item_model": "bracken:tools/bagpipe",
+				"minecraft:rarity": "uncommon"
 			}
 		},{
 			"type": "minecraft:set_custom_data",

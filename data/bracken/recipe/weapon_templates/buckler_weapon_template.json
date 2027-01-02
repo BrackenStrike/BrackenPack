@@ -15,6 +15,7 @@
 		"id": "minecraft:zombie_villager_spawn_egg",
 		"components": {
 			"minecraft:item_name": {"translate":"Buckler Weapon Template"},
+			"minecraft:rarity": "uncommon",
 			"minecraft:item_model": "bracken:weapon_templates/buckler",
 			"minecraft:entity_data": {
 			"id": "minecraft:player"

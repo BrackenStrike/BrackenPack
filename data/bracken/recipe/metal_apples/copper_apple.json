@@ -14,7 +14,7 @@
 		"id": "minecraft:baked_potato",
 		"components": {
 			"minecraft:item_name": {"translate":"Copper Apple"},
-			"minecraft:rarity": "rare",
+			
 			"minecraft:item_model": "bracken:metal_apples/copper_apple",
 			"minecraft:food": {
 				"nutrition": 4,

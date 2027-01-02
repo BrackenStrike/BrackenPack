@@ -32,7 +32,7 @@
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:painting/variant": "bracken:starry"
+					"minecraft:rarity": "uncommon","minecraft:painting/variant": "bracken:starry"
 				}
 			},{
 				"type": "minecraft:toggle_tooltips",

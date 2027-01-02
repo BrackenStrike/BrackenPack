@@ -21,7 +21,8 @@
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:item_model": "bracken:null"
+					"minecraft:item_model": "bracken:null",
+				"minecraft:rarity": "epic"
 				}
 			},{
 				"type": "minecraft:set_attributes",

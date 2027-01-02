@@ -32,7 +32,7 @@
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:painting/variant": "bracken:diamond_ore"
+					"minecraft:rarity": "uncommon","minecraft:painting/variant": "bracken:diamond_ore"
 				}
 			},{
 				"type": "minecraft:toggle_tooltips",

@@ -32,7 +32,7 @@
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:painting/variant": "bracken:shalott"
+					"minecraft:rarity": "uncommon","minecraft:painting/variant": "bracken:shalott"
 				}
 			},{
 				"type": "minecraft:toggle_tooltips",

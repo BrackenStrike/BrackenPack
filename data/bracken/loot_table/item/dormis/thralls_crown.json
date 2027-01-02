@@ -8,6 +8,7 @@
 				"type": "minecraft:set_components",
 				"components": {
 					"minecraft:item_model": "bracken:articles/golden_crown",
+					"minecraft:rarity": "epic",
 					"minecraft:equippable": {
 						"slot": "head",
 						"asset_id": "bracken:golden_crown"

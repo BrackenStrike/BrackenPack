@@ -14,7 +14,7 @@
 		"id": "minecraft:baked_potato",
 		"components": {
 			"minecraft:item_name": {"translate":"Iron Apple"},
-			"minecraft:rarity": "rare",
+			
 			"minecraft:item_model": "bracken:metal_apples/iron_apple",
 			"minecraft:food": {
 				"nutrition": 4,

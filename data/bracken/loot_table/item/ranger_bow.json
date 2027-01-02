@@ -9,12 +9,12 @@
 				"components": {
 					"minecraft:repair_cost": 100,
 					"minecraft:enchantments": {
-						"minecraft:punch": 10,
+						"minecraft:punch": 3,
 						"minecraft:vanishing_curse": 1,
 						"bracken:curse/sentience_4": 1
 					},
 					"minecraft:item_name": {"translate":"Dreambow"},
-					"minecraft:rarity": "epic"
+					"minecraft:rarity": "uncommon"
 				}
 			},{
 				"type": "set_lore",

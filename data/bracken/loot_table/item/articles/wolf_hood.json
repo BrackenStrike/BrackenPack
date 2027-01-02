@@ -12,7 +12,8 @@
 				"type": "minecraft:set_components",
 				"components": {
 					"minecraft:item_model": "bracken:articles/wolf_hood",
-					"minecraft:max_damage": 32,
+					"minecraft:rarity": "rare",
+					"minecraft:max_damage": 132,
 					"minecraft:equippable": {
 						"slot": "head",
 						"asset_id": "bracken:wolf_hood"
@@ -27,7 +28,7 @@
 				"modifiers": [{
 					"attribute": "minecraft:attack_damage",
 					"id": "bracken:wolf_hood",
-					"amount": 3,
+					"amount": 5,
 					"operation": "add_value",
 					"slot": "head"
 				}]

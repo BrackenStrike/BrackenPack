@@ -8,6 +8,7 @@
 				"type": "minecraft:set_components",
 				"components": {
 					"minecraft:item_model": "bracken:paxmaker_sword",
+					"minecraft:rarity": "epic",
 					"minecraft:enchantments": {
 						"minecraft:smite": 7,
 						"minecraft:knockback": 3,

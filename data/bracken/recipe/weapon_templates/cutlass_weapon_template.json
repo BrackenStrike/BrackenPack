@@ -15,6 +15,7 @@
 		"id": "minecraft:zombie_spawn_egg",
 		"components": {
 			"minecraft:item_name": {"translate":"Cutlass Weapon Template"},
+			"minecraft:rarity": "uncommon",
 			"minecraft:item_model": "bracken:weapon_templates/cutlass",
 			"minecraft:entity_data": {
 			"id": "minecraft:player"

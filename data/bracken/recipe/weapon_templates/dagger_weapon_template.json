@@ -15,6 +15,7 @@
 		"id": "minecraft:zoglin_spawn_egg",
 		"components": {
 			"minecraft:item_name": {"translate":"Dagger Weapon Template"},
+			"minecraft:rarity": "uncommon",
 			"minecraft:item_model": "bracken:weapon_templates/dagger",
 			"minecraft:entity_data": {
 			"id": "minecraft:player"

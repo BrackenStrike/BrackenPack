@@ -32,7 +32,8 @@
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:painting/variant": "bracken:accolade"
+					"minecraft:painting/variant": "bracken:accolade",
+					"minecraft:rarity": "uncommon"
 				}
 			},{
 				"type": "minecraft:toggle_tooltips",

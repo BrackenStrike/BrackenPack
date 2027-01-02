@@ -12,6 +12,7 @@
 				"type": "minecraft:set_components",
 				"components": {
 					"minecraft:item_model": "bracken:articles/hypocrite_mask",
+					"minecraft:rarity": "uncommon",
 					"minecraft:equippable": {
 						"slot": "head",
 						"asset_id": "bracken:hypocrite_mask"

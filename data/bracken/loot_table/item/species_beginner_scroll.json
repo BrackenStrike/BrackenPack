@@ -28,7 +28,7 @@
 					"saturation": 9.6,
 					"can_always_eat": true
 				},
-				"minecraft:rarity": "rare"
+				"minecraft:rarity": "epic"
 			}
 		},{
 			"type": "minecraft:set_custom_data",

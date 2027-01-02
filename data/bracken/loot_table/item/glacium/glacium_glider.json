@@ -22,7 +22,7 @@
 						"equip_sound": "minecraft:block.snow.fall",
 						"damage_on_hurt": false
 					},
-					"minecraft:rarity": "rare",
+					"minecraft:rarity": "epic",
 					"minecraft:custom_data": {"bp":{"id":"glacium_glider"}}
 				}
 			},{

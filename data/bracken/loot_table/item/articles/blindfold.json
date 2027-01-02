@@ -12,6 +12,7 @@
 				"type": "minecraft:set_components",
 				"components": {
 					"minecraft:item_model": "bracken:articles/blindfold",
+					"minecraft:rarity": "uncommon",
 					"minecraft:max_damage": 32,
 					"minecraft:equippable": {
 						"slot": "head",

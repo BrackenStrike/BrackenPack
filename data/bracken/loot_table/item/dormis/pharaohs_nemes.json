@@ -14,6 +14,7 @@
 				"type": "minecraft:set_components",
 				"components": {
 					"minecraft:item_model": "bracken:articles/pharaoh_nemes",
+					"minecraft:rarity": "rare",
 					"minecraft:equippable": {
 						"slot": "head"
 					},

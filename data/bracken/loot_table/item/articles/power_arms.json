@@ -12,6 +12,7 @@
 				"type": "minecraft:set_components",
 				"components": {
 					"minecraft:item_model": "bracken:articles/power_arms",
+					"minecraft:rarity": "uncommon",
 					"minecraft:max_damage": 175,
 					"minecraft:equippable": {
 						"slot": "chest",

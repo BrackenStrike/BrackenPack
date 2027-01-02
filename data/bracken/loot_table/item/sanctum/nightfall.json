@@ -21,13 +21,14 @@
 						"operation": "add_value"
 					}],
 					"minecraft:item_model": "bracken:nightfall",
+					
 					"minecraft:equippable": {
 						"slot": "chest",
 						"asset_id": "bracken:nightfall",
 						"equip_sound": "minecraft:entity.ender_dragon.flap",
 						"damage_on_hurt": false
 					},
-					"minecraft:rarity": "rare",
+					"minecraft:rarity": "epic",
 					"minecraft:custom_data": {"bp":{"id":"nightfall"}}
 				}
 			},{

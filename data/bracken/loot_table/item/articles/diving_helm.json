@@ -12,6 +12,7 @@
 				"type": "minecraft:set_components",
 				"components": {
 					"minecraft:item_model": "bracken:articles/diving_helm",
+					"minecraft:rarity": "uncommon",
 					"minecraft:max_damage": 1000,
 					"minecraft:equippable": {
 						"slot": "head",

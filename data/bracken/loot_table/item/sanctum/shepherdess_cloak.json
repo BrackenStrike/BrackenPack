@@ -22,6 +22,7 @@
 				"type": "minecraft:set_components",
 				"components": {
 					"minecraft:item_model": "bracken:shepherdess_cloak",
+					"minecraft:rarity": "epic",
 					"minecraft:equippable": {
 						"slot": "chest",
 						"asset_id": "bracken:shepherdess_cloak",

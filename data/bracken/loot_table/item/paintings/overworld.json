@@ -32,7 +32,7 @@
 			},{
 				"type": "minecraft:set_components",
 				"components": {
-					"minecraft:painting/variant": "bracken:overworld"
+					"minecraft:rarity": "uncommon","minecraft:painting/variant": "bracken:overworld"
 				}
 			},{
 				"type": "minecraft:toggle_tooltips",
